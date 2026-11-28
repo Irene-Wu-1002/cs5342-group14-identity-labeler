@@ -22,11 +22,13 @@ python3 policy_proposal_labeler.py
 python3 policy_proposal_labeler.py --advanced --output outputs/advanced.jsonl
 ```
 
-The included `data.csv` contains **16 fictional development examples, not the
-final approximately 150-post evaluation dataset**. All fictional handles use
+`data.csv` has two splits (column `split`): **16 `dev` regression examples**,
+which the unit tests require the baseline to match exactly, and the **156-post
+`test` evaluation set**, which is held out for measuring accuracy (see
+[Evaluation dataset](#evaluation-dataset)). All fictional handles use
 `.example`; synthetic DIDs and record keys must not be requested from Bluesky.
-Expected baseline summary: 16 total, 15 `ok`, 1 `insufficient_data`, 0 errors, mode
-`offline`. The incomplete case is intentional. Exit status is 0 for a completed
+Expected baseline summary: 172 total, 169 `ok`, 3 `insufficient_data`, 0 errors,
+mode `offline`. The incomplete cases are intentional. Exit status is 0 for a completed
 batch (including explicit insufficient-data outcomes), 1 for per-post failures,
 and 2 for configuration errors.
 
@@ -61,6 +63,43 @@ public label emission code in this project.
 English disclosure recognition includes parody, satire, fan, tribute, archive,
 and “best of” presentation. Common direct negations such as “not a parody” do
 not count as disclosures. This is a heuristic, not a language understanding model.
+
+## Evaluation dataset
+
+Built by `build_eval_dataset.py` (deterministic, standard library only). It
+writes the `split=test` rows of `data.csv`, their snapshots in
+`config/snapshots.json`, and 16 fictional protected identities in
+`config/protected_identities.json`. Development rows and Alex Rivera are kept
+unchanged. Rerun it after editing a case:
+
+```bash
+python3 build_eval_dataset.py
+python3 policy_proposal_labeler.py                 # predictions for all 172 rows
+python3 case_report.py --mistakes                  # per-case-type results on the test split
+```
+
+The 156 test cases: 56 `needs_review`, 9 `disclosure_needed`, 91 `allow`, across
+23 case types that each stress one signal or failure mode. Positives include
+look-alike handles, Cyrillic and zero-width characters, copied profiles,
+renamed old accounts, "we moved" claims, fake platform support, and scams run
+from an impersonating account. Negatives include the real accounts, disclosed
+parody and fan accounts, people who share a name, staff, official sub-accounts,
+posts that only mention an identity, similarly named organizations, and scams
+posing as nobody. The gold rules, the annotation process (blind batches, 20
+overlap cases, unanimous adjudication) and the full case list are in
+[docs/ANNOTATION_GUIDELINES.md](docs/ANNOTATION_GUIDELINES.md). The `notes`
+column of `data.csv` explains each case.
+
+Snapshot authors also carry `avatar_phash`, `created_at`, `followers_count`,
+`previous_handles` and `handle_changed_at` for Person 2's detectors. The
+baseline loader ignores these fields.
+
+Annotation workflow:
+
+```bash
+python3 annotation_tools.py make-batches   # annotation/batch_<name>.csv for each teammate
+python3 annotation_tools.py merge          # agreement (Cohen's/Fleiss' kappa) + disagreements.csv
+```
 
 ## Course starter compatibility
 
@@ -192,7 +231,12 @@ resource-use results, report, slides, and video remain team deliverables.
 - `identity_labeler/__init__.py`: package description.
 - `pylabel/__init__.py`, `pylabel/automated_labeler.py`: course import adapters.
 - `collect_snapshots.py`: collection helper for Person 3.
-- `data.csv`, `config/*.json`: fictional development data and protected index.
+- `build_eval_dataset.py`: generates the 156-case evaluation split, its snapshots and references.
+- `annotation_tools.py`: blind annotation batches and inter-annotator agreement.
+- `case_report.py`: per-case-type pass/fail and mismatch list for a predictions file.
+- `data.csv`, `config/*.json`: fictional dev + test data and the protected index.
+- `docs/ANNOTATION_GUIDELINES.md`: gold decision rules, annotation process, case list.
+- `tests/test_dataset.py`: dataset integrity, split leakage and reproducibility checks.
 - `tests/test_labeler.py`: network-independent regression tests.
 - `requirements.txt`: baseline dependency statement.
 - `docs/`: policy decisions, interface, integration, GitHub and report outline.

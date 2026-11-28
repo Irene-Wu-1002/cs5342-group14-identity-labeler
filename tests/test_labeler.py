@@ -22,7 +22,9 @@ ROOT = Path(__file__).resolve().parents[1]
 class PolicyTests(unittest.TestCase):
     def setUp(self):
         self.labeler = AutomatedLabeler(None, ROOT / "config")
-        self.rows = read_dataset(ROOT / "data.csv")
+        # Regression fixtures only. split=test rows are the held-out evaluation
+        # set, where baseline mistakes are expected and measured, not asserted.
+        self.rows = [r for r in read_dataset(ROOT / "data.csv") if r.get("split", "dev") == "dev"]
 
     def test_development_policy_cases(self):
         for row in self.rows:

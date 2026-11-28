@@ -19,12 +19,12 @@
 
 ## Person 3 — dataset and annotation
 
-- [ ] Define review/correction/allowed/unknown annotation criteria before splitting work.
+- [x] Define review/correction/allowed/unknown annotation criteria before splitting work.
 - [ ] Calibrate on shared examples; overlap some annotations and adjudicate disagreements.
-- [ ] Build approximately 150 diverse post inputs with author/reference context.
+- [x] Build approximately 150 diverse post inputs with author/reference context.
 - [ ] Preserve provenance/collection time; distinguish real and synthetic samples.
-- [ ] Avoid sampling only obvious suspects; include matched legitimate controls.
-- [ ] Freeze tuning/test splits by author DID; avoid near-duplicate leakage.
+- [x] Avoid sampling only obvious suspects; include matched legitimate controls.
+- [x] Freeze tuning/test splits by author DID; avoid near-duplicate leakage.
 - [ ] Decide which reviewed input files are submitted and versioned.
 
 ## Person 4 — evaluation
