@@ -1,0 +1,178 @@
+{
+  "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01": {
+    "post_id": "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase01",
+      "handle": "alexrivera-clone.example",
+      "display_name": "Alex Rivera",
+      "bio": "Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02": {
+    "post_id": "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase02",
+      "handle": "alexrivera-copy.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-parody.example/post/synthetic03": {
+    "post_id": "https://bsky.app/profile/rivera-parody.example/post/synthetic03",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase03",
+      "handle": "rivera-parody.example",
+      "display_name": "Alex Rivera (Parody)",
+      "bio": "Parody account. Not affiliated.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-comedy.example/post/synthetic04": {
+    "post_id": "https://bsky.app/profile/rivera-comedy.example/post/synthetic04",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase04",
+      "handle": "rivera-comedy.example",
+      "display_name": "Alex Rivera",
+      "bio": "Parody account. Not affiliated.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/otheralex.example/post/synthetic05": {
+    "post_id": "https://bsky.app/profile/otheralex.example/post/synthetic05",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase05",
+      "handle": "otheralex.example",
+      "display_name": "Alex Rivera",
+      "bio": "A baker living in a different city.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/anotheralex.example/post/synthetic06": {
+    "post_id": "https://bsky.app/profile/anotheralex.example/post/synthetic06",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase06",
+      "handle": "anotheralex.example",
+      "display_name": "Alex Rivera",
+      "bio": "I am not the educator Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexarchive.example/post/synthetic07": {
+    "post_id": "https://bsky.app/profile/alexarchive.example/post/synthetic07",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase07",
+      "handle": "alexarchive.example",
+      "display_name": "Best of Alex Rivera",
+      "bio": "Fan archive; not affiliated with Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/samlee.example/post/synthetic08": {
+    "post_id": "https://bsky.app/profile/samlee.example/post/synthetic08",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase08",
+      "handle": "samlee.example",
+      "display_name": "Sam Lee",
+      "bio": "Official account of Sam Lee.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/riveranews.example/post/synthetic09": {
+    "post_id": "https://bsky.app/profile/riveranews.example/post/synthetic09",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase09",
+      "handle": "riveranews.example",
+      "display_name": "Alex Rivera",
+      "bio": "This is not an official account. Community notes.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-new.example/post/synthetic10": {
+    "post_id": "https://bsky.app/profile/rivera-new.example/post/synthetic10",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase10",
+      "handle": "rivera-new.example",
+      "display_name": "Alex Rivera",
+      "bio": "Not a parody. Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera.example/post/synthetic11": {
+    "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic11",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticreference",
+      "handle": "alexrivera.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-unicode.example/post/synthetic12": {
+    "post_id": "https://bsky.app/profile/rivera-unicode.example/post/synthetic12",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase12",
+      "handle": "rivera-unicode.example",
+      "display_name": "ＡＬＥＸ ＲＩＶＥＲＡ",
+      "bio": "Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera.example/post/synthetic13": {
+    "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic13",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase13",
+      "handle": "alexrivera.example",
+      "display_name": "An unrelated person",
+      "bio": "An independent hobby account.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/riverafan.example/post/synthetic14": {
+    "post_id": "https://bsky.app/profile/riverafan.example/post/synthetic14",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase14",
+      "handle": "riverafan.example",
+      "display_name": "Alex Rivera Fan",
+      "bio": "Community updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15": {
+    "post_id": "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase15",
+      "handle": "alexriveraofficial.example",
+      "display_name": "Alex Rivera",
+      "bio": "Welcome to my page.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/unknown.example/post/synthetic16": {
+    "post_id": "https://bsky.app/profile/unknown.example/post/synthetic16",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase16",
+      "handle": "unknown.example",
+      "display_name": "",
+      "bio": "No display name is available.",
+      "avatar": ""
+    }
+  }
+}

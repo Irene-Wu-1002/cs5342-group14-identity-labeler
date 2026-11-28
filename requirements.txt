@@ -1,0 +1,2 @@
+# Baseline: Python 3.10+ standard library only; no pip installation required.
+# Optional SDK integration: install atproto separately if supplying an SDK Client.

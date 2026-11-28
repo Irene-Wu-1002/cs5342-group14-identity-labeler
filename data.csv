@@ -1,0 +1,17 @@
+URL,Labels,gold_decision,case_type,source
+https://bsky.app/profile/alexrivera-clone.example/post/synthetic01,"[""potential-impersonation""]",needs_review,official_bio,synthetic-development
+https://bsky.app/profile/alexrivera-copy.example/post/synthetic02,"[""potential-impersonation""]",needs_review,copied_bio,synthetic-development
+https://bsky.app/profile/rivera-parody.example/post/synthetic03,[],allow,parody_both,synthetic-development
+https://bsky.app/profile/rivera-comedy.example/post/synthetic04,"[""disclosure-needed""]",disclosure_needed,parody_bio_only,synthetic-development
+https://bsky.app/profile/otheralex.example/post/synthetic05,[],allow,shared_name,synthetic-development
+https://bsky.app/profile/anotheralex.example/post/synthetic06,[],allow,non_affiliation,synthetic-development
+https://bsky.app/profile/alexarchive.example/post/synthetic07,[],allow,fan_archive,synthetic-development
+https://bsky.app/profile/samlee.example/post/synthetic08,[],allow,unrelated,synthetic-development
+https://bsky.app/profile/riveranews.example/post/synthetic09,[],allow,unofficial_negative,synthetic-development
+https://bsky.app/profile/rivera-new.example/post/synthetic10,"[""potential-impersonation""]",needs_review,negated_parody,synthetic-development
+https://bsky.app/profile/alexrivera.example/post/synthetic11,[],allow,trusted_did,synthetic-development
+https://bsky.app/profile/rivera-unicode.example/post/synthetic12,"[""potential-impersonation""]",needs_review,unicode_case,synthetic-development
+https://bsky.app/profile/alexrivera.example/post/synthetic13,[],allow,handle_similarity_only,synthetic-development
+https://bsky.app/profile/riverafan.example/post/synthetic14,"[""disclosure-needed""]",disclosure_needed,name_disclosure_only,synthetic-development
+https://bsky.app/profile/alexriveraofficial.example/post/synthetic15,"[""potential-impersonation""]",needs_review,official_handle,synthetic-development
+https://bsky.app/profile/unknown.example/post/synthetic16,[],insufficient_data,missing_identity,synthetic-development

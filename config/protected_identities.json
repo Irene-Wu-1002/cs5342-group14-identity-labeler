@@ -1,0 +1,12 @@
+[
+  {
+    "profile": {
+      "did": "did:plc:syntheticreference",
+      "handle": "alexrivera.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    },
+    "provenance": "Entirely fictional identity for offline development; not a real verification claim."
+  }
+]
