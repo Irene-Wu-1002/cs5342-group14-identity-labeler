@@ -20,7 +20,9 @@ class AdvancedDetector:
 Inputs are frozen dataclasses. `DetectionContext` contains `post` and `target`.
 The post contains `post_id`, `text`, and `author`. The target contains a reference
 `profile` plus `provenance`. A profile contains `did`, `handle`, `display_name`,
-`bio`, and optional `avatar` URL. Gold annotations are unavailable to detectors.
+`bio`, optional `avatar` URL, and v2's optional `avatar_phash`, `created_at`,
+`followers_count`, immutable `previous_handles` tuple and `handle_changed_at`.
+The loader retains these values; retaining them does not implement detection. Gold annotations are unavailable to detectors.
 
 Each `Signal` has a unique descriptive `code`, `kind`, and human-readable `detail`.
 Kinds:

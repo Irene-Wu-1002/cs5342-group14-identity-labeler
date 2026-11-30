@@ -19,7 +19,13 @@ These rules define the gold `gold_decision` for the evaluation split (`split=tes
 
 Scam content alone, from an account posing as nobody, is **allow**. This labeler is not a scam detector.
 
-## Process
+## Process (planned; completed annotations not present)
+
+The shipped gold values are designed labels, not proof of completed independent
+human annotation or unanimous adjudication. Preserve filled batches and the
+adjudication log before reporting those steps as completed.
+
+## Proposed team workflow
 
 - Gold labels were designed case by case in `build_eval_dataset.py`. The `notes` column says what each case tests.
 - `python3 annotation_tools.py make-batches` gives each teammate a blind batch: their own ~34 cases plus 20 overlap cases that all four label. Batches hide gold, case type and notes. Everyone annotates alone, without opening `data.csv`.

@@ -19,7 +19,7 @@ class PolicyEngine:
 
     def evaluate(self, post: Post) -> Decision:
         author = post.author
-        if not author.did or not author.handle or not author.display_name:
+        if not author.did.strip() or not author.handle.strip():
             return Decision(post.post_id, author.did, "insufficient_data", (),
                             ("missing_author_identity_fields",))
         # Only DIDs in the curated index are trusted, never a claimed badge or
@@ -56,8 +56,8 @@ class PolicyEngine:
     @staticmethod
     def _decide_pair(context: DetectionContext, signals: list) -> PairResult:
         author = context.post.author
-        in_name = has_disclosure(author.display_name)
-        in_bio = has_disclosure(author.bio)
+        in_name = has_disclosure(author.display_name, field="name")
+        in_bio = has_disclosure(author.bio, field="bio")
         corroboration = any(s.kind == "corroboration" for s in signals)
         # Full disclosure suppresses baseline similarity/copying flags. This is
         # not immunity from scams: scam detection is outside today's baseline.

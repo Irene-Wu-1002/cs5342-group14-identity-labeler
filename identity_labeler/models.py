@@ -11,6 +11,11 @@ class Profile:
     display_name: str
     bio: str
     avatar: str = ""
+    avatar_phash: str = ""
+    created_at: str = ""
+    followers_count: int | None = None
+    previous_handles: tuple[str, ...] = ()
+    handle_changed_at: str = ""
 
 
 @dataclass(frozen=True)

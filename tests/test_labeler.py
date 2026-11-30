@@ -1,6 +1,7 @@
 """Policy regression tests with fictional identities, independent of the network."""
 
 import copy
+from dataclasses import replace
 import json
 from pathlib import Path
 import tempfile
@@ -22,15 +23,19 @@ ROOT = Path(__file__).resolve().parents[1]
 class PolicyTests(unittest.TestCase):
     def setUp(self):
         self.labeler = AutomatedLabeler(None, ROOT / "config")
-        # Regression fixtures only. split=test rows are the held-out evaluation
-        # set, where baseline mistakes are expected and measured, not asserted.
+        # Legacy dev fixtures. The inspected split=test benchmark is measured,
+        # not asserted as perfect, and is no longer independent validation.
         self.rows = [r for r in read_dataset(ROOT / "data.csv") if r.get("split", "dev") == "dev"]
 
     def test_development_policy_cases(self):
         for row in self.rows:
             with self.subTest(case=row["case_type"]):
                 decision = self.labeler.explain_post(row["URL"])
-                self.assertEqual(decision.decision, row["gold_decision"])
+                # Policy v2 follows ANNOTATION_GUIDELINES: a valid handle is
+                # sufficient even without a display name. Preserve the original
+                # v1 gold in data.csv and explicitly document this one change.
+                expected = "allow" if row["case_type"] == "missing_identity" else row["gold_decision"]
+                self.assertEqual(decision.decision, expected)
                 self.assertEqual(list(decision.labels), json.loads(row["Labels"]))
 
     def test_course_class_interface_and_import(self):
@@ -62,6 +67,10 @@ class PolicyTests(unittest.TestCase):
                 self.assertEqual(first[key], second[key])
 
     def test_errors_and_missing_data_are_not_successes(self):
+        # Empty display name alone is valid in v2; exercise a truly missing DID.
+        url = self.rows[-1]["URL"]
+        post = self.labeler.snapshots[url]
+        self.labeler.snapshots[url] = replace(post, author=replace(post.author, did=""))
         rows = [self.rows[-1], {"URL": "https://bsky.app/profile/absent.example/post/nope"}]
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "predictions.jsonl"

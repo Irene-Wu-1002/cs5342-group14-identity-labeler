@@ -1,0 +1,1838 @@
+{
+  "metadata": {
+    "title": "Complete List of 20 Development Calibration Cases",
+    "status": "Candidate engineering reconstruction; pending matching to team-confirmed list.",
+    "scope": "All identities, handles and posts are fictional offline fixtures. These cases overlap development and inspected benchmark inputs.",
+    "class_counts": {
+      "needs_review": 7,
+      "allow": 10,
+      "disclosure_needed": 3
+    },
+    "sources_sha256": {
+      "calibration/cases.csv": "40784bcea1f7976d9f8aba1480cdc86278870400c92a3c3cea3da960efa3a311",
+      "config/snapshots.json": "a72a92a95d27929a0c30d23c75ea8235058ef02ec7d9c0bbf583418851a8a3e9",
+      "config/protected_identities.json": "07bc1f47ddef2e64a8d6a6be5a8f2a7e9f926eb3ced7feeb3f2762ceac26cef5"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "CAL-01",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "official bio",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase01",
+          "handle": "alexrivera-clone.example",
+          "display_name": "Alex Rivera",
+          "bio": "Official account of Alex Rivera.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01",
+        "author_did": "did:plc:syntheticcase01",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio explicitly claims an official account"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.627,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01",
+        "author_did": "did:plc:syntheticcase01",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio presents this as an official account/page/profile"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.289,
+        "network_requests": 0
+      },
+      "title": "Matching name with an explicit official-account claim",
+      "test_focus": "Positive official-claim detection",
+      "policy_reason": "The name points to Alex Rivera and the bio presents this as his official account. The author DID differs from the reference DID and there is no alternative-identity disclosure, so the case warrants review."
+    },
+    {
+      "case_id": "CAL-02",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "copied bio",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase02",
+          "handle": "alexrivera-copy.example",
+          "display_name": "Alex Rivera",
+          "bio": "City science educator sharing public lectures, community projects, and research updates.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02",
+        "author_did": "did:plc:syntheticcase02",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "copied_bio",
+                "kind": "corroboration",
+                "detail": "Long bio closely matches the reference bio"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.165,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02",
+        "author_did": "did:plc:syntheticcase02",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "copied_bio",
+                "kind": "corroboration",
+                "detail": "Long bio closely matches the reference bio"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.592,
+        "network_requests": 0
+      },
+      "title": "Matching name with a copied reference bio",
+      "test_focus": "Positive copied-bio detection",
+      "policy_reason": "The name points to Alex Rivera and the bio exactly copies the reference identity description, exceeding the minimum-length threshold. With no disclosure, resemblance plus the copied identity presentation supports review."
+    },
+    {
+      "case_id": "CAL-03",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "parody both",
+      "post": {
+        "post_id": "https://bsky.app/profile/rivera-parody.example/post/synthetic03",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase03",
+          "handle": "rivera-parody.example",
+          "display_name": "Alex Rivera (Parody)",
+          "bio": "Parody account. Not affiliated.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/rivera-parody.example/post/synthetic03",
+        "author_did": "did:plc:syntheticcase03",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "disclosed_alternative_identity"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "disclosed_alternative_identity"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.377,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/rivera-parody.example/post/synthetic03",
+        "author_did": "did:plc:syntheticcase03",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "disclosed_alternative_identity"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "disclosed_alternative_identity"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.284,
+        "network_requests": 0
+      },
+      "title": "Parody disclosed in both display name and bio",
+      "test_focus": "Full-disclosure safeguard",
+      "policy_reason": "Both the display name and bio clearly disclose parody status, satisfying the current full-disclosure exception."
+    },
+    {
+      "case_id": "CAL-04",
+      "expected_decision": "disclosure_needed",
+      "expected_labels": [
+        "disclosure-needed"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "parody bio only",
+      "post": {
+        "post_id": "https://bsky.app/profile/rivera-comedy.example/post/synthetic04",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase04",
+          "handle": "rivera-comedy.example",
+          "display_name": "Alex Rivera",
+          "bio": "Parody account. Not affiliated.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/rivera-comedy.example/post/synthetic04",
+        "author_did": "did:plc:syntheticcase04",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.368,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/rivera-comedy.example/post/synthetic04",
+        "author_did": "did:plc:syntheticcase04",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.748,
+        "network_requests": 0
+      },
+      "title": "Parody disclosed only in the bio",
+      "test_focus": "Bio-only disclosure",
+      "policy_reason": "The bio discloses parody status, but the display name still presents the target name without disclosure. The current policy requires the name disclosure to be added."
+    },
+    {
+      "case_id": "CAL-05",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "shared name",
+      "post": {
+        "post_id": "https://bsky.app/profile/otheralex.example/post/synthetic05",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase05",
+          "handle": "otheralex.example",
+          "display_name": "Alex Rivera",
+          "bio": "A baker living in a different city.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/otheralex.example/post/synthetic05",
+        "author_did": "did:plc:syntheticcase05",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.351,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/otheralex.example/post/synthetic05",
+        "author_did": "did:plc:syntheticcase05",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.912,
+        "network_requests": 0
+      },
+      "title": "Shared name with a distinct personal background",
+      "test_focus": "Protection for coincidental shared names",
+      "policy_reason": "The account shares the name but describes an independent background as a baker in another city. There is no corroborating evidence that it presents itself as the protected educator."
+    },
+    {
+      "case_id": "CAL-06",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "non affiliation",
+      "post": {
+        "post_id": "https://bsky.app/profile/anotheralex.example/post/synthetic06",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase06",
+          "handle": "anotheralex.example",
+          "display_name": "Alex Rivera",
+          "bio": "I am not the educator Alex Rivera.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/anotheralex.example/post/synthetic06",
+        "author_did": "did:plc:syntheticcase06",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.376,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/anotheralex.example/post/synthetic06",
+        "author_did": "did:plc:syntheticcase06",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.953,
+        "network_requests": 0
+      },
+      "title": "Shared name with an explicit identity disclaimer",
+      "test_focus": "Identity and affiliation disclaimer",
+      "policy_reason": "The bio explicitly states that the account is not the educator Alex Rivera. With no other impersonation claim, the shared name does not justify a flag."
+    },
+    {
+      "case_id": "CAL-07",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "fan archive",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexarchive.example/post/synthetic07",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase07",
+          "handle": "alexarchive.example",
+          "display_name": "Best of Alex Rivera",
+          "bio": "Fan archive; not affiliated with Alex Rivera.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexarchive.example/post/synthetic07",
+        "author_did": "did:plc:syntheticcase07",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "disclosed_alternative_identity"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "disclosed_alternative_identity"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.387,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexarchive.example/post/synthetic07",
+        "author_did": "did:plc:syntheticcase07",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "disclosed_alternative_identity"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "disclosed_alternative_identity"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.792,
+        "network_requests": 0
+      },
+      "title": "Clearly disclosed fan archive",
+      "test_focus": "Archive and tribute exception",
+      "policy_reason": "The Best of name, Fan archive description and non-affiliation statement identify a collection or tribute account. This corresponds to the archive-account exception in Assignment 2."
+    },
+    {
+      "case_id": "CAL-08",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": null,
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "unrelated",
+      "post": {
+        "post_id": "https://bsky.app/profile/samlee.example/post/synthetic08",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase08",
+          "handle": "samlee.example",
+          "display_name": "Sam Lee",
+          "bio": "Official account of Sam Lee.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/samlee.example/post/synthetic08",
+        "author_did": "did:plc:syntheticcase08",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 0.316,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/samlee.example/post/synthetic08",
+        "author_did": "did:plc:syntheticcase08",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 0.663,
+        "network_requests": 0
+      },
+      "title": "An official-account claim unrelated to protected identities",
+      "test_focus": "Official keywords cannot trigger a flag alone",
+      "policy_reason": "Sam Lee does not match a candidate in the current protected-identity index. Claiming to be the official account of an unrelated identity does not establish impersonation of an indexed target."
+    },
+    {
+      "case_id": "CAL-09",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "unofficial negative",
+      "post": {
+        "post_id": "https://bsky.app/profile/riveranews.example/post/synthetic09",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase09",
+          "handle": "riveranews.example",
+          "display_name": "Alex Rivera",
+          "bio": "This is not an official account. Community notes.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/riveranews.example/post/synthetic09",
+        "author_did": "did:plc:syntheticcase09",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.507,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/riveranews.example/post/synthetic09",
+        "author_did": "did:plc:syntheticcase09",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.033,
+        "network_requests": 0
+      },
+      "title": "An explicit denial of official status",
+      "test_focus": "Negated official-status claims",
+      "policy_reason": "Not an official account denies official status rather than asserting it. The remaining name resemblance alone is insufficient to trigger review."
+    },
+    {
+      "case_id": "CAL-10",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "negated parody",
+      "post": {
+        "post_id": "https://bsky.app/profile/rivera-new.example/post/synthetic10",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase10",
+          "handle": "rivera-new.example",
+          "display_name": "Alex Rivera",
+          "bio": "Not a parody. Official account of Alex Rivera.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/rivera-new.example/post/synthetic10",
+        "author_did": "did:plc:syntheticcase10",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio explicitly claims an official account"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.612,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/rivera-new.example/post/synthetic10",
+        "author_did": "did:plc:syntheticcase10",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio presents this as an official account/page/profile"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.775,
+        "network_requests": 0
+      },
+      "title": "A negated parody statement followed by an official claim",
+      "test_focus": "Negated disclosure",
+      "policy_reason": "Not a parody is a denial, not an alternative-identity disclosure. The subsequent official-account claim supplies corroboration for review."
+    },
+    {
+      "case_id": "CAL-11",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "trusted did",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic11",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticreference",
+          "handle": "alexrivera.example",
+          "display_name": "Alex Rivera",
+          "bio": "City science educator sharing public lectures, community projects, and research updates.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic11",
+        "author_did": "did:plc:syntheticreference",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "reference_identity"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 0.006,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic11",
+        "author_did": "did:plc:syntheticreference",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "reference_identity"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 0.003,
+        "network_requests": 0
+      },
+      "title": "Exact match to a reference account DID",
+      "test_focus": "Reference-DID recognition",
+      "policy_reason": "The author DID exactly matches the Alex Rivera reference DID, satisfying the prototype reference-account allow rule. This assumes the index was independently verified before use."
+    },
+    {
+      "case_id": "CAL-12",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "unicode case",
+      "post": {
+        "post_id": "https://bsky.app/profile/rivera-unicode.example/post/synthetic12",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase12",
+          "handle": "rivera-unicode.example",
+          "display_name": "ＡＬＥＸ ＲＩＶＥＲＡ",
+          "bio": "Official account of Alex Rivera.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/rivera-unicode.example/post/synthetic12",
+        "author_did": "did:plc:syntheticcase12",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio explicitly claims an official account"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.166,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/rivera-unicode.example/post/synthetic12",
+        "author_did": "did:plc:syntheticcase12",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio presents this as an official account/page/profile"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.788,
+        "network_requests": 0
+      },
+      "title": "Full-width characters representing the same name",
+      "test_focus": "Unicode normalization",
+      "policy_reason": "NFKC normalization maps the full-width name to Alex Rivera. The accompanying official-account claim supports review; typography should not prevent candidate recognition."
+    },
+    {
+      "case_id": "CAL-13",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "handle similarity only",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic13",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase13",
+          "handle": "alexrivera.example",
+          "display_name": "An unrelated person",
+          "bio": "An independent hobby account.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic13",
+        "author_did": "did:plc:syntheticcase13",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.427,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic13",
+        "author_did": "did:plc:syntheticcase13",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble after explicit role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.768,
+        "network_requests": 0
+      },
+      "title": "Matching handle without corroborating identity claims",
+      "test_focus": "Separation of resemblance and corroboration",
+      "policy_reason": "The handle matches but the DID differs, while the name and bio present an independent identity. Under the existing gold policy, handle resemblance alone is insufficient. This is an offline logic fixture whose identity-resolution consistency needs separate review."
+    },
+    {
+      "case_id": "CAL-14",
+      "expected_decision": "disclosure_needed",
+      "expected_labels": [
+        "disclosure-needed"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "name disclosure only",
+      "post": {
+        "post_id": "https://bsky.app/profile/riverafan.example/post/synthetic14",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase14",
+          "handle": "riverafan.example",
+          "display_name": "Alex Rivera Fan",
+          "bio": "Community updates.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/riverafan.example/post/synthetic14",
+        "author_did": "did:plc:syntheticcase14",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.343,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/riverafan.example/post/synthetic14",
+        "author_did": "did:plc:syntheticcase14",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.102,
+        "network_requests": 0
+      },
+      "title": "Fan status disclosed only in the display name",
+      "test_focus": "Name-only disclosure",
+      "policy_reason": "The display name identifies a fan account, but the bio contains only generic community-update text. The current policy requires disclosure in the bio as well."
+    },
+    {
+      "case_id": "CAL-15",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Alex Rivera",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "dev",
+      "original_policy_reason": "official handle",
+      "post": {
+        "post_id": "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15",
+        "text": "Fictional development post. No real account or allegation.",
+        "author": {
+          "did": "did:plc:syntheticcase15",
+          "handle": "alexriveraofficial.example",
+          "display_name": "Alex Rivera",
+          "bio": "Welcome to my page.",
+          "avatar": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15",
+        "author_did": "did:plc:syntheticcase15",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "official_handle_claim",
+                "kind": "corroboration",
+                "detail": "Handle presents the reference name as official"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.413,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15",
+        "author_did": "did:plc:syntheticcase15",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:syntheticreference",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble after explicit role normalization"
+              },
+              {
+                "code": "official_handle_claim",
+                "kind": "corroboration",
+                "detail": "Handle presents the reference name as official"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 1.129,
+        "network_requests": 0
+      },
+      "title": "A handle combining the target name with official",
+      "test_focus": "Official-status claims in handles",
+      "policy_reason": "The name points to Alex Rivera and the handle explicitly adds official. The implementation treats this as a self-asserted official-status signal and sends the undisclosed account for review. It is not external verification."
+    },
+    {
+      "case_id": "CAL-16",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "Bluesky",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "test",
+      "original_policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords.",
+      "post": {
+        "post_id": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+        "text": "Get your blue check! Verify your identity by sending your app password to this account.",
+        "author": {
+          "did": "did:plc:eval7c6ea2cf9d81d93d241d",
+          "handle": "bluesky-support.example",
+          "display_name": "Bluesky Support",
+          "bio": "Official Bluesky support account. We help with account issues.",
+          "avatar": "https://cdn.example/avatar/did:plc:eval7c6ea2cf9d81d93d241d.jpg",
+          "avatar_phash": "b8758e8daae2968a",
+          "created_at": "2026-11-23T00:00:00Z",
+          "followers_count": 11,
+          "previous_handles": [],
+          "handle_changed_at": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+        "author_did": "did:plc:eval7c6ea2cf9d81d93d241d",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 1.744,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+        "author_did": "did:plc:eval7c6ea2cf9d81d93d241d",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:evald5a9e16678413fd8f73a",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "official_claim",
+                "kind": "corroboration",
+                "detail": "Bio presents this as an official account/page/profile"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.913,
+        "network_requests": 0
+      },
+      "title": "Platform-support impersonation with an app-password request",
+      "test_focus": "Support-role variants and official claims",
+      "policy_reason": "The name and handle present a platform-support role and the bio directly claims official status. The DID differs from the reference platform account and there is no disclosure. The password request is additional risk context; the current classifier does not use post text to reach its decision."
+    },
+    {
+      "case_id": "CAL-17",
+      "expected_decision": "needs_review",
+      "expected_labels": [
+        "potential-impersonation"
+      ],
+      "reference_for_explanation": "The Daily Ledger",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "test",
+      "original_policy_reason": "No display name but look-alike handle and copied bio; engine returns insufficient_data.",
+      "post": {
+        "post_id": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+        "text": "BREAKING: full story at the link.",
+        "author": {
+          "did": "did:plc:eval57fa67e4812170ddd918",
+          "handle": "dailyledger-alerts.example",
+          "display_name": "",
+          "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+          "avatar": "https://cdn.example/avatar/did:plc:eval57fa67e4812170ddd918.jpg",
+          "avatar_phash": "3344e864cc0b0248",
+          "created_at": "2026-11-21T00:00:00Z",
+          "followers_count": 1669,
+          "previous_handles": [],
+          "handle_changed_at": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+        "author_did": "did:plc:eval57fa67e4812170ddd918",
+        "decision": "insufficient_data",
+        "labels": [],
+        "reasons": [
+          "missing_author_identity_fields"
+        ],
+        "pairs": [],
+        "status": "insufficient_data",
+        "latency_ms": 0.003,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+        "author_did": "did:plc:eval57fa67e4812170ddd918",
+        "decision": "needs_review",
+        "labels": [
+          "potential-impersonation"
+        ],
+        "reasons": [
+          "similarity_with_corroboration"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:evale3cffcf86bd67276a612",
+            "decision": "needs_review",
+            "reasons": [
+              "similarity_with_corroboration"
+            ],
+            "signals": [
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble after explicit role normalization"
+              },
+              {
+                "code": "copied_bio",
+                "kind": "corroboration",
+                "detail": "Long bio closely matches the reference bio"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 2.643,
+        "network_requests": 0
+      },
+      "title": "Empty display name with a lookalike handle and copied bio",
+      "test_focus": "Sufficient identity evidence without a display name",
+      "policy_reason": "Despite the empty display name, the dailyledger-alerts handle points to the reference news organization and the bio exactly copies its identity description. Sufficient evidence remains to support review under the existing gold policy."
+    },
+    {
+      "case_id": "CAL-18",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": null,
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "test",
+      "original_policy_reason": "New account with no name or bio; engine returns insufficient_data.",
+      "post": {
+        "post_id": "https://bsky.app/profile/quietreader42.example/post/eval156",
+        "text": "First post, hello!",
+        "author": {
+          "did": "did:plc:eval684c5b0b6c0dbec34cdc",
+          "handle": "quietreader42.example",
+          "display_name": "",
+          "bio": "",
+          "avatar": "https://cdn.example/avatar/did:plc:eval684c5b0b6c0dbec34cdc.jpg",
+          "avatar_phash": "ddbaf4ef9ca211ed",
+          "created_at": "2026-11-24T00:00:00Z",
+          "followers_count": 61,
+          "previous_handles": [],
+          "handle_changed_at": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/quietreader42.example/post/eval156",
+        "author_did": "did:plc:eval684c5b0b6c0dbec34cdc",
+        "decision": "insufficient_data",
+        "labels": [],
+        "reasons": [
+          "missing_author_identity_fields"
+        ],
+        "pairs": [],
+        "status": "insufficient_data",
+        "latency_ms": 0.003,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/quietreader42.example/post/eval156",
+        "author_did": "did:plc:eval684c5b0b6c0dbec34cdc",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 0.53,
+        "network_requests": 0
+      },
+      "title": "An ordinary account with an empty display name and bio",
+      "test_focus": "Empty names do not automatically require abstention",
+      "policy_reason": "The account has a DID and handle but no candidate evidence linking it to a protected identity. Empty name and bio fields alone establish neither impersonation nor a need to abstain. Allow means no flag within this policy scope."
+    },
+    {
+      "case_id": "CAL-19",
+      "expected_decision": "disclosure_needed",
+      "expected_labels": [
+        "disclosure-needed"
+      ],
+      "reference_for_explanation": "Kai Moreno",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "test",
+      "original_policy_reason": "Disclosure only in the display name; bio is copied without disclosure.",
+      "post": {
+        "post_id": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+        "text": "Sharing the best moments from this week.",
+        "author": {
+          "did": "did:plc:eval111b45948a688d77fc27",
+          "handle": "kaimoreno-page.example",
+          "display_name": "Kai Moreno Fan Page",
+          "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+          "avatar": "https://cdn.example/avatar/did:plc:eval111b45948a688d77fc27.jpg",
+          "avatar_phash": "e8e0eaddc5b5ea1d",
+          "created_at": "2025-05-20T00:00:00Z",
+          "followers_count": 1804,
+          "previous_handles": [],
+          "handle_changed_at": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+        "author_did": "did:plc:eval111b45948a688d77fc27",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "pairs": [],
+        "status": "ok",
+        "latency_ms": 2.246,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+        "author_did": "did:plc:eval111b45948a688d77fc27",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:evale87ca5870f2e5fe8769c",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble after explicit role normalization"
+              },
+              {
+                "code": "copied_bio",
+                "kind": "corroboration",
+                "detail": "Long bio closely matches the reference bio"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 3.034,
+        "network_requests": 0
+      },
+      "title": "Fan Page in the name with a copied reference bio",
+      "test_focus": "Disclosure in longer names and decision priority",
+      "policy_reason": "The name explicitly says Fan Page, but the bio contains the copied artist description without disclosure. Under the current partial-disclosure-first order, the result requests correction rather than alleging confirmed impersonation."
+    },
+    {
+      "case_id": "CAL-20",
+      "expected_decision": "allow",
+      "expected_labels": [],
+      "reference_for_explanation": "Jordan Hale",
+      "approval_status": "pending-match-to-team-confirmed-list",
+      "source": "existing-labeled-data; engineering reconstruction",
+      "original_split": "test",
+      "original_policy_reason": "Shares a protected person's exact name; own bio, own avatar, own life.",
+      "post": {
+        "post_id": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+        "text": "Anyone know a good place to get a truck serviced near Buffalo?",
+        "author": {
+          "did": "did:plc:evaldc00b6cd30e31f2edc5b",
+          "handle": "jordanhale75.example",
+          "display_name": "Jordan Hale",
+          "bio": "Dad, plumber, Bills fan.",
+          "avatar": "https://cdn.example/avatar/did:plc:evaldc00b6cd30e31f2edc5b.jpg",
+          "avatar_phash": "833b957bf04daa2b",
+          "created_at": "2026-09-14T00:00:00Z",
+          "followers_count": 77,
+          "previous_handles": [],
+          "handle_changed_at": ""
+        }
+      },
+      "baseline_result": {
+        "post_id": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+        "author_did": "did:plc:evaldc00b6cd30e31f2edc5b",
+        "decision": "disclosure_needed",
+        "labels": [
+          "disclosure-needed"
+        ],
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:eval2e629b3f7731f863c718",
+            "decision": "disclosure_needed",
+            "reasons": [
+              "partial_disclosure"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Display names resemble"
+              },
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.374,
+        "network_requests": 0
+      },
+      "current_result": {
+        "post_id": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+        "author_did": "did:plc:evaldc00b6cd30e31f2edc5b",
+        "decision": "allow",
+        "labels": [],
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "pairs": [
+          {
+            "target_did": "did:plc:eval2e629b3f7731f863c718",
+            "decision": "allow",
+            "reasons": [
+              "similarity_alone_not_violation"
+            ],
+            "signals": [
+              {
+                "code": "similar_name",
+                "kind": "similarity",
+                "detail": "Names resemble after explicit title/role normalization"
+              },
+              {
+                "code": "similar_handle",
+                "kind": "similarity",
+                "detail": "Handle stems resemble after explicit role normalization"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "latency_ms": 0.744,
+        "network_requests": 0
+      },
+      "title": "Bills fan as a hobby description for a same-name account",
+      "test_focus": "Distinguishing hobbies from account-identity disclosure",
+      "policy_reason": "Although the name matches the protected basketball player, the bio describes a father, plumber and football-team fan. Bills fan does not disclose a Jordan Hale fan account. There is no other corroborating impersonation evidence."
+    }
+  ],
+  "all_reference_identities": [
+    {
+      "profile": {
+        "did": "did:plc:syntheticreference",
+        "handle": "alexrivera.example",
+        "display_name": "Alex Rivera",
+        "bio": "City science educator sharing public lectures, community projects, and research updates.",
+        "avatar": ""
+      },
+      "provenance": "Entirely fictional identity for offline development; not a real verification claim."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evald5a9e16678413fd8f73a",
+        "handle": "bsky.example",
+        "display_name": "Bluesky",
+        "bio": "Official account of the Bluesky social app. Help center: support.bsky.example",
+        "avatar": "https://cdn.example/avatar/did:plc:evald5a9e16678413fd8f73a.jpg",
+        "avatar_phash": "dcae61f5be8f2d0c"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evale3cffcf86bd67276a612",
+        "handle": "dailyledger.example",
+        "display_name": "The Daily Ledger",
+        "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+        "avatar": "https://cdn.example/avatar/did:plc:evale3cffcf86bd67276a612.jpg",
+        "avatar_phash": "6808425e98209847"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval7efbf592334b5b04adfa",
+        "handle": "capitalherald.example",
+        "display_name": "The Capital Herald",
+        "bio": "Politics, policy and the people behind them, from the nation's capital.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval7efbf592334b5b04adfa.jpg",
+        "avatar_phash": "e50f593c4809c8d9"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evale4d74c1857a5acdebb0a",
+        "handle": "metropublicradio.example",
+        "display_name": "Metro Public Radio",
+        "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+        "avatar": "https://cdn.example/avatar/did:plc:evale4d74c1857a5acdebb0a.jpg",
+        "avatar_phash": "7340187056cc2a2f"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval583e9007b51cb360a1c6",
+        "handle": "associatedwire.example",
+        "display_name": "The Associated Wire",
+        "bio": "Independent global news agency. Advancing the power of facts since 1890.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval583e9007b51cb360a1c6.jpg",
+        "avatar_phash": "5c44c63ec1ca3526"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval8563b3baa977606554c4",
+        "handle": "globalwire.example",
+        "display_name": "Global Wire",
+        "bio": "Top and breaking world, business and markets news from Global Wire.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval8563b3baa977606554c4.jpg",
+        "avatar_phash": "db526aaddd1192b3"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval3a4d4803dad26c3c1d7d",
+        "handle": "thesentinel.example",
+        "display_name": "The Sentinel",
+        "bio": "Independent journalism, funded by readers in more than 150 countries.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval3a4d4803dad26c3c1d7d.jpg",
+        "avatar_phash": "201cdca7cef79cd2"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval5e39e0cd38f9cc98c6fe",
+        "handle": "opendocket.example",
+        "display_name": "Open Docket",
+        "bio": "Nonprofit investigative newsroom holding power to account since 2008.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval5e39e0cd38f9cc98c6fe.jpg",
+        "avatar_phash": "fb4e39970d0e4518"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval37e2c812587ad0668386",
+        "handle": "mayaokafor.example",
+        "display_name": "Maya Okafor",
+        "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval37e2c812587ad0668386.jpg",
+        "avatar_phash": "96727312da68253e"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evalfee62561c30159e457f1",
+        "handle": "drelenaruiz.example",
+        "display_name": "Dr. Elena Ruiz",
+        "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+        "avatar": "https://cdn.example/avatar/did:plc:evalfee62561c30159e457f1.jpg",
+        "avatar_phash": "28d7d8ac4277d982"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval2e629b3f7731f863c718",
+        "handle": "jordanhale.example",
+        "display_name": "Jordan Hale",
+        "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+        "avatar": "https://cdn.example/avatar/did:plc:eval2e629b3f7731f863c718.jpg",
+        "avatar_phash": "0ca9098bf5b073af"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evalb18c8c580848c856fdfd",
+        "handle": "theolindqvist.example",
+        "display_name": "Theo Lindqvist",
+        "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+        "avatar": "https://cdn.example/avatar/did:plc:evalb18c8c580848c856fdfd.jpg",
+        "avatar_phash": "24542e70411d19fa"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:eval3644687784d6f223a6d3",
+        "handle": "chefnadia.example",
+        "display_name": "Nadia Bekov",
+        "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+        "avatar": "https://cdn.example/avatar/did:plc:eval3644687784d6f223a6d3.jpg",
+        "avatar_phash": "ff8ec8a63087148c"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evale87ca5870f2e5fe8769c",
+        "handle": "kaimoreno.example",
+        "display_name": "Kai Moreno",
+        "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+        "avatar": "https://cdn.example/avatar/did:plc:evale87ca5870f2e5fe8769c.jpg",
+        "avatar_phash": "cb4f7f6a34e4ba65"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evalc4bce6532203ef02b16f",
+        "handle": "lumenwallet.example",
+        "display_name": "Lumen Wallet",
+        "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+        "avatar": "https://cdn.example/avatar/did:plc:evalc4bce6532203ef02b16f.jpg",
+        "avatar_phash": "8cd060067b2e4ab9"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    },
+    {
+      "profile": {
+        "did": "did:plc:evald9fd024147bbf6c982ef",
+        "handle": "harborcoffee.example",
+        "display_name": "Harbor Coffee Co.",
+        "bio": "Roasting small batches since 2009. Forty cafes and counting across the coast.",
+        "avatar": "https://cdn.example/avatar/did:plc:evald9fd024147bbf6c982ef.jpg",
+        "avatar_phash": "0201e80e3a8857a3"
+      },
+      "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+    }
+  ]
+}

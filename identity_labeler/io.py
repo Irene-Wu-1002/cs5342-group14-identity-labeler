@@ -21,7 +21,20 @@ def profile_from_dict(value: dict) -> Profile:
     avatar = value.get("avatar", "")
     if not isinstance(avatar, str):
         raise ValueError("avatar must be a string")
-    return Profile(*(value[key] for key in required), avatar=avatar)
+    metadata = {}
+    for key in ("avatar_phash", "created_at", "handle_changed_at"):
+        item = value.get(key, "")
+        if not isinstance(item, str):
+            raise ValueError(f"{key} must be a string")
+        metadata[key] = item
+    followers = value.get("followers_count")
+    if followers is not None and (type(followers) is not int or followers < 0):
+        raise ValueError("followers_count must be a nonnegative integer or null")
+    previous = value.get("previous_handles", [])
+    if not isinstance(previous, (list, tuple)) or any(not isinstance(h, str) for h in previous):
+        raise ValueError("previous_handles must be a list of strings")
+    return Profile(*(value[key] for key in required), avatar=avatar,
+                   followers_count=followers, previous_handles=tuple(previous), **metadata)
 
 
 def post_from_dict(value: dict) -> Post:

@@ -7,11 +7,14 @@ combining four independently written sections.
 2. Policy and approach: implemented subset, CSV/profile/reference inputs, candidate
    matching, corroboration, disclosure decisions, human review and ethical scope.
 3. Tests: dataset provenance, case composition, annotation procedure/disagreement
-   handling, author-grouped tuning/test split, baseline and advanced conditions.
-4. Results: held-out counts, accuracy/precision/recall, FP/FN examples, coverage,
-   latency, memory and network measurements. **Pending real experiments.**
+   handling, author-disjoint legacy splits, inspected development benchmark and frozen-v1/v2
+   comparison; independent validation and human adjudication status.
+4. Results: development counts, accuracy/precision/recall, FP/FN examples, coverage,
+   latency, memory and network measurements. Reproducible v1/v2 results are in
+   `experiments/results/benchmark_v2/`; see `docs/IMPLEMENTATION_V2.md` for limits.
 5. Analysis: why errors occur, limitations, evidence-backed improvements and future
    deployment tests. No claims of platform exposure reduction from offline results.
 
-Person 1 can draft section 2 now. Persons 3 and 4 provide tests/results after the
-dataset and implementation are frozen. All empirical values remain pending.
+Person 1 can draft section 2 now. Persons 3 and 4 must verify annotations and
+interpret the generated results before finalizing. Existing empirical development
+values are available; independent-validation results remain pending.

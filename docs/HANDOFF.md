@@ -29,14 +29,16 @@
 
 ## Person 4 — evaluation
 
-- [ ] Join ground truth and predictions by exact URL/post_id.
-- [ ] Define whether each output category is separate or how it maps to a binary task.
-- [ ] Report accuracy, precision, recall and F1 as applicable, with counts.
-- [ ] Report failures/insufficient-data coverage separately; do not count them as TN.
-- [ ] Compare baseline and advanced on the same frozen test set.
+- [x] Join ground truth and predictions by exact URL/post_id (`evaluate.py`).
+- [x] Separate three decision classes; expose errors/abstentions and metric definitions.
+- [x] Report development accuracy, precision, recall and F1 with counts and fingerprints.
+- [x] Report failures/insufficient-data coverage separately; do not count them as TN.
+- [x] Compare archived v1 and current v2 on the same development inputs.
+- [ ] Implement/test an advanced detector if claimed; `--advanced` remains a no-op.
 - [ ] Analyze false positives/negatives, including disclosures and shared names.
-- [ ] Benchmark cached local inference separately from live API retrieval; measure
-  memory with a stated method and report sample sizes/hardware/cache conditions.
+- [x] Provide offline latency and separate-process Python-traced memory measurements
+  with methods, input/source fingerprints and system details.
+- [ ] Run controlled/repeated performance or live-API measurements if making those claims.
 
 ## Shared final review
 
@@ -49,3 +51,11 @@
   real-time test demo, ethics, iterations, and every member speaking.
 - [ ] Report, slides and video use the same frozen result version.
 - [ ] Submit via Gradescope; do not treat a GitHub push as submission.
+
+## Calibration and policy-v2 follow-up
+
+- [x] Preserve original v1 source and unchanged input/gold fingerprints.
+- [x] Add behavioral regressions and a reproducible comparison command.
+- [ ] Match `calibration/cases.csv` to the actual team-confirmed 20 cases.
+- [ ] Adjudicate contradictory disclosure/official claims and the legacy empty-name dev label.
+- [ ] Obtain genuinely unused validation cases; the 156-case benchmark informed improvements.

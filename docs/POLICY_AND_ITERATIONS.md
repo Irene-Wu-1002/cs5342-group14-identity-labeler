@@ -62,3 +62,20 @@ Assignment 2's impression reductions, appeals, retention, and deployment-time
 targets require platform access or a longer pilot. This offline study can measure
 classification, review volume, error coverage, and execution resources. It cannot
 establish those platform-level outcomes.
+
+## Policy v2 implementation and measured iteration
+
+See [IMPLEMENTATION_V2.md](IMPLEMENTATION_V2.md) for the exact changes, decision
+order, source/data fingerprints and the preserved legacy-policy discrepancy.
+The unchanged v1 source is archived under `experiments/baseline_v1/`. On the
+inspected 156-case synthetic benchmark, decisions matched gold increased from
+129 to 156; needs-review recall increased from 33/56 to 56/56, with no newly
+observed false positives on that benchmark. The 20 reconstructed development
+cases increased from 15 to 20 matches; their match to the team's actual confirmed
+list remains pending. These are development results, not unseen-data accuracy.
+
+The v2 loader retains optional metadata, but image/history detection is still
+deferred. Full/partial disclosure priority remains unchanged pending an explicit
+policy decision on contradictory claims. Original input and gold files remain
+unchanged. New, independently annotated validation and final presentation
+materials remain team work.
