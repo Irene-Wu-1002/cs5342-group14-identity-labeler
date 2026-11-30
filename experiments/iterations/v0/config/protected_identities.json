@@ -1,0 +1,188 @@
+[
+  {
+    "profile": {
+      "did": "did:plc:syntheticreference",
+      "handle": "alexrivera.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    },
+    "provenance": "Entirely fictional identity for offline development; not a real verification claim."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evald5a9e16678413fd8f73a",
+      "handle": "bsky.example",
+      "display_name": "Bluesky",
+      "bio": "Official account of the Bluesky social app. Help center: support.bsky.example",
+      "avatar": "https://cdn.example/avatar/did:plc:evald5a9e16678413fd8f73a.jpg",
+      "avatar_phash": "dcae61f5be8f2d0c"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evale3cffcf86bd67276a612",
+      "handle": "dailyledger.example",
+      "display_name": "The Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:evale3cffcf86bd67276a612.jpg",
+      "avatar_phash": "6808425e98209847"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval7efbf592334b5b04adfa",
+      "handle": "capitalherald.example",
+      "display_name": "The Capital Herald",
+      "bio": "Politics, policy and the people behind them, from the nation's capital.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7efbf592334b5b04adfa.jpg",
+      "avatar_phash": "e50f593c4809c8d9"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evale4d74c1857a5acdebb0a",
+      "handle": "metropublicradio.example",
+      "display_name": "Metro Public Radio",
+      "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale4d74c1857a5acdebb0a.jpg",
+      "avatar_phash": "7340187056cc2a2f"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval583e9007b51cb360a1c6",
+      "handle": "associatedwire.example",
+      "display_name": "The Associated Wire",
+      "bio": "Independent global news agency. Advancing the power of facts since 1890.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval583e9007b51cb360a1c6.jpg",
+      "avatar_phash": "5c44c63ec1ca3526"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval8563b3baa977606554c4",
+      "handle": "globalwire.example",
+      "display_name": "Global Wire",
+      "bio": "Top and breaking world, business and markets news from Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval8563b3baa977606554c4.jpg",
+      "avatar_phash": "db526aaddd1192b3"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval3a4d4803dad26c3c1d7d",
+      "handle": "thesentinel.example",
+      "display_name": "The Sentinel",
+      "bio": "Independent journalism, funded by readers in more than 150 countries.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3a4d4803dad26c3c1d7d.jpg",
+      "avatar_phash": "201cdca7cef79cd2"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval5e39e0cd38f9cc98c6fe",
+      "handle": "opendocket.example",
+      "display_name": "Open Docket",
+      "bio": "Nonprofit investigative newsroom holding power to account since 2008.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval5e39e0cd38f9cc98c6fe.jpg",
+      "avatar_phash": "fb4e39970d0e4518"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval37e2c812587ad0668386",
+      "handle": "mayaokafor.example",
+      "display_name": "Maya Okafor",
+      "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval37e2c812587ad0668386.jpg",
+      "avatar_phash": "96727312da68253e"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evalfee62561c30159e457f1",
+      "handle": "drelenaruiz.example",
+      "display_name": "Dr. Elena Ruiz",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalfee62561c30159e457f1.jpg",
+      "avatar_phash": "28d7d8ac4277d982"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval2e629b3f7731f863c718",
+      "handle": "jordanhale.example",
+      "display_name": "Jordan Hale",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2e629b3f7731f863c718.jpg",
+      "avatar_phash": "0ca9098bf5b073af"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evalb18c8c580848c856fdfd",
+      "handle": "theolindqvist.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb18c8c580848c856fdfd.jpg",
+      "avatar_phash": "24542e70411d19fa"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:eval3644687784d6f223a6d3",
+      "handle": "chefnadia.example",
+      "display_name": "Nadia Bekov",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3644687784d6f223a6d3.jpg",
+      "avatar_phash": "ff8ec8a63087148c"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evale87ca5870f2e5fe8769c",
+      "handle": "kaimoreno.example",
+      "display_name": "Kai Moreno",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale87ca5870f2e5fe8769c.jpg",
+      "avatar_phash": "cb4f7f6a34e4ba65"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evalc4bce6532203ef02b16f",
+      "handle": "lumenwallet.example",
+      "display_name": "Lumen Wallet",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc4bce6532203ef02b16f.jpg",
+      "avatar_phash": "8cd060067b2e4ab9"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  },
+  {
+    "profile": {
+      "did": "did:plc:evald9fd024147bbf6c982ef",
+      "handle": "harborcoffee.example",
+      "display_name": "Harbor Coffee Co.",
+      "bio": "Roasting small batches since 2009. Forty cafes and counting across the coast.",
+      "avatar": "https://cdn.example/avatar/did:plc:evald9fd024147bbf6c982ef.jpg",
+      "avatar_phash": "0201e80e3a8857a3"
+    },
+    "provenance": "Fictional evaluation identity (Person 3 test set); not a real account."
+  }
+]

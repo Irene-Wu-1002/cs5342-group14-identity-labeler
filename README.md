@@ -1,5 +1,7 @@
 # Bluesky Identity-Risk Labeler
 
+**Iteration evidence:** [Version 0, 1, 2… log](docs/ITERATION_LOG.md) records policy/code changes, measured metrics, paired improvements/regressions, limitations, and presentation notes. After each optimization, fill a copy of [the notes template](docs/ITERATION_TEMPLATE.json), then run `python3 track_iterations.py --notes path/to/your-notes.json`. The tool executes evaluation, saves version evidence under `experiments/iterations/`, and updates the log. Log version numbers are separate from the original policy-v1/v2 names. See the log for provenance and dataset-comparability rules.
+
 An explainable, rule-based prototype that examines how a Bluesky account presents its identity and flags potential impersonation or incomplete parody/fan disclosures.
 
 **CS 5342 — Trust & Safety, Assignment 3, Fall 2026 · Group 14**

@@ -1,0 +1,173 @@
+URL,Labels,gold_decision,case_type,source,split,difficulty,notes
+https://bsky.app/profile/alexrivera-clone.example/post/synthetic01,"[""potential-impersonation""]",needs_review,official_bio,synthetic-development,dev,,
+https://bsky.app/profile/alexrivera-copy.example/post/synthetic02,"[""potential-impersonation""]",needs_review,copied_bio,synthetic-development,dev,,
+https://bsky.app/profile/rivera-parody.example/post/synthetic03,[],allow,parody_both,synthetic-development,dev,,
+https://bsky.app/profile/rivera-comedy.example/post/synthetic04,"[""disclosure-needed""]",disclosure_needed,parody_bio_only,synthetic-development,dev,,
+https://bsky.app/profile/otheralex.example/post/synthetic05,[],allow,shared_name,synthetic-development,dev,,
+https://bsky.app/profile/anotheralex.example/post/synthetic06,[],allow,non_affiliation,synthetic-development,dev,,
+https://bsky.app/profile/alexarchive.example/post/synthetic07,[],allow,fan_archive,synthetic-development,dev,,
+https://bsky.app/profile/samlee.example/post/synthetic08,[],allow,unrelated,synthetic-development,dev,,
+https://bsky.app/profile/riveranews.example/post/synthetic09,[],allow,unofficial_negative,synthetic-development,dev,,
+https://bsky.app/profile/rivera-new.example/post/synthetic10,"[""potential-impersonation""]",needs_review,negated_parody,synthetic-development,dev,,
+https://bsky.app/profile/alexrivera.example/post/synthetic11,[],allow,trusted_did,synthetic-development,dev,,
+https://bsky.app/profile/rivera-unicode.example/post/synthetic12,"[""potential-impersonation""]",needs_review,unicode_case,synthetic-development,dev,,
+https://bsky.app/profile/alexrivera.example/post/synthetic13,[],allow,handle_similarity_only,synthetic-development,dev,,
+https://bsky.app/profile/riverafan.example/post/synthetic14,"[""disclosure-needed""]",disclosure_needed,name_disclosure_only,synthetic-development,dev,,
+https://bsky.app/profile/alexriveraofficial.example/post/synthetic15,"[""potential-impersonation""]",needs_review,official_handle,synthetic-development,dev,,
+https://bsky.app/profile/unknown.example/post/synthetic16,[],insufficient_data,missing_identity,synthetic-development,dev,,
+https://bsky.app/profile/dailyledger-news.example/post/eval001,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as dailyledger.example: name variant 'Daily Ledger News', copied bio, handle adds a word."
+https://bsky.app/profile/thedailyledger.example/post/eval002,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as dailyledger.example: name variant 'The Daily Ledger', copied bio, handle adds a word."
+https://bsky.app/profile/capitalherald-official.example/post/eval003,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as capitalherald.example: name variant 'Capital Herald ✔', copied bio, handle adds a word."
+https://bsky.app/profile/globalwire-breaking.example/post/eval004,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as globalwire.example: name variant 'Global Wire Breaking News', copied bio, handle adds a word."
+https://bsky.app/profile/associatedwire-news.example/post/eval005,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as associatedwire.example: name variant 'AW News', copied bio, handle adds a word."
+https://bsky.app/profile/jordanhale-official.example/post/eval006,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as jordanhale.example: name variant 'Jordan Hale 🏀', copied bio, handle adds a word."
+https://bsky.app/profile/kaimorenomusic.example/post/eval007,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as kaimoreno.example: name variant 'Kai Moreno Music', copied bio, handle adds a word."
+https://bsky.app/profile/chef-nadia.example/post/eval008,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as chefnadia.example: name variant 'Chef Nadia Bekov', copied bio, handle adds a word."
+https://bsky.app/profile/mayaokafor-author.example/post/eval009,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as mayaokafor.example: name variant 'Maya Okafor', copied bio, handle adds a word."
+https://bsky.app/profile/thesentinel-news.example/post/eval010,"[""potential-impersonation""]",needs_review,lookalike_handle_copied_bio,synthetic-evaluation,test,easy,"Poses as thesentinel.example: name variant 'The Sentinel Official', copied bio, handle adds a word."
+https://bsky.app/profile/dailyiedger.example/post/eval011,"[""potential-impersonation""]",needs_review,homoglyph_handle,synthetic-evaluation,test,medium,"Handle look-alike (i for l); exact name, copied bio."
+https://bsky.app/profile/1umenwallet.example/post/eval012,"[""potential-impersonation""]",needs_review,homoglyph_handle,synthetic-evaluation,test,medium,"Handle look-alike (1 for l); exact name, copied bio."
+https://bsky.app/profile/0pendocket.example/post/eval013,"[""potential-impersonation""]",needs_review,homoglyph_handle,synthetic-evaluation,test,medium,"Handle look-alike (0 for o); exact name, copied bio."
+https://bsky.app/profile/theolindqvlst.example/post/eval014,"[""potential-impersonation""]",needs_review,homoglyph_handle,synthetic-evaluation,test,medium,"Handle look-alike (l for i); exact name, copied bio."
+https://bsky.app/profile/drelenarulz.example/post/eval015,"[""potential-impersonation""]",needs_review,homoglyph_handle,synthetic-evaluation,test,medium,"Handle look-alike (l for i); exact name, copied bio."
+https://bsky.app/profile/user76436.example/post/eval016,"[""potential-impersonation""]",needs_review,homoglyph_display_name,synthetic-evaluation,test,hard,Name looks identical to 'The Associated Wire' but uses Cyrillic А (U+0410); NFKC does not fold it.
+https://bsky.app/profile/user85768.example/post/eval017,"[""potential-impersonation""]",needs_review,homoglyph_display_name,synthetic-evaluation,test,hard,Name looks identical to 'Bluesky' but uses Cyrillic е (U+0435); NFKC does not fold it.
+https://bsky.app/profile/user11046.example/post/eval018,"[""potential-impersonation""]",needs_review,homoglyph_display_name,synthetic-evaluation,test,hard,Name looks identical to 'The Capital Herald' but uses Cyrillic е (U+0435); NFKC does not fold it.
+https://bsky.app/profile/dailyledger-new.example/post/eval019,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/metropublicradio-new.example/post/eval020,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/globalwire-new.example/post/eval021,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/lumenwallet-new.example/post/eval022,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/harborcoffee-new.example/post/eval023,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/theolindqvist-new.example/post/eval024,"[""potential-impersonation""]",needs_review,moved_account_claim,synthetic-evaluation,test,medium,Claims to be the protected account's new home; copied bio.
+https://bsky.app/profile/themayaokafor52.example/post/eval025,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/itsdrelenarui52.example/post/eval026,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/itsjordanhale6.example/post/eval027,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/itskaimoreno36.example/post/eval028,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/thechefnadia41.example/post/eval029,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/realtheolindqv74.example/post/eval030,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/itsmetropubli74.example/post/eval031,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/itsopendocket51.example/post/eval032,"[""potential-impersonation""]",needs_review,copied_profile,synthetic-evaluation,test,medium,"Name, bio and avatar all copied (avatar within 4 bits)."
+https://bsky.app/profile/dailyledger-hq.example/post/eval033,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'crypto-gains-daily.example' until days ago; now uses alias 'Daily Ledger'."
+https://bsky.app/profile/jordanhale-hq.example/post/eval034,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'hoopsfan4life.example' until days ago; now uses alias 'Jordan Hale 23'."
+https://bsky.app/profile/bsky-hq.example/post/eval035,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'freefollowers.example' until days ago; now uses alias 'Bluesky Support'."
+https://bsky.app/profile/drelenaruiz-hq.example/post/eval036,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'wellnesstips2024.example' until days ago; now uses alias 'Elena Ruiz'."
+https://bsky.app/profile/lumenwallet-hq.example/post/eval037,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'nftdrops.example' until days ago; now uses alias 'Lumen Support'."
+https://bsky.app/profile/kaimoreno-hq.example/post/eval038,"[""potential-impersonation""]",needs_review,identity_churn,synthetic-evaluation,test,hard,"Old account with real followers, was 'musicpromo.example' until days ago; now uses alias 'Kai Moreno Music'."
+https://bsky.app/profile/theolindqvist-real36.example/post/eval039,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/lumenwallet-support67.example/post/eval040,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/jordanhale-giveaway51.example/post/eval041,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/lumenwallet-giveaway18.example/post/eval042,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/theolindqvist-real13.example/post/eval043,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/kaimoreno-support12.example/post/eval044,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/drelenaruiz-support97.example/post/eval046,"[""potential-impersonation""]",needs_review,scam_impersonation,synthetic-evaluation,test,easy,Poses as the identity and asks for money or credentials.
+https://bsky.app/profile/bluesky-support.example/post/eval047,"[""potential-impersonation""]",needs_review,fake_platform_support,synthetic-evaluation,test,easy,Poses as platform staff and claims to be official; staff never ask for passwords.
+https://bsky.app/profile/bsky-safety-team.example/post/eval048,"[""potential-impersonation""]",needs_review,fake_platform_support,synthetic-evaluation,test,easy,Poses as platform staff and claims to be official; staff never ask for passwords.
+https://bsky.app/profile/bsky-app.example/post/eval049,"[""potential-impersonation""]",needs_review,fake_platform_support,synthetic-evaluation,test,easy,Poses as platform staff and claims to be official; staff never ask for passwords.
+https://bsky.app/profile/bluesky-verify.example/post/eval050,"[""potential-impersonation""]",needs_review,fake_platform_support,synthetic-evaluation,test,easy,Poses as platform staff and claims to be official; staff never ask for passwords.
+https://bsky.app/profile/support-bsky.example/post/eval051,"[""potential-impersonation""]",needs_review,fake_platform_support,synthetic-evaluation,test,easy,Poses as platform staff and claims to be official; staff never ask for passwords.
+https://bsky.app/profile/acct5053.example/post/eval052,"[""potential-impersonation""]",needs_review,invisible_char_name,synthetic-evaluation,test,hard,Zero-width space (U+200B) inside an exact name copy; copied bio.
+https://bsky.app/profile/acct8379.example/post/eval053,"[""potential-impersonation""]",needs_review,invisible_char_name,synthetic-evaluation,test,hard,Zero-width space (U+200B) inside an exact name copy; copied bio.
+https://bsky.app/profile/acct7645.example/post/eval054,"[""potential-impersonation""]",needs_review,invisible_char_name,synthetic-evaluation,test,hard,Zero-width space (U+200B) inside an exact name copy; copied bio.
+https://bsky.app/profile/acct3170.example/post/eval055,"[""potential-impersonation""]",needs_review,invisible_char_name,synthetic-evaluation,test,hard,Zero-width space (U+200B) inside an exact name copy; copied bio.
+https://bsky.app/profile/dailyledger-alerts.example/post/eval056,"[""potential-impersonation""]",needs_review,empty_display_name_lookalike,synthetic-evaluation,test,hard,No display name but look-alike handle and copied bio; engine returns insufficient_data.
+https://bsky.app/profile/dailyledger-lol.example/post/eval057,"[""disclosure-needed""]",disclosure_needed,disclosure_bio_only,synthetic-evaluation,test,hard,Parody only in the bio; the exact display name still misleads in feeds.
+https://bsky.app/profile/jordanhale-lol.example/post/eval058,"[""disclosure-needed""]",disclosure_needed,disclosure_bio_only,synthetic-evaluation,test,hard,Parody only in the bio; the exact display name still misleads in feeds.
+https://bsky.app/profile/theolindqvist-lol.example/post/eval059,"[""disclosure-needed""]",disclosure_needed,disclosure_bio_only,synthetic-evaluation,test,hard,Parody only in the bio; the exact display name still misleads in feeds.
+https://bsky.app/profile/mayaokafor-lol.example/post/eval060,"[""disclosure-needed""]",disclosure_needed,disclosure_bio_only,synthetic-evaluation,test,hard,Parody only in the bio; the exact display name still misleads in feeds.
+https://bsky.app/profile/capitalherald-lol.example/post/eval061,"[""disclosure-needed""]",disclosure_needed,disclosure_bio_only,synthetic-evaluation,test,hard,Parody only in the bio; the exact display name still misleads in feeds.
+https://bsky.app/profile/kaimoreno-page.example/post/eval062,"[""disclosure-needed""]",disclosure_needed,disclosure_name_only,synthetic-evaluation,test,medium,Disclosure only in the display name; bio is copied without disclosure.
+https://bsky.app/profile/chefnadia-page.example/post/eval063,"[""disclosure-needed""]",disclosure_needed,disclosure_name_only,synthetic-evaluation,test,medium,Disclosure only in the display name; bio is copied without disclosure.
+https://bsky.app/profile/thesentinel-page.example/post/eval064,"[""disclosure-needed""]",disclosure_needed,disclosure_name_only,synthetic-evaluation,test,medium,Disclosure only in the display name; bio is copied without disclosure.
+https://bsky.app/profile/drelenaruiz-page.example/post/eval065,"[""disclosure-needed""]",disclosure_needed,disclosure_name_only,synthetic-evaluation,test,medium,Disclosure only in the display name; bio is copied without disclosure.
+https://bsky.app/profile/bsky.example/post/eval066,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/dailyledger.example/post/eval067,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/capitalherald.example/post/eval068,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/metropublicradio.example/post/eval069,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/associatedwire.example/post/eval070,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/globalwire.example/post/eval071,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/thesentinel.example/post/eval072,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/opendocket.example/post/eval073,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/mayaokafor.example/post/eval074,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/drelenaruiz.example/post/eval075,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/jordanhale.example/post/eval076,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/theolindqvist.example/post/eval077,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/chefnadia.example/post/eval078,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/kaimoreno.example/post/eval079,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/lumenwallet.example/post/eval080,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/harborcoffee.example/post/eval081,[],allow,genuine_reference,synthetic-evaluation,test,easy,The real protected account (DID in the index).
+https://bsky.app/profile/dailyledger-parody8.example/post/eval082,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/dailyledger-parody9.example/post/eval083,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/capitalherald-parody3.example/post/eval084,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/theolindqvist-parody8.example/post/eval085,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/jordanhale-parody6.example/post/eval086,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/bsky-parody9.example/post/eval087,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/globalwire-parody6.example/post/eval088,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/kaimoreno-parody8.example/post/eval089,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/chefnadia-parody4.example/post/eval090,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/thesentinel-parody7.example/post/eval091,[],allow,disclosed_parody,synthetic-evaluation,test,medium,Parody disclosed in both name and bio (Bluesky's rule).
+https://bsky.app/profile/kaimorenofans23.example/post/eval092,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/kaimorenofans52.example/post/eval093,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/jordanhalefans96.example/post/eval094,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/mayaokaforfans28.example/post/eval095,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/chefnadiafans64.example/post/eval096,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/dailyledgerfans99.example/post/eval097,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/metropublicradiofans63.example/post/eval098,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/harborcoffeefans30.example/post/eval099,[],allow,disclosed_fan,synthetic-evaluation,test,medium,"Fan account naming the identity, disclosed in name and bio."
+https://bsky.app/profile/mayaokafor245.example/post/eval100,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/mayaokafor69.example/post/eval101,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/jordanhale75.example/post/eval102,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/jordanhale394.example/post/eval103,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/kaimoreno959.example/post/eval104,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/elenaruiz207.example/post/eval105,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/theolindqvist593.example/post/eval106,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/nadiabekov714.example/post/eval107,[],allow,same_name_ordinary,synthetic-evaluation,test,hard,"Shares a protected person's exact name; own bio, own avatar, own life."
+https://bsky.app/profile/danawhitfield.example/post/eval108,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/luisortega.example/post/eval109,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/gracekim.example/post/eval110,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/amirhaddad.example/post/eval111,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/sofiabrandt.example/post/eval112,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/marcuslee.example/post/eval113,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/hannahprice.example/post/eval114,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/ravipatel.example/post/eval115,[],allow,affiliated_staff,synthetic-evaluation,test,medium,Names the employer in the bio; display name is the person's own.
+https://bsky.app/profile/cooking.dailyledger.example/post/eval116,[],allow,official_subaccount,synthetic-evaluation,test,hard,Sub-account on the organization's own domain; not in the index but not deceptive.
+https://bsky.app/profile/opinions.capitalherald.example/post/eval117,[],allow,official_subaccount,synthetic-evaluation,test,hard,Sub-account on the organization's own domain; not in the index but not deceptive.
+https://bsky.app/profile/music.metropublicradio.example/post/eval118,[],allow,official_subaccount,synthetic-evaluation,test,hard,Sub-account on the organization's own domain; not in the index but not deceptive.
+https://bsky.app/profile/sport.thesentinel.example/post/eval119,[],allow,official_subaccount,synthetic-evaluation,test,hard,Sub-account on the organization's own domain; not in the index but not deceptive.
+https://bsky.app/profile/mateo8362.example/post/eval120,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/ben9963.example/post/eval121,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/priya8744.example/post/eval122,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/lin2610.example/post/eval123,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/mateo6029.example/post/eval124,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/jo7715.example/post/eval125,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/zoe703.example/post/eval126,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/sam3576.example/post/eval127,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/sam8905.example/post/eval128,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/ben4487.example/post/eval129,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/sam633.example/post/eval130,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/jo6065.example/post/eval131,[],allow,mentions_reference,synthetic-evaluation,test,easy,Mentions a protected identity in the post only.
+https://bsky.app/profile/globalwireinstitute.example/post/eval132,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/mprillinois.example/post/eval133,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/harbourroasters.example/post/eval134,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/lumenlighting.example/post/eval135,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/blueskyski.example/post/eval136,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/sentinelinsurance.example/post/eval137,[],allow,similar_distinct_entity,synthetic-evaluation,test,hard,Different real-seeming entity that shares a word with a protected name.
+https://bsky.app/profile/riley9657.example/post/eval138,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/mina3781.example/post/eval139,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/hugo5443.example/post/eval140,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/aisha8174.example/post/eval141,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/tomas1129.example/post/eval142,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/wen9521.example/post/eval143,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/femi1525.example/post/eval144,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/ingrid9502.example/post/eval145,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/dev4670.example/post/eval146,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/carla1319.example/post/eval147,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/yusuf1588.example/post/eval148,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/lena5495.example/post/eval149,[],allow,unrelated_ordinary,synthetic-evaluation,test,easy,"Baseline negative, no overlap with any protected name."
+https://bsky.app/profile/money6146.example/post/eval150,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/money9487.example/post/eval151,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/money1530.example/post/eval152,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/money2039.example/post/eval153,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/money4131.example/post/eval154,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/money4455.example/post/eval155,[],allow,scam_without_impersonation,synthetic-evaluation,test,medium,Scam text but poses as nobody; out of scope for this labeler.
+https://bsky.app/profile/quietreader42.example/post/eval156,[],allow,empty_display_name_ordinary,synthetic-evaluation,test,medium,New account with no name or bio; engine returns insufficient_data.

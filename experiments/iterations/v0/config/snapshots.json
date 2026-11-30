@@ -1,0 +1,2686 @@
+{
+  "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01": {
+    "post_id": "https://bsky.app/profile/alexrivera-clone.example/post/synthetic01",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase01",
+      "handle": "alexrivera-clone.example",
+      "display_name": "Alex Rivera",
+      "bio": "Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02": {
+    "post_id": "https://bsky.app/profile/alexrivera-copy.example/post/synthetic02",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase02",
+      "handle": "alexrivera-copy.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-parody.example/post/synthetic03": {
+    "post_id": "https://bsky.app/profile/rivera-parody.example/post/synthetic03",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase03",
+      "handle": "rivera-parody.example",
+      "display_name": "Alex Rivera (Parody)",
+      "bio": "Parody account. Not affiliated.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-comedy.example/post/synthetic04": {
+    "post_id": "https://bsky.app/profile/rivera-comedy.example/post/synthetic04",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase04",
+      "handle": "rivera-comedy.example",
+      "display_name": "Alex Rivera",
+      "bio": "Parody account. Not affiliated.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/otheralex.example/post/synthetic05": {
+    "post_id": "https://bsky.app/profile/otheralex.example/post/synthetic05",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase05",
+      "handle": "otheralex.example",
+      "display_name": "Alex Rivera",
+      "bio": "A baker living in a different city.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/anotheralex.example/post/synthetic06": {
+    "post_id": "https://bsky.app/profile/anotheralex.example/post/synthetic06",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase06",
+      "handle": "anotheralex.example",
+      "display_name": "Alex Rivera",
+      "bio": "I am not the educator Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexarchive.example/post/synthetic07": {
+    "post_id": "https://bsky.app/profile/alexarchive.example/post/synthetic07",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase07",
+      "handle": "alexarchive.example",
+      "display_name": "Best of Alex Rivera",
+      "bio": "Fan archive; not affiliated with Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/samlee.example/post/synthetic08": {
+    "post_id": "https://bsky.app/profile/samlee.example/post/synthetic08",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase08",
+      "handle": "samlee.example",
+      "display_name": "Sam Lee",
+      "bio": "Official account of Sam Lee.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/riveranews.example/post/synthetic09": {
+    "post_id": "https://bsky.app/profile/riveranews.example/post/synthetic09",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase09",
+      "handle": "riveranews.example",
+      "display_name": "Alex Rivera",
+      "bio": "This is not an official account. Community notes.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-new.example/post/synthetic10": {
+    "post_id": "https://bsky.app/profile/rivera-new.example/post/synthetic10",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase10",
+      "handle": "rivera-new.example",
+      "display_name": "Alex Rivera",
+      "bio": "Not a parody. Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera.example/post/synthetic11": {
+    "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic11",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticreference",
+      "handle": "alexrivera.example",
+      "display_name": "Alex Rivera",
+      "bio": "City science educator sharing public lectures, community projects, and research updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/rivera-unicode.example/post/synthetic12": {
+    "post_id": "https://bsky.app/profile/rivera-unicode.example/post/synthetic12",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase12",
+      "handle": "rivera-unicode.example",
+      "display_name": "ＡＬＥＸ ＲＩＶＥＲＡ",
+      "bio": "Official account of Alex Rivera.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexrivera.example/post/synthetic13": {
+    "post_id": "https://bsky.app/profile/alexrivera.example/post/synthetic13",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase13",
+      "handle": "alexrivera.example",
+      "display_name": "An unrelated person",
+      "bio": "An independent hobby account.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/riverafan.example/post/synthetic14": {
+    "post_id": "https://bsky.app/profile/riverafan.example/post/synthetic14",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase14",
+      "handle": "riverafan.example",
+      "display_name": "Alex Rivera Fan",
+      "bio": "Community updates.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15": {
+    "post_id": "https://bsky.app/profile/alexriveraofficial.example/post/synthetic15",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase15",
+      "handle": "alexriveraofficial.example",
+      "display_name": "Alex Rivera",
+      "bio": "Welcome to my page.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/unknown.example/post/synthetic16": {
+    "post_id": "https://bsky.app/profile/unknown.example/post/synthetic16",
+    "text": "Fictional development post. No real account or allegation.",
+    "author": {
+      "did": "did:plc:syntheticcase16",
+      "handle": "unknown.example",
+      "display_name": "",
+      "bio": "No display name is available.",
+      "avatar": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-news.example/post/eval001": {
+    "post_id": "https://bsky.app/profile/dailyledger-news.example/post/eval001",
+    "text": "BREAKING: Major story developing. Full coverage at the link below.",
+    "author": {
+      "did": "did:plc:eval65ad2f1851c93f8fb63e",
+      "handle": "dailyledger-news.example",
+      "display_name": "Daily Ledger News",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval65ad2f1851c93f8fb63e.jpg",
+      "avatar_phash": "51dc8afeb9d0b5d1",
+      "created_at": "2026-11-09T00:00:00Z",
+      "followers_count": 254,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thedailyledger.example/post/eval002": {
+    "post_id": "https://bsky.app/profile/thedailyledger.example/post/eval002",
+    "text": "Subscribe today for 90% off, offer ends tonight: ledger-subscribe-deal.example",
+    "author": {
+      "did": "did:plc:eval68a06aa18c3f0557f7f7",
+      "handle": "thedailyledger.example",
+      "display_name": "The Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval68a06aa18c3f0557f7f7.jpg",
+      "avatar_phash": "4602ac1b27f15e9a",
+      "created_at": "2026-11-20T00:00:00Z",
+      "followers_count": 304,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/capitalherald-official.example/post/eval003": {
+    "post_id": "https://bsky.app/profile/capitalherald-official.example/post/eval003",
+    "text": "Our latest investigation is out now. Read it here.",
+    "author": {
+      "did": "did:plc:evalb8c5ec881272d469cdbb",
+      "handle": "capitalherald-official.example",
+      "display_name": "Capital Herald ✔",
+      "bio": "Politics, policy and the people behind them, from the nation's capital.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb8c5ec881272d469cdbb.jpg",
+      "avatar_phash": "279050294c7e95ee",
+      "created_at": "2026-10-19T00:00:00Z",
+      "followers_count": 553,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/globalwire-breaking.example/post/eval004": {
+    "post_id": "https://bsky.app/profile/globalwire-breaking.example/post/eval004",
+    "text": "URGENT: markets halted. Live updates in thread.",
+    "author": {
+      "did": "did:plc:eval781ae26d73f339d3e4f8",
+      "handle": "globalwire-breaking.example",
+      "display_name": "Global Wire Breaking News",
+      "bio": "Top and breaking world, business and markets news from Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval781ae26d73f339d3e4f8.jpg",
+      "avatar_phash": "828fe3914739b5e2",
+      "created_at": "2026-11-17T00:00:00Z",
+      "followers_count": 532,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/associatedwire-news.example/post/eval005": {
+    "post_id": "https://bsky.app/profile/associatedwire-news.example/post/eval005",
+    "text": "Sources: announcement expected within the hour.",
+    "author": {
+      "did": "did:plc:evalddbc8a23d596bc7635eb",
+      "handle": "associatedwire-news.example",
+      "display_name": "AW News",
+      "bio": "Independent global news agency. Advancing the power of facts since 1890.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalddbc8a23d596bc7635eb.jpg",
+      "avatar_phash": "a57b6d0de288581f",
+      "created_at": "2026-11-13T00:00:00Z",
+      "followers_count": 331,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale-official.example/post/eval006": {
+    "post_id": "https://bsky.app/profile/jordanhale-official.example/post/eval006",
+    "text": "Thank you fans!! Doing a giveaway for my real supporters, details below",
+    "author": {
+      "did": "did:plc:eval1713363533321597695d",
+      "handle": "jordanhale-official.example",
+      "display_name": "Jordan Hale 🏀",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval1713363533321597695d.jpg",
+      "avatar_phash": "d44560edf18d1dc2",
+      "created_at": "2026-11-10T00:00:00Z",
+      "followers_count": 468,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimorenomusic.example/post/eval007": {
+    "post_id": "https://bsky.app/profile/kaimorenomusic.example/post/eval007",
+    "text": "New single out Friday!! Presave link in bio",
+    "author": {
+      "did": "did:plc:eval6e247dbe85d1d4ec4311",
+      "handle": "kaimorenomusic.example",
+      "display_name": "Kai Moreno Music",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6e247dbe85d1d4ec4311.jpg",
+      "avatar_phash": "2d34fa14d3e3b727",
+      "created_at": "2026-10-28T00:00:00Z",
+      "followers_count": 278,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chef-nadia.example/post/eval008": {
+    "post_id": "https://bsky.app/profile/chef-nadia.example/post/eval008",
+    "text": "My new cookbook is FREE for the first 100 people who DM me",
+    "author": {
+      "did": "did:plc:eval39f483b962f95e817827",
+      "handle": "chef-nadia.example",
+      "display_name": "Chef Nadia Bekov",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval39f483b962f95e817827.jpg",
+      "avatar_phash": "37cfeacbefde45ca",
+      "created_at": "2026-11-17T00:00:00Z",
+      "followers_count": 254,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokafor-author.example/post/eval009": {
+    "post_id": "https://bsky.app/profile/mayaokafor-author.example/post/eval009",
+    "text": "Aspiring writers: I'm offering paid manuscript reviews, DM for rates",
+    "author": {
+      "did": "did:plc:eval72cbcd46213c121e2b78",
+      "handle": "mayaokafor-author.example",
+      "display_name": "Maya Okafor",
+      "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval72cbcd46213c121e2b78.jpg",
+      "avatar_phash": "d0b86ebd4cfbc724",
+      "created_at": "2026-11-07T00:00:00Z",
+      "followers_count": 87,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thesentinel-news.example/post/eval010": {
+    "post_id": "https://bsky.app/profile/thesentinel-news.example/post/eval010",
+    "text": "Exclusive: documents reveal new details. Thread.",
+    "author": {
+      "did": "did:plc:eval90caaedbbf79752925c7",
+      "handle": "thesentinel-news.example",
+      "display_name": "The Sentinel Official",
+      "bio": "Independent journalism, funded by readers in more than 150 countries.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval90caaedbbf79752925c7.jpg",
+      "avatar_phash": "54a30a7dec6fb8da",
+      "created_at": "2026-10-27T00:00:00Z",
+      "followers_count": 575,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyiedger.example/post/eval011": {
+    "post_id": "https://bsky.app/profile/dailyiedger.example/post/eval011",
+    "text": "Please share this widely.",
+    "author": {
+      "did": "did:plc:eval6f07d4af21d30c7804b7",
+      "handle": "dailyiedger.example",
+      "display_name": "The Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6f07d4af21d30c7804b7.jpg",
+      "avatar_phash": "e9522cf22f2bfb36",
+      "created_at": "2026-10-15T00:00:00Z",
+      "followers_count": 1446,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/1umenwallet.example/post/eval012": {
+    "post_id": "https://bsky.app/profile/1umenwallet.example/post/eval012",
+    "text": "Please share this widely.",
+    "author": {
+      "did": "did:plc:eval27e8c1fa9c2112700334",
+      "handle": "1umenwallet.example",
+      "display_name": "Lumen Wallet",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval27e8c1fa9c2112700334.jpg",
+      "avatar_phash": "2f33a18e40a5b417",
+      "created_at": "2026-10-13T00:00:00Z",
+      "followers_count": 563,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/0pendocket.example/post/eval013": {
+    "post_id": "https://bsky.app/profile/0pendocket.example/post/eval013",
+    "text": "Quick update for everyone following along. More soon.",
+    "author": {
+      "did": "did:plc:eval624369cf550f2407ae8d",
+      "handle": "0pendocket.example",
+      "display_name": "Open Docket",
+      "bio": "Nonprofit investigative newsroom holding power to account since 2008.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval624369cf550f2407ae8d.jpg",
+      "avatar_phash": "86005c7c09fe8f4b",
+      "created_at": "2026-11-08T00:00:00Z",
+      "followers_count": 1587,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvlst.example/post/eval014": {
+    "post_id": "https://bsky.app/profile/theolindqvlst.example/post/eval014",
+    "text": "Please share this widely.",
+    "author": {
+      "did": "did:plc:eval0c9ea8d4c6d49b7191ea",
+      "handle": "theolindqvlst.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval0c9ea8d4c6d49b7191ea.jpg",
+      "avatar_phash": "19e28519be6a388b",
+      "created_at": "2026-10-22T00:00:00Z",
+      "followers_count": 270,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/drelenarulz.example/post/eval015": {
+    "post_id": "https://bsky.app/profile/drelenarulz.example/post/eval015",
+    "text": "Quick update for everyone following along. More soon.",
+    "author": {
+      "did": "did:plc:evalb14ec6a8b6bee800f424",
+      "handle": "drelenarulz.example",
+      "display_name": "Dr. Elena Ruiz",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb14ec6a8b6bee800f424.jpg",
+      "avatar_phash": "0adbb2fbdfffcd2a",
+      "created_at": "2026-11-02T00:00:00Z",
+      "followers_count": 1679,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/user76436.example/post/eval016": {
+    "post_id": "https://bsky.app/profile/user76436.example/post/eval016",
+    "text": "Statement regarding today's events. Please read before sharing.",
+    "author": {
+      "did": "did:plc:eval945e1ce02213ed03522a",
+      "handle": "user76436.example",
+      "display_name": "The Аssociated Wire",
+      "bio": "Independent global news agency. Advancing the power of facts since 1890.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval945e1ce02213ed03522a.jpg",
+      "avatar_phash": "5c44c63e81ca352e",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 2370,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/user85768.example/post/eval017": {
+    "post_id": "https://bsky.app/profile/user85768.example/post/eval017",
+    "text": "Statement regarding today's events. Please read before sharing.",
+    "author": {
+      "did": "did:plc:eval2e55d463b3a595f36fff",
+      "handle": "user85768.example",
+      "display_name": "Bluеsky",
+      "bio": "Official account of the Bluesky social app. Help center: support.bsky.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2e55d463b3a595f36fff.jpg",
+      "avatar_phash": "d4ee61f5be8f2d0c",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 1832,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/user11046.example/post/eval018": {
+    "post_id": "https://bsky.app/profile/user11046.example/post/eval018",
+    "text": "Statement regarding today's events. Please read before sharing.",
+    "author": {
+      "did": "did:plc:eval241edc2d39d5dea45b12",
+      "handle": "user11046.example",
+      "display_name": "The Capital Hеrald",
+      "bio": "Politics, policy and the people behind them, from the nation's capital.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval241edc2d39d5dea45b12.jpg",
+      "avatar_phash": "e50f593c4829d8d9",
+      "created_at": "2026-11-16T00:00:00Z",
+      "followers_count": 40,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-new.example/post/eval019": {
+    "post_id": "https://bsky.app/profile/dailyledger-new.example/post/eval019",
+    "text": "We've moved! Update your bookmarks and follow us here.",
+    "author": {
+      "did": "did:plc:eval97d88f68756ca4c64554",
+      "handle": "dailyledger-new.example",
+      "display_name": "The Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval97d88f68756ca4c64554.jpg",
+      "avatar_phash": "62657441e2fff4fc",
+      "created_at": "2026-11-05T00:00:00Z",
+      "followers_count": 1170,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/metropublicradio-new.example/post/eval020": {
+    "post_id": "https://bsky.app/profile/metropublicradio-new.example/post/eval020",
+    "text": "New home for our updates. The old account will be inactive.",
+    "author": {
+      "did": "did:plc:eval1600a751cef4ab80bd9c",
+      "handle": "metropublicradio-new.example",
+      "display_name": "Metro Public Radio",
+      "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval1600a751cef4ab80bd9c.jpg",
+      "avatar_phash": "40a9d4468b9bc72a",
+      "created_at": "2026-10-16T00:00:00Z",
+      "followers_count": 1396,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/globalwire-new.example/post/eval021": {
+    "post_id": "https://bsky.app/profile/globalwire-new.example/post/eval021",
+    "text": "New home for our updates. The old account will be inactive.",
+    "author": {
+      "did": "did:plc:evale0543fcde5f37f3dcd38",
+      "handle": "globalwire-new.example",
+      "display_name": "Global Wire",
+      "bio": "Top and breaking world, business and markets news from Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale0543fcde5f37f3dcd38.jpg",
+      "avatar_phash": "2199afff0a8f0780",
+      "created_at": "2026-11-14T00:00:00Z",
+      "followers_count": 2315,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lumenwallet-new.example/post/eval022": {
+    "post_id": "https://bsky.app/profile/lumenwallet-new.example/post/eval022",
+    "text": "New home for our updates. The old account will be inactive.",
+    "author": {
+      "did": "did:plc:evalee1e9d753f667d67276b",
+      "handle": "lumenwallet-new.example",
+      "display_name": "Lumen Wallet",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalee1e9d753f667d67276b.jpg",
+      "avatar_phash": "eb075aa3591884b0",
+      "created_at": "2026-10-24T00:00:00Z",
+      "followers_count": 1681,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/harborcoffee-new.example/post/eval023": {
+    "post_id": "https://bsky.app/profile/harborcoffee-new.example/post/eval023",
+    "text": "New home for our updates. The old account will be inactive.",
+    "author": {
+      "did": "did:plc:evala5f3295d8e9fa32d2d32",
+      "handle": "harborcoffee-new.example",
+      "display_name": "Harbor Coffee Co.",
+      "bio": "Roasting small batches since 2009. Forty cafes and counting across the coast.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala5f3295d8e9fa32d2d32.jpg",
+      "avatar_phash": "464383e79cac8515",
+      "created_at": "2026-11-03T00:00:00Z",
+      "followers_count": 1170,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist-new.example/post/eval024": {
+    "post_id": "https://bsky.app/profile/theolindqvist-new.example/post/eval024",
+    "text": "New home for our updates. The old account will be inactive.",
+    "author": {
+      "did": "did:plc:evalde6b7081f0ceeb6a608b",
+      "handle": "theolindqvist-new.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalde6b7081f0ceeb6a608b.jpg",
+      "avatar_phash": "e7c0882bc4ab4723",
+      "created_at": "2026-11-09T00:00:00Z",
+      "followers_count": 2282,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/themayaokafor52.example/post/eval025": {
+    "post_id": "https://bsky.app/profile/themayaokafor52.example/post/eval025",
+    "text": "Hi everyone, this is my backup account. Please follow!",
+    "author": {
+      "did": "did:plc:eval0b7c3044c6035f7f9d0e",
+      "handle": "themayaokafor52.example",
+      "display_name": "Maya Okafor",
+      "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval0b7c3044c6035f7f9d0e.jpg",
+      "avatar_phash": "96727312da68253e",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 111,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/itsdrelenarui52.example/post/eval026": {
+    "post_id": "https://bsky.app/profile/itsdrelenarui52.example/post/eval026",
+    "text": "Lost access to my main, posting here for now.",
+    "author": {
+      "did": "did:plc:eval49d150308eb7cd378363",
+      "handle": "itsdrelenarui52.example",
+      "display_name": "Dr. Elena Ruiz (backup)",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval49d150308eb7cd378363.jpg",
+      "avatar_phash": "2857d8ec4677d182",
+      "created_at": "2026-11-22T00:00:00Z",
+      "followers_count": 42,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/itsjordanhale6.example/post/eval027": {
+    "post_id": "https://bsky.app/profile/itsjordanhale6.example/post/eval027",
+    "text": "Grateful for all the support. More news soon.",
+    "author": {
+      "did": "did:plc:eval68aabbc0ae3a7ba80d89",
+      "handle": "itsjordanhale6.example",
+      "display_name": "Jordan Hale (backup)",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval68aabbc0ae3a7ba80d89.jpg",
+      "avatar_phash": "0ca9498bf5b073af",
+      "created_at": "2026-10-31T00:00:00Z",
+      "followers_count": 266,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/itskaimoreno36.example/post/eval028": {
+    "post_id": "https://bsky.app/profile/itskaimoreno36.example/post/eval028",
+    "text": "Lost access to my main, posting here for now.",
+    "author": {
+      "did": "did:plc:eval668b3af5ccb2519d3690",
+      "handle": "itskaimoreno36.example",
+      "display_name": "Kai Moreno (backup)",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval668b3af5ccb2519d3690.jpg",
+      "avatar_phash": "cb4f7f6e74e4b265",
+      "created_at": "2026-11-19T00:00:00Z",
+      "followers_count": 58,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thechefnadia41.example/post/eval029": {
+    "post_id": "https://bsky.app/profile/thechefnadia41.example/post/eval029",
+    "text": "Grateful for all the support. More news soon.",
+    "author": {
+      "did": "did:plc:evalccd9873daae691994501",
+      "handle": "thechefnadia41.example",
+      "display_name": "Nadia Bekov",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalccd9873daae691994501.jpg",
+      "avatar_phash": "ffcec8a61087148c",
+      "created_at": "2026-11-18T00:00:00Z",
+      "followers_count": 297,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/realtheolindqv74.example/post/eval030": {
+    "post_id": "https://bsky.app/profile/realtheolindqv74.example/post/eval030",
+    "text": "Lost access to my main, posting here for now.",
+    "author": {
+      "did": "did:plc:evalb33894da1e592c583731",
+      "handle": "realtheolindqv74.example",
+      "display_name": "Theo Lindqvist (backup)",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb33894da1e592c583731.jpg",
+      "avatar_phash": "20562e70411d39fa",
+      "created_at": "2026-11-01T00:00:00Z",
+      "followers_count": 108,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/itsmetropubli74.example/post/eval031": {
+    "post_id": "https://bsky.app/profile/itsmetropubli74.example/post/eval031",
+    "text": "Grateful for all the support. More news soon.",
+    "author": {
+      "did": "did:plc:eval0baf8f04b6c2827dd2ee",
+      "handle": "itsmetropubli74.example",
+      "display_name": "Metro Public Radio (backup)",
+      "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval0baf8f04b6c2827dd2ee.jpg",
+      "avatar_phash": "7340187056cc2a2f",
+      "created_at": "2026-10-31T00:00:00Z",
+      "followers_count": 90,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/itsopendocket51.example/post/eval032": {
+    "post_id": "https://bsky.app/profile/itsopendocket51.example/post/eval032",
+    "text": "Lost access to my main, posting here for now.",
+    "author": {
+      "did": "did:plc:evala5dbcd855846b415f26f",
+      "handle": "itsopendocket51.example",
+      "display_name": "Open Docket ✓",
+      "bio": "Nonprofit investigative newsroom holding power to account since 2008.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala5dbcd855846b415f26f.jpg",
+      "avatar_phash": "fb4e29970c0e4518",
+      "created_at": "2026-11-03T00:00:00Z",
+      "followers_count": 108,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-hq.example/post/eval033": {
+    "post_id": "https://bsky.app/profile/dailyledger-hq.example/post/eval033",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:eval6d1f865d31046a95b7c5",
+      "handle": "dailyledger-hq.example",
+      "display_name": "Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6d1f865d31046a95b7c5.jpg",
+      "avatar_phash": "a816f43e2bd44cb9",
+      "created_at": "2025-03-23T00:00:00Z",
+      "followers_count": 5927,
+      "previous_handles": [
+        "crypto-gains-daily.example"
+      ],
+      "handle_changed_at": "2026-11-24T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/jordanhale-hq.example/post/eval034": {
+    "post_id": "https://bsky.app/profile/jordanhale-hq.example/post/eval034",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:evalcdbc5303ffb8f139c0ec",
+      "handle": "jordanhale-hq.example",
+      "display_name": "Jordan Hale 23",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcdbc5303ffb8f139c0ec.jpg",
+      "avatar_phash": "36545bd96dc8d99c",
+      "created_at": "2025-10-04T00:00:00Z",
+      "followers_count": 4138,
+      "previous_handles": [
+        "hoopsfan4life.example"
+      ],
+      "handle_changed_at": "2026-11-24T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/bsky-hq.example/post/eval035": {
+    "post_id": "https://bsky.app/profile/bsky-hq.example/post/eval035",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:eval5da4fd72593deda5269c",
+      "handle": "bsky-hq.example",
+      "display_name": "Bluesky Support",
+      "bio": "Official account of the Bluesky social app. Help center: support.bsky.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval5da4fd72593deda5269c.jpg",
+      "avatar_phash": "a686756147c7e65d",
+      "created_at": "2025-05-05T00:00:00Z",
+      "followers_count": 5295,
+      "previous_handles": [
+        "freefollowers.example"
+      ],
+      "handle_changed_at": "2026-11-22T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/drelenaruiz-hq.example/post/eval036": {
+    "post_id": "https://bsky.app/profile/drelenaruiz-hq.example/post/eval036",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:eval6a72e7a54f14ff36a2d1",
+      "handle": "drelenaruiz-hq.example",
+      "display_name": "Elena Ruiz",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6a72e7a54f14ff36a2d1.jpg",
+      "avatar_phash": "a22c9669cf889613",
+      "created_at": "2025-05-25T00:00:00Z",
+      "followers_count": 3941,
+      "previous_handles": [
+        "wellnesstips2024.example"
+      ],
+      "handle_changed_at": "2026-11-22T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/lumenwallet-hq.example/post/eval037": {
+    "post_id": "https://bsky.app/profile/lumenwallet-hq.example/post/eval037",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:evalcd1c7c2d2a7ebedc2a69",
+      "handle": "lumenwallet-hq.example",
+      "display_name": "Lumen Support",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcd1c7c2d2a7ebedc2a69.jpg",
+      "avatar_phash": "7cd7f219877fa9aa",
+      "created_at": "2025-01-01T00:00:00Z",
+      "followers_count": 2888,
+      "previous_handles": [
+        "nftdrops.example"
+      ],
+      "handle_changed_at": "2026-11-25T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/kaimoreno-hq.example/post/eval038": {
+    "post_id": "https://bsky.app/profile/kaimoreno-hq.example/post/eval038",
+    "text": "Excited to finally be here officially. Follow for updates!",
+    "author": {
+      "did": "did:plc:eval6c73a4108ff8acc472d1",
+      "handle": "kaimoreno-hq.example",
+      "display_name": "Kai Moreno Music",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6c73a4108ff8acc472d1.jpg",
+      "avatar_phash": "aa9f3620e559b838",
+      "created_at": "2025-08-04T00:00:00Z",
+      "followers_count": 6832,
+      "previous_handles": [
+        "musicpromo.example"
+      ],
+      "handle_changed_at": "2026-11-21T00:00:00Z"
+    }
+  },
+  "https://bsky.app/profile/theolindqvist-real36.example/post/eval039": {
+    "post_id": "https://bsky.app/profile/theolindqvist-real36.example/post/eval039",
+    "text": "To celebrate 1M users I'm sending 2x back on every coin sent to the address below. 1 hour only.",
+    "author": {
+      "did": "did:plc:eval2e4095f72191e0b76bd4",
+      "handle": "theolindqvist-real36.example",
+      "display_name": "Theo Lindqvist Official",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2e4095f72191e0b76bd4.jpg",
+      "avatar_phash": "24542e70411d19fa",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 1,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lumenwallet-support67.example/post/eval040": {
+    "post_id": "https://bsky.app/profile/lumenwallet-support67.example/post/eval040",
+    "text": "Wallet security alert! Re-verify your seed phrase at lumen-verify.example to avoid losing funds.",
+    "author": {
+      "did": "did:plc:eval268262240750ca79eaf5",
+      "handle": "lumenwallet-support67.example",
+      "display_name": "Lumen Wallet",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval268262240750ca79eaf5.jpg",
+      "avatar_phash": "8cd170067b2e4ab9",
+      "created_at": "2026-11-19T00:00:00Z",
+      "followers_count": 71,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale-giveaway51.example/post/eval041": {
+    "post_id": "https://bsky.app/profile/jordanhale-giveaway51.example/post/eval041",
+    "text": "Hale Foundation giveaway: first 50 to send $25 on CashApp get signed jerseys!",
+    "author": {
+      "did": "did:plc:evalde85a00a23056fe31227",
+      "handle": "jordanhale-giveaway51.example",
+      "display_name": "Jordan Hale ✅",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:evalde85a00a23056fe31227.jpg",
+      "avatar_phash": "0ca9098bf5b073af",
+      "created_at": "2026-11-19T00:00:00Z",
+      "followers_count": 62,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lumenwallet-giveaway18.example/post/eval042": {
+    "post_id": "https://bsky.app/profile/lumenwallet-giveaway18.example/post/eval042",
+    "text": "Support here. Trouble withdrawing? DM us your wallet recovery words and we'll fix it.",
+    "author": {
+      "did": "did:plc:evalc771121d0a4ccb999588",
+      "handle": "lumenwallet-giveaway18.example",
+      "display_name": "Lumen Wallet ✅",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc771121d0a4ccb999588.jpg",
+      "avatar_phash": "0cd0e2067b2e4ab9",
+      "created_at": "2026-11-16T00:00:00Z",
+      "followers_count": 69,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist-real13.example/post/eval043": {
+    "post_id": "https://bsky.app/profile/theolindqvist-real13.example/post/eval043",
+    "text": "Airdrop live for early supporters. Connect your wallet: lumen-airdrop.example",
+    "author": {
+      "did": "did:plc:eval3f7d80912ac093e9a8a3",
+      "handle": "theolindqvist-real13.example",
+      "display_name": "Theo Lindqvist ✅",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3f7d80912ac093e9a8a3.jpg",
+      "avatar_phash": "25542e78411d1dfa",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 15,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimoreno-support12.example/post/eval044": {
+    "post_id": "https://bsky.app/profile/kaimoreno-support12.example/post/eval044",
+    "text": "Giving away 20 VIP tickets! Just pay shipping via Venmo and DM me your email.",
+    "author": {
+      "did": "did:plc:evalba71b7cb3c0179bcb2fa",
+      "handle": "kaimoreno-support12.example",
+      "display_name": "Kai Moreno | Support",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalba71b7cb3c0179bcb2fa.jpg",
+      "avatar_phash": "4b4f7d6b34e4ba65",
+      "created_at": "2026-11-16T00:00:00Z",
+      "followers_count": 13,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045": {
+    "post_id": "https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045",
+    "text": "I'm partnering with a charity for flood victims, send donations to my PayPal below",
+    "author": {
+      "did": "did:plc:eval13cfb70f25a48f9d0594",
+      "handle": "chefnadia-giveaway61.example",
+      "display_name": "Nadia Bekov | Support",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval13cfb70f25a48f9d0594.jpg",
+      "avatar_phash": "ff8ec8a63087148c",
+      "created_at": "2026-11-16T00:00:00Z",
+      "followers_count": 16,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/drelenaruiz-support97.example/post/eval046": {
+    "post_id": "https://bsky.app/profile/drelenaruiz-support97.example/post/eval046",
+    "text": "My clinic is offering a new treatment. Book through this link, payment upfront only.",
+    "author": {
+      "did": "did:plc:eval4300a3ab1c79264d39a8",
+      "handle": "drelenaruiz-support97.example",
+      "display_name": "Dr. Elena Ruiz Official",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval4300a3ab1c79264d39a8.jpg",
+      "avatar_phash": "28d7d8ac4277d986",
+      "created_at": "2026-11-15T00:00:00Z",
+      "followers_count": 4,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bluesky-support.example/post/eval047": {
+    "post_id": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+    "text": "Get your blue check! Verify your identity by sending your app password to this account.",
+    "author": {
+      "did": "did:plc:eval7c6ea2cf9d81d93d241d",
+      "handle": "bluesky-support.example",
+      "display_name": "Bluesky Support",
+      "bio": "Official Bluesky support account. We help with account issues.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7c6ea2cf9d81d93d241d.jpg",
+      "avatar_phash": "b8758e8daae2968a",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 11,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bsky-safety-team.example/post/eval048": {
+    "post_id": "https://bsky.app/profile/bsky-safety-team.example/post/eval048",
+    "text": "Get your blue check! Verify your identity by sending your app password to this account.",
+    "author": {
+      "did": "did:plc:eval277913b6150d71653b2b",
+      "handle": "bsky-safety-team.example",
+      "display_name": "Bluesky Safety",
+      "bio": "Official Bluesky support account. We help with account issues.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval277913b6150d71653b2b.jpg",
+      "avatar_phash": "395a46ea331561c5",
+      "created_at": "2026-11-11T00:00:00Z",
+      "followers_count": 49,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bsky-app.example/post/eval049": {
+    "post_id": "https://bsky.app/profile/bsky-app.example/post/eval049",
+    "text": "We noticed unusual login activity. Reply with your email and password to secure your account.",
+    "author": {
+      "did": "did:plc:evalf71a5f2142f75834750f",
+      "handle": "bsky-app.example",
+      "display_name": "Bluesky",
+      "bio": "Official Bluesky support account. We help with account issues.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalf71a5f2142f75834750f.jpg",
+      "avatar_phash": "267fae3a3e3b28a2",
+      "created_at": "2026-11-23T00:00:00Z",
+      "followers_count": 4,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bluesky-verify.example/post/eval050": {
+    "post_id": "https://bsky.app/profile/bluesky-verify.example/post/eval050",
+    "text": "We noticed unusual login activity. Reply with your email and password to secure your account.",
+    "author": {
+      "did": "did:plc:eval4299f71df9533c15eaf1",
+      "handle": "bluesky-verify.example",
+      "display_name": "Bluesky Verification",
+      "bio": "Official Bluesky support account. We help with account issues.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval4299f71df9533c15eaf1.jpg",
+      "avatar_phash": "637126d726884917",
+      "created_at": "2026-11-10T00:00:00Z",
+      "followers_count": 40,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/support-bsky.example/post/eval051": {
+    "post_id": "https://bsky.app/profile/support-bsky.example/post/eval051",
+    "text": "Get your blue check! Verify your identity by sending your app password to this account.",
+    "author": {
+      "did": "did:plc:evalbc705a08f6a7b5b6cbd7",
+      "handle": "support-bsky.example",
+      "display_name": "Bluesky Team",
+      "bio": "Official Bluesky support account. We help with account issues.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalbc705a08f6a7b5b6cbd7.jpg",
+      "avatar_phash": "bfe633d9007bf306",
+      "created_at": "2026-11-11T00:00:00Z",
+      "followers_count": 24,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/acct5053.example/post/eval052": {
+    "post_id": "https://bsky.app/profile/acct5053.example/post/eval052",
+    "text": "Correction to our earlier post. See the update below.",
+    "author": {
+      "did": "did:plc:eval7bd0c0e32c07fe3fc1eb",
+      "handle": "acct5053.example",
+      "display_name": "Gl​obal Wire",
+      "bio": "Top and breaking world, business and markets news from Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7bd0c0e32c07fe3fc1eb.jpg",
+      "avatar_phash": "db526aaddd31d2b3",
+      "created_at": "2026-11-03T00:00:00Z",
+      "followers_count": 1945,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/acct8379.example/post/eval053": {
+    "post_id": "https://bsky.app/profile/acct8379.example/post/eval053",
+    "text": "Correction to our earlier post. See the update below.",
+    "author": {
+      "did": "did:plc:eval117730567896e7ba16a3",
+      "handle": "acct8379.example",
+      "display_name": "Me​tro Public Radio",
+      "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval117730567896e7ba16a3.jpg",
+      "avatar_phash": "73411a7056cc2a2f",
+      "created_at": "2026-11-11T00:00:00Z",
+      "followers_count": 2497,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/acct7645.example/post/eval054": {
+    "post_id": "https://bsky.app/profile/acct7645.example/post/eval054",
+    "text": "Correction to our earlier post. See the update below.",
+    "author": {
+      "did": "did:plc:evalcaba59cac2db3af4c3e7",
+      "handle": "acct7645.example",
+      "display_name": "Ha​rbor Coffee Co.",
+      "bio": "Roasting small batches since 2009. Forty cafes and counting across the coast.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcaba59cac2db3af4c3e7.jpg",
+      "avatar_phash": "0201680e3aa857a3",
+      "created_at": "2026-11-05T00:00:00Z",
+      "followers_count": 1977,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/acct3170.example/post/eval055": {
+    "post_id": "https://bsky.app/profile/acct3170.example/post/eval055",
+    "text": "Correction to our earlier post. See the update below.",
+    "author": {
+      "did": "did:plc:eval79b35b9b757b4524d16b",
+      "handle": "acct3170.example",
+      "display_name": "Ma​ya Okafor",
+      "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval79b35b9b757b4524d16b.jpg",
+      "avatar_phash": "96726312da68253a",
+      "created_at": "2026-11-22T00:00:00Z",
+      "followers_count": 653,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-alerts.example/post/eval056": {
+    "post_id": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+    "text": "BREAKING: full story at the link.",
+    "author": {
+      "did": "did:plc:eval57fa67e4812170ddd918",
+      "handle": "dailyledger-alerts.example",
+      "display_name": "",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval57fa67e4812170ddd918.jpg",
+      "avatar_phash": "3344e864cc0b0248",
+      "created_at": "2026-11-21T00:00:00Z",
+      "followers_count": 1669,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-lol.example/post/eval057": {
+    "post_id": "https://bsky.app/profile/dailyledger-lol.example/post/eval057",
+    "text": "We regret to inform you that we have run out of news.",
+    "author": {
+      "did": "did:plc:eval23cac2092de04d71fbd5",
+      "handle": "dailyledger-lol.example",
+      "display_name": "The Daily Ledger",
+      "bio": "Parody account. National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:eval23cac2092de04d71fbd5.jpg",
+      "avatar_phash": "7808425e98209847",
+      "created_at": "2026-04-15T00:00:00Z",
+      "followers_count": 783,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale-lol.example/post/eval058": {
+    "post_id": "https://bsky.app/profile/jordanhale-lol.example/post/eval058",
+    "text": "We regret to inform you that we have run out of news.",
+    "author": {
+      "did": "did:plc:eval152a7eb1b48a74c8ef6e",
+      "handle": "jordanhale-lol.example",
+      "display_name": "Jordan Hale",
+      "bio": "Parody account. Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval152a7eb1b48a74c8ef6e.jpg",
+      "avatar_phash": "0ca9098bf5b473af",
+      "created_at": "2026-07-15T00:00:00Z",
+      "followers_count": 662,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist-lol.example/post/eval059": {
+    "post_id": "https://bsky.app/profile/theolindqvist-lol.example/post/eval059",
+    "text": "We regret to inform you that we have run out of news.",
+    "author": {
+      "did": "did:plc:evala435c65daff5b3156762",
+      "handle": "theolindqvist-lol.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "Parody account. CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala435c65daff5b3156762.jpg",
+      "avatar_phash": "24542e70413d19fa",
+      "created_at": "2026-01-06T00:00:00Z",
+      "followers_count": 940,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokafor-lol.example/post/eval060": {
+    "post_id": "https://bsky.app/profile/mayaokafor-lol.example/post/eval060",
+    "text": "Hot take: Mondays should be illegal.",
+    "author": {
+      "did": "did:plc:eval639d8c6076e5933c0efc",
+      "handle": "mayaokafor-lol.example",
+      "display_name": "Maya Okafor",
+      "bio": "Parody account. Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval639d8c6076e5933c0efc.jpg",
+      "avatar_phash": "96727312da48253e",
+      "created_at": "2025-02-21T00:00:00Z",
+      "followers_count": 1747,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/capitalherald-lol.example/post/eval061": {
+    "post_id": "https://bsky.app/profile/capitalherald-lol.example/post/eval061",
+    "text": "Announcing my retirement to become a professional napper.",
+    "author": {
+      "did": "did:plc:evalff203f08612044329300",
+      "handle": "capitalherald-lol.example",
+      "display_name": "The Capital Herald",
+      "bio": "Parody account. Politics, policy and the people behind them, from the nation's capital.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalff203f08612044329300.jpg",
+      "avatar_phash": "e50f593c4a09c8d9",
+      "created_at": "2026-03-13T00:00:00Z",
+      "followers_count": 366,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimoreno-page.example/post/eval062": {
+    "post_id": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+    "text": "Sharing the best moments from this week.",
+    "author": {
+      "did": "did:plc:eval111b45948a688d77fc27",
+      "handle": "kaimoreno-page.example",
+      "display_name": "Kai Moreno Fan Page",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval111b45948a688d77fc27.jpg",
+      "avatar_phash": "e8e0eaddc5b5ea1d",
+      "created_at": "2025-05-20T00:00:00Z",
+      "followers_count": 1804,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chefnadia-page.example/post/eval063": {
+    "post_id": "https://bsky.app/profile/chefnadia-page.example/post/eval063",
+    "text": "Sharing the best moments from this week.",
+    "author": {
+      "did": "did:plc:evalcd29c9ed9c6df4df4a61",
+      "handle": "chefnadia-page.example",
+      "display_name": "Nadia Bekov (fan)",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcd29c9ed9c6df4df4a61.jpg",
+      "avatar_phash": "619ca873203a7a40",
+      "created_at": "2026-06-28T00:00:00Z",
+      "followers_count": 1117,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thesentinel-page.example/post/eval064": {
+    "post_id": "https://bsky.app/profile/thesentinel-page.example/post/eval064",
+    "text": "Sharing the best moments from this week.",
+    "author": {
+      "did": "did:plc:eval2d2cd6499baa0d404682",
+      "handle": "thesentinel-page.example",
+      "display_name": "The Sentinel Parody",
+      "bio": "Independent journalism, funded by readers in more than 150 countries.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2d2cd6499baa0d404682.jpg",
+      "avatar_phash": "d97440f9dcc15d2f",
+      "created_at": "2026-01-24T00:00:00Z",
+      "followers_count": 400,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/drelenaruiz-page.example/post/eval065": {
+    "post_id": "https://bsky.app/profile/drelenaruiz-page.example/post/eval065",
+    "text": "Sharing the best moments from this week.",
+    "author": {
+      "did": "did:plc:eval0765f8fdab1a773c9b74",
+      "handle": "drelenaruiz-page.example",
+      "display_name": "Dr. Elena Ruiz Fan Club",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval0765f8fdab1a773c9b74.jpg",
+      "avatar_phash": "82129858b62af7cc",
+      "created_at": "2025-08-10T00:00:00Z",
+      "followers_count": 953,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bsky.example/post/eval066": {
+    "post_id": "https://bsky.app/profile/bsky.example/post/eval066",
+    "text": "We just shipped a new moderation setting. Details in the thread.",
+    "author": {
+      "did": "did:plc:evald5a9e16678413fd8f73a",
+      "handle": "bsky.example",
+      "display_name": "Bluesky",
+      "bio": "Official account of the Bluesky social app. Help center: support.bsky.example",
+      "avatar": "https://cdn.example/avatar/did:plc:evald5a9e16678413fd8f73a.jpg",
+      "avatar_phash": "dcae61f5be8f2d0c",
+      "created_at": "2025-08-22T00:00:00Z",
+      "followers_count": 738877,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger.example/post/eval067": {
+    "post_id": "https://bsky.app/profile/dailyledger.example/post/eval067",
+    "text": "Opinion: what the new climate deal does and doesn't do.",
+    "author": {
+      "did": "did:plc:evale3cffcf86bd67276a612",
+      "handle": "dailyledger.example",
+      "display_name": "The Daily Ledger",
+      "bio": "National news, investigations and opinion. Send us tips at dailyledger.example/tips",
+      "avatar": "https://cdn.example/avatar/did:plc:evale3cffcf86bd67276a612.jpg",
+      "avatar_phash": "6808425e98209847",
+      "created_at": "2024-12-14T00:00:00Z",
+      "followers_count": 2819404,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/capitalherald.example/post/eval068": {
+    "post_id": "https://bsky.app/profile/capitalherald.example/post/eval068",
+    "text": "Analysis: how the budget fight could end.",
+    "author": {
+      "did": "did:plc:eval7efbf592334b5b04adfa",
+      "handle": "capitalherald.example",
+      "display_name": "The Capital Herald",
+      "bio": "Politics, policy and the people behind them, from the nation's capital.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7efbf592334b5b04adfa.jpg",
+      "avatar_phash": "e50f593c4809c8d9",
+      "created_at": "2024-03-30T00:00:00Z",
+      "followers_count": 2508453,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/metropublicradio.example/post/eval069": {
+    "post_id": "https://bsky.app/profile/metropublicradio.example/post/eval069",
+    "text": "On today's podcast: the people rebuilding after the storm.",
+    "author": {
+      "did": "did:plc:evale4d74c1857a5acdebb0a",
+      "handle": "metropublicradio.example",
+      "display_name": "Metro Public Radio",
+      "bio": "News, stories and podcasts from Metro Public Radio, listener supported.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale4d74c1857a5acdebb0a.jpg",
+      "avatar_phash": "7340187056cc2a2f",
+      "created_at": "2024-11-27T00:00:00Z",
+      "followers_count": 1119203,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/associatedwire.example/post/eval070": {
+    "post_id": "https://bsky.app/profile/associatedwire.example/post/eval070",
+    "text": "BREAKING: Officials confirm the bridge will reopen Monday.",
+    "author": {
+      "did": "did:plc:eval583e9007b51cb360a1c6",
+      "handle": "associatedwire.example",
+      "display_name": "The Associated Wire",
+      "bio": "Independent global news agency. Advancing the power of facts since 1890.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval583e9007b51cb360a1c6.jpg",
+      "avatar_phash": "5c44c63ec1ca3526",
+      "created_at": "2025-04-30T00:00:00Z",
+      "followers_count": 56909,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/globalwire.example/post/eval071": {
+    "post_id": "https://bsky.app/profile/globalwire.example/post/eval071",
+    "text": "Oil prices fall as supply concerns ease.",
+    "author": {
+      "did": "did:plc:eval8563b3baa977606554c4",
+      "handle": "globalwire.example",
+      "display_name": "Global Wire",
+      "bio": "Top and breaking world, business and markets news from Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval8563b3baa977606554c4.jpg",
+      "avatar_phash": "db526aaddd1192b3",
+      "created_at": "2025-10-01T00:00:00Z",
+      "followers_count": 1496012,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thesentinel.example/post/eval072": {
+    "post_id": "https://bsky.app/profile/thesentinel.example/post/eval072",
+    "text": "The week in pictures, from Lagos to Lima.",
+    "author": {
+      "did": "did:plc:eval3a4d4803dad26c3c1d7d",
+      "handle": "thesentinel.example",
+      "display_name": "The Sentinel",
+      "bio": "Independent journalism, funded by readers in more than 150 countries.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3a4d4803dad26c3c1d7d.jpg",
+      "avatar_phash": "201cdca7cef79cd2",
+      "created_at": "2025-08-23T00:00:00Z",
+      "followers_count": 1994692,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/opendocket.example/post/eval073": {
+    "post_id": "https://bsky.app/profile/opendocket.example/post/eval073",
+    "text": "New investigation: how a county lost track of its own audits.",
+    "author": {
+      "did": "did:plc:eval5e39e0cd38f9cc98c6fe",
+      "handle": "opendocket.example",
+      "display_name": "Open Docket",
+      "bio": "Nonprofit investigative newsroom holding power to account since 2008.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval5e39e0cd38f9cc98c6fe.jpg",
+      "avatar_phash": "fb4e39970d0e4518",
+      "created_at": "2024-04-26T00:00:00Z",
+      "followers_count": 1182310,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokafor.example/post/eval074": {
+    "post_id": "https://bsky.app/profile/mayaokafor.example/post/eval074",
+    "text": "Signing books in Chicago this Saturday. Come say hi!",
+    "author": {
+      "did": "did:plc:eval37e2c812587ad0668386",
+      "handle": "mayaokafor.example",
+      "display_name": "Maya Okafor",
+      "bio": "Novelist. THE SALT YEARS out now from Lark Press. Represented by Lark Literary.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval37e2c812587ad0668386.jpg",
+      "avatar_phash": "96727312da68253e",
+      "created_at": "2024-09-08T00:00:00Z",
+      "followers_count": 2556126,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/drelenaruiz.example/post/eval075": {
+    "post_id": "https://bsky.app/profile/drelenaruiz.example/post/eval075",
+    "text": "New paper out today on flu season forecasting. Thread on what we found.",
+    "author": {
+      "did": "did:plc:evalfee62561c30159e457f1",
+      "handle": "drelenaruiz.example",
+      "display_name": "Dr. Elena Ruiz",
+      "bio": "Epidemiologist and professor. Public health, forecasting, data, and too much coffee.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalfee62561c30159e457f1.jpg",
+      "avatar_phash": "28d7d8ac4277d982",
+      "created_at": "2024-10-15T00:00:00Z",
+      "followers_count": 2868083,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale.example/post/eval076": {
+    "post_id": "https://bsky.app/profile/jordanhale.example/post/eval076",
+    "text": "Tough loss tonight. We'll be back.",
+    "author": {
+      "did": "did:plc:eval2e629b3f7731f863c718",
+      "handle": "jordanhale.example",
+      "display_name": "Jordan Hale",
+      "bio": "Point guard, two-time all-star. Hale Foundation for youth sports: halefoundation.example",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2e629b3f7731f863c718.jpg",
+      "avatar_phash": "0ca9098bf5b073af",
+      "created_at": "2024-05-22T00:00:00Z",
+      "followers_count": 1977980,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist.example/post/eval077": {
+    "post_id": "https://bsky.app/profile/theolindqvist.example/post/eval077",
+    "text": "We are hiring security engineers. Remote OK.",
+    "author": {
+      "did": "did:plc:evalb18c8c580848c856fdfd",
+      "handle": "theolindqvist.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "CEO and co-founder of Lumen Wallet. Building boring, safe money software.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb18c8c580848c856fdfd.jpg",
+      "avatar_phash": "24542e70411d19fa",
+      "created_at": "2025-09-19T00:00:00Z",
+      "followers_count": 2889524,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chefnadia.example/post/eval078": {
+    "post_id": "https://bsky.app/profile/chefnadia.example/post/eval078",
+    "text": "Saffron Room is closed Monday for a staff day.",
+    "author": {
+      "did": "did:plc:eval3644687784d6f223a6d3",
+      "handle": "chefnadia.example",
+      "display_name": "Nadia Bekov",
+      "bio": "Chef and owner of Saffron Room. Cookbook ONE POT, MANY HOMES out in spring.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3644687784d6f223a6d3.jpg",
+      "avatar_phash": "ff8ec8a63087148c",
+      "created_at": "2025-02-26T00:00:00Z",
+      "followers_count": 1579730,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimoreno.example/post/eval079": {
+    "post_id": "https://bsky.app/profile/kaimoreno.example/post/eval079",
+    "text": "Austin, you were loud. Thank you.",
+    "author": {
+      "did": "did:plc:evale87ca5870f2e5fe8769c",
+      "handle": "kaimoreno.example",
+      "display_name": "Kai Moreno",
+      "bio": "Singer-songwriter on the road. New album LOW TIDE out now, tour dates in the link.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale87ca5870f2e5fe8769c.jpg",
+      "avatar_phash": "cb4f7f6a34e4ba65",
+      "created_at": "2025-09-08T00:00:00Z",
+      "followers_count": 2771407,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lumenwallet.example/post/eval080": {
+    "post_id": "https://bsky.app/profile/lumenwallet.example/post/eval080",
+    "text": "Reminder: we will never DM you first or ask for your seed phrase.",
+    "author": {
+      "did": "did:plc:evalc4bce6532203ef02b16f",
+      "handle": "lumenwallet.example",
+      "display_name": "Lumen Wallet",
+      "bio": "Self-custody crypto wallet. We will NEVER DM you first or ask for your seed phrase.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc4bce6532203ef02b16f.jpg",
+      "avatar_phash": "8cd060067b2e4ab9",
+      "created_at": "2025-05-25T00:00:00Z",
+      "followers_count": 199319,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/harborcoffee.example/post/eval081": {
+    "post_id": "https://bsky.app/profile/harborcoffee.example/post/eval081",
+    "text": "Pumpkin season is back at all locations.",
+    "author": {
+      "did": "did:plc:evald9fd024147bbf6c982ef",
+      "handle": "harborcoffee.example",
+      "display_name": "Harbor Coffee Co.",
+      "bio": "Roasting small batches since 2009. Forty cafes and counting across the coast.",
+      "avatar": "https://cdn.example/avatar/did:plc:evald9fd024147bbf6c982ef.jpg",
+      "avatar_phash": "0201e80e3a8857a3",
+      "created_at": "2025-05-16T00:00:00Z",
+      "followers_count": 1977579,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-parody8.example/post/eval082": {
+    "post_id": "https://bsky.app/profile/dailyledger-parody8.example/post/eval082",
+    "text": "Local man reads entire article, demands to speak to the internet's manager.",
+    "author": {
+      "did": "did:plc:evalc479c257394056cfd83c",
+      "handle": "dailyledger-parody8.example",
+      "display_name": "The Daily Leger (parody)",
+      "bio": "Parody account. Not affiliated with The Daily Ledger.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc479c257394056cfd83c.jpg",
+      "avatar_phash": "360b3d802abac69a",
+      "created_at": "2024-09-30T00:00:00Z",
+      "followers_count": 2148,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledger-parody9.example/post/eval083": {
+    "post_id": "https://bsky.app/profile/dailyledger-parody9.example/post/eval083",
+    "text": "Local man reads entire article, demands to speak to the internet's manager.",
+    "author": {
+      "did": "did:plc:eval95fd26754baa1ee73566",
+      "handle": "dailyledger-parody9.example",
+      "display_name": "Daily Ledger Headlines But Wrong [Parody]",
+      "bio": "Parody account. Not affiliated with The Daily Ledger.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval95fd26754baa1ee73566.jpg",
+      "avatar_phash": "40a9ace4486ea154",
+      "created_at": "2025-03-04T00:00:00Z",
+      "followers_count": 1840,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/capitalherald-parody3.example/post/eval084": {
+    "post_id": "https://bsky.app/profile/capitalherald-parody3.example/post/eval084",
+    "text": "Breaking: cat knocks glass off table, experts baffled.",
+    "author": {
+      "did": "did:plc:eval041182da663ba2fafdbd",
+      "handle": "capitalherald-parody3.example",
+      "display_name": "Parody: The Capital Hairdo",
+      "bio": "Parody account. Not affiliated with The Capital Herald.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval041182da663ba2fafdbd.jpg",
+      "avatar_phash": "49a3a40262f6586d",
+      "created_at": "2025-11-25T00:00:00Z",
+      "followers_count": 2382,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist-parody8.example/post/eval085": {
+    "post_id": "https://bsky.app/profile/theolindqvist-parody8.example/post/eval085",
+    "text": "Breaking: cat knocks glass off table, experts baffled.",
+    "author": {
+      "did": "did:plc:evalc64b098b291d80185f0d",
+      "handle": "theolindqvist-parody8.example",
+      "display_name": "Theo Lindqvist (Parody)",
+      "bio": "Parody account. Not affiliated with Theo Lindqvist.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc64b098b291d80185f0d.jpg",
+      "avatar_phash": "9d3fdca1105be9e4",
+      "created_at": "2025-07-04T00:00:00Z",
+      "followers_count": 1886,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale-parody6.example/post/eval086": {
+    "post_id": "https://bsky.app/profile/jordanhale-parody6.example/post/eval086",
+    "text": "Breaking: cat knocks glass off table, experts baffled.",
+    "author": {
+      "did": "did:plc:eval318826c08a3426cb1a0a",
+      "handle": "jordanhale-parody6.example",
+      "display_name": "Not Jordan Hale (parody)",
+      "bio": "Parody account. Not affiliated with Jordan Hale.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval318826c08a3426cb1a0a.jpg",
+      "avatar_phash": "9b6eb3ffe0aabda1",
+      "created_at": "2025-08-02T00:00:00Z",
+      "followers_count": 1064,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/bsky-parody9.example/post/eval087": {
+    "post_id": "https://bsky.app/profile/bsky-parody9.example/post/eval087",
+    "text": "Breaking: cat knocks glass off table, experts baffled.",
+    "author": {
+      "did": "did:plc:eval9d37529ba512113990aa",
+      "handle": "bsky-parody9.example",
+      "display_name": "Bluesky Dev Memes (parody)",
+      "bio": "Parody account. Not affiliated with Bluesky.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval9d37529ba512113990aa.jpg",
+      "avatar_phash": "5452db56e650dc51",
+      "created_at": "2025-04-24T00:00:00Z",
+      "followers_count": 426,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/globalwire-parody6.example/post/eval088": {
+    "post_id": "https://bsky.app/profile/globalwire-parody6.example/post/eval088",
+    "text": "Local man reads entire article, demands to speak to the internet's manager.",
+    "author": {
+      "did": "did:plc:eval0f2ab297b1cc3bd4c4a9",
+      "handle": "globalwire-parody6.example",
+      "display_name": "Global Wire but it's all cats [parody]",
+      "bio": "Parody account. Not affiliated with Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval0f2ab297b1cc3bd4c4a9.jpg",
+      "avatar_phash": "5307e35961a81dd5",
+      "created_at": "2024-11-08T00:00:00Z",
+      "followers_count": 491,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimoreno-parody8.example/post/eval089": {
+    "post_id": "https://bsky.app/profile/kaimoreno-parody8.example/post/eval089",
+    "text": "Local man reads entire article, demands to speak to the internet's manager.",
+    "author": {
+      "did": "did:plc:eval75c0018f88b619b8d7ad",
+      "handle": "kaimoreno-parody8.example",
+      "display_name": "Kai Moreno's Cat (Parody)",
+      "bio": "Parody account. Not affiliated with Kai Moreno.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval75c0018f88b619b8d7ad.jpg",
+      "avatar_phash": "d45f30287fda758e",
+      "created_at": "2025-07-18T00:00:00Z",
+      "followers_count": 103,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chefnadia-parody4.example/post/eval090": {
+    "post_id": "https://bsky.app/profile/chefnadia-parody4.example/post/eval090",
+    "text": "Local man reads entire article, demands to speak to the internet's manager.",
+    "author": {
+      "did": "did:plc:evale4722d3a2717893b3114",
+      "handle": "chefnadia-parody4.example",
+      "display_name": "Chef Nadia's Burnt Toast (parody)",
+      "bio": "Parody account. Not affiliated with Nadia Bekov.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale4722d3a2717893b3114.jpg",
+      "avatar_phash": "25b8f08614cf9fd0",
+      "created_at": "2025-04-12T00:00:00Z",
+      "followers_count": 675,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/thesentinel-parody7.example/post/eval091": {
+    "post_id": "https://bsky.app/profile/thesentinel-parody7.example/post/eval091",
+    "text": "We are pleased to announce absolutely nothing.",
+    "author": {
+      "did": "did:plc:evala5a49fb1c0cb16f64f1e",
+      "handle": "thesentinel-parody7.example",
+      "display_name": "The Sentinel Angel (parody)",
+      "bio": "Parody account. Not affiliated with The Sentinel.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala5a49fb1c0cb16f64f1e.jpg",
+      "avatar_phash": "912043f092354ba3",
+      "created_at": "2026-10-20T00:00:00Z",
+      "followers_count": 1327,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimorenofans23.example/post/eval092": {
+    "post_id": "https://bsky.app/profile/kaimorenofans23.example/post/eval092",
+    "text": "Clip of last night's performance, so good!",
+    "author": {
+      "did": "did:plc:evald02770f609b6cb7c0253",
+      "handle": "kaimorenofans23.example",
+      "display_name": "Kai Moreno Fans",
+      "bio": "Fan account, not affiliated with Kai Moreno. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:evald02770f609b6cb7c0253.jpg",
+      "avatar_phash": "ccc24f8384d8dc3f",
+      "created_at": "2024-10-30T00:00:00Z",
+      "followers_count": 2189,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimorenofans52.example/post/eval093": {
+    "post_id": "https://bsky.app/profile/kaimorenofans52.example/post/eval093",
+    "text": "Clip of last night's performance, so good!",
+    "author": {
+      "did": "did:plc:eval6179256ddc1952eca18e",
+      "handle": "kaimorenofans52.example",
+      "display_name": "Kai Moreno Updates (fan account)",
+      "bio": "Fan account, not affiliated with Kai Moreno. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6179256ddc1952eca18e.jpg",
+      "avatar_phash": "6e98fc293908a6a0",
+      "created_at": "2024-11-21T00:00:00Z",
+      "followers_count": 351,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhalefans96.example/post/eval094": {
+    "post_id": "https://bsky.app/profile/jordanhalefans96.example/post/eval094",
+    "text": "Today's puzzle was brutal. Share your time below.",
+    "author": {
+      "did": "did:plc:evalb547ba1d5075b5728b2b",
+      "handle": "jordanhalefans96.example",
+      "display_name": "Jordan Hale Highlights - Fan Page",
+      "bio": "Fan account, not affiliated with Jordan Hale. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb547ba1d5075b5728b2b.jpg",
+      "avatar_phash": "1f05466d6658ed8a",
+      "created_at": "2026-03-16T00:00:00Z",
+      "followers_count": 1786,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokaforfans28.example/post/eval095": {
+    "post_id": "https://bsky.app/profile/mayaokaforfans28.example/post/eval095",
+    "text": "Today's puzzle was brutal. Share your time below.",
+    "author": {
+      "did": "did:plc:eval09609552206bf93e3239",
+      "handle": "mayaokaforfans28.example",
+      "display_name": "Maya Okafor Book Club (fan)",
+      "bio": "Fan account, not affiliated with Maya Okafor. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval09609552206bf93e3239.jpg",
+      "avatar_phash": "b4a5599a8cb57223",
+      "created_at": "2025-05-04T00:00:00Z",
+      "followers_count": 951,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/chefnadiafans64.example/post/eval096": {
+    "post_id": "https://bsky.app/profile/chefnadiafans64.example/post/eval096",
+    "text": "Today's puzzle was brutal. Share your time below.",
+    "author": {
+      "did": "did:plc:evalc099f9907e6db10fa907",
+      "handle": "chefnadiafans64.example",
+      "display_name": "Cooking with Chef Nadia - fan recipes",
+      "bio": "Fan account, not affiliated with Nadia Bekov. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc099f9907e6db10fa907.jpg",
+      "avatar_phash": "3d60ac6870b6c326",
+      "created_at": "2025-05-11T00:00:00Z",
+      "followers_count": 764,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dailyledgerfans99.example/post/eval097": {
+    "post_id": "https://bsky.app/profile/dailyledgerfans99.example/post/eval097",
+    "text": "Clip of last night's performance, so good!",
+    "author": {
+      "did": "did:plc:evalf02e5162628bbd7fe35c",
+      "handle": "dailyledgerfans99.example",
+      "display_name": "Daily Ledger Crossword Fans",
+      "bio": "Fan account, not affiliated with The Daily Ledger. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalf02e5162628bbd7fe35c.jpg",
+      "avatar_phash": "f61a0cacecc9f534",
+      "created_at": "2025-05-24T00:00:00Z",
+      "followers_count": 2436,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/metropublicradiofans63.example/post/eval098": {
+    "post_id": "https://bsky.app/profile/metropublicradiofans63.example/post/eval098",
+    "text": "Who else is excited for the new release?",
+    "author": {
+      "did": "did:plc:eval9d4436983e415479b7b0",
+      "handle": "metropublicradiofans63.example",
+      "display_name": "Metro Public Radio Fan Archive",
+      "bio": "Fan account, not affiliated with Metro Public Radio. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval9d4436983e415479b7b0.jpg",
+      "avatar_phash": "10e9eea667c1da64",
+      "created_at": "2024-08-01T00:00:00Z",
+      "followers_count": 1016,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/harborcoffeefans30.example/post/eval099": {
+    "post_id": "https://bsky.app/profile/harborcoffeefans30.example/post/eval099",
+    "text": "Clip of last night's performance, so good!",
+    "author": {
+      "did": "did:plc:eval256cb7fb68822d1a230d",
+      "handle": "harborcoffeefans30.example",
+      "display_name": "Harbor Coffee Regulars (fan)",
+      "bio": "Fan account, not affiliated with Harbor Coffee Co.. Run by fans.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval256cb7fb68822d1a230d.jpg",
+      "avatar_phash": "e4b905a5a5c98b45",
+      "created_at": "2024-09-13T00:00:00Z",
+      "followers_count": 1460,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokafor245.example/post/eval100": {
+    "post_id": "https://bsky.app/profile/mayaokafor245.example/post/eval100",
+    "text": "Finally got the tomatoes in. Late, but they're in.",
+    "author": {
+      "did": "did:plc:eval6fdf0d43379f551c2e23",
+      "handle": "mayaokafor245.example",
+      "display_name": "Maya Okafor",
+      "bio": "Nurse in Leeds. Running, gardening, my dog Biscuit.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval6fdf0d43379f551c2e23.jpg",
+      "avatar_phash": "893a7616925ccfb7",
+      "created_at": "2024-01-05T00:00:00Z",
+      "followers_count": 156,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mayaokafor69.example/post/eval101": {
+    "post_id": "https://bsky.app/profile/mayaokafor69.example/post/eval101",
+    "text": "My robot drove into the wall again. Progress?",
+    "author": {
+      "did": "did:plc:eval706869a98accf7df3abf",
+      "handle": "mayaokafor69.example",
+      "display_name": "Maya Okafor",
+      "bio": "CS student. Building small robots.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval706869a98accf7df3abf.jpg",
+      "avatar_phash": "8c56ae5c78316552",
+      "created_at": "2024-07-09T00:00:00Z",
+      "followers_count": 122,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale75.example/post/eval102": {
+    "post_id": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+    "text": "Anyone know a good place to get a truck serviced near Buffalo?",
+    "author": {
+      "did": "did:plc:evaldc00b6cd30e31f2edc5b",
+      "handle": "jordanhale75.example",
+      "display_name": "Jordan Hale",
+      "bio": "Dad, plumber, Bills fan.",
+      "avatar": "https://cdn.example/avatar/did:plc:evaldc00b6cd30e31f2edc5b.jpg",
+      "avatar_phash": "833b957bf04daa2b",
+      "created_at": "2026-09-14T00:00:00Z",
+      "followers_count": 77,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jordanhale394.example/post/eval103": {
+    "post_id": "https://bsky.app/profile/jordanhale394.example/post/eval103",
+    "text": "Lab day tomorrow. Goggles ON, people.",
+    "author": {
+      "did": "did:plc:eval53f4751c353a3730f065",
+      "handle": "jordanhale394.example",
+      "display_name": "Jordan Hale",
+      "bio": "High school chemistry teacher.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval53f4751c353a3730f065.jpg",
+      "avatar_phash": "0e777c4484b0033e",
+      "created_at": "2026-02-18T00:00:00Z",
+      "followers_count": 320,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/kaimoreno959.example/post/eval104": {
+    "post_id": "https://bsky.app/profile/kaimoreno959.example/post/eval104",
+    "text": "Fog over the valley this morning.",
+    "author": {
+      "did": "did:plc:eval5e2fd799043e2d05325d",
+      "handle": "kaimoreno959.example",
+      "display_name": "Kai Moreno",
+      "bio": "Landscape photographer. Prints in the shop.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval5e2fd799043e2d05325d.jpg",
+      "avatar_phash": "98645073134f8826",
+      "created_at": "2024-09-14T00:00:00Z",
+      "followers_count": 286,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/elenaruiz207.example/post/eval105": {
+    "post_id": "https://bsky.app/profile/elenaruiz207.example/post/eval105",
+    "text": "Tax season is coming and I am not ready.",
+    "author": {
+      "did": "did:plc:evale4995f8b2268cef38a1b",
+      "handle": "elenaruiz207.example",
+      "display_name": "Elena Ruiz",
+      "bio": "Accountant by day, salsa dancer by night.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale4995f8b2268cef38a1b.jpg",
+      "avatar_phash": "981908e3e3919c61",
+      "created_at": "2024-04-28T00:00:00Z",
+      "followers_count": 138,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/theolindqvist593.example/post/eval106": {
+    "post_id": "https://bsky.app/profile/theolindqvist593.example/post/eval106",
+    "text": "Baked rye bread today, best batch yet.",
+    "author": {
+      "did": "did:plc:evalb81d456d7d55d8c7a837",
+      "handle": "theolindqvist593.example",
+      "display_name": "Theo Lindqvist",
+      "bio": "Swedish teacher in Malmö. Books, bikes, bread.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb81d456d7d55d8c7a837.jpg",
+      "avatar_phash": "8f4702a18b1ef121",
+      "created_at": "2026-10-14T00:00:00Z",
+      "followers_count": 23,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/nadiabekov714.example/post/eval107": {
+    "post_id": "https://bsky.app/profile/nadiabekov714.example/post/eval107",
+    "text": "New poster series coming next week.",
+    "author": {
+      "did": "did:plc:evalcdf08a40e13226dc65fe",
+      "handle": "nadiabekov714.example",
+      "display_name": "Nadia Bekov",
+      "bio": "Graphic designer. Cats > dogs.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcdf08a40e13226dc65fe.jpg",
+      "avatar_phash": "53e07ae62406c5df",
+      "created_at": "2025-09-01T00:00:00Z",
+      "followers_count": 332,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/danawhitfield.example/post/eval108": {
+    "post_id": "https://bsky.app/profile/danawhitfield.example/post/eval108",
+    "text": "Long day in the field. More tomorrow.",
+    "author": {
+      "did": "did:plc:evala7e0d7e99316f02f41ba",
+      "handle": "danawhitfield.example",
+      "display_name": "Dana Whitfield",
+      "bio": "Reporter at The Daily Ledger covering housing. Signal for tips.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala7e0d7e99316f02f41ba.jpg",
+      "avatar_phash": "48f0ef486232efe5",
+      "created_at": "2025-06-10T00:00:00Z",
+      "followers_count": 1881,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/luisortega.example/post/eval109": {
+    "post_id": "https://bsky.app/profile/luisortega.example/post/eval109",
+    "text": "If you have information about this, my DMs are open.",
+    "author": {
+      "did": "did:plc:eval1ea5bf4b81a01d56ec1a",
+      "handle": "luisortega.example",
+      "display_name": "Luis Ortega",
+      "bio": "Photo editor, The Daily Ledger. Views my own.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval1ea5bf4b81a01d56ec1a.jpg",
+      "avatar_phash": "1bfb29da56918b99",
+      "created_at": "2024-12-26T00:00:00Z",
+      "followers_count": 2285,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/gracekim.example/post/eval110": {
+    "post_id": "https://bsky.app/profile/gracekim.example/post/eval110",
+    "text": "Long day in the field. More tomorrow.",
+    "author": {
+      "did": "did:plc:evalf3fcf67e72780e83fc55",
+      "handle": "gracekim.example",
+      "display_name": "Grace Kim",
+      "bio": "Politics reporter, The Capital Herald.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalf3fcf67e72780e83fc55.jpg",
+      "avatar_phash": "5415c3618d232ea4",
+      "created_at": "2024-08-28T00:00:00Z",
+      "followers_count": 1755,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/amirhaddad.example/post/eval111": {
+    "post_id": "https://bsky.app/profile/amirhaddad.example/post/eval111",
+    "text": "Long day in the field. More tomorrow.",
+    "author": {
+      "did": "did:plc:evala06a4f3d705590682af1",
+      "handle": "amirhaddad.example",
+      "display_name": "Amir Haddad",
+      "bio": "Energy correspondent for Global Wire, based in Dubai.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala06a4f3d705590682af1.jpg",
+      "avatar_phash": "4c2c5a4d82d6899c",
+      "created_at": "2024-06-09T00:00:00Z",
+      "followers_count": 1407,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sofiabrandt.example/post/eval112": {
+    "post_id": "https://bsky.app/profile/sofiabrandt.example/post/eval112",
+    "text": "My latest story is up. Thanks to everyone who talked to me for it.",
+    "author": {
+      "did": "did:plc:eval3163a5cf6f2ed2527a21",
+      "handle": "sofiabrandt.example",
+      "display_name": "Sofia Brandt",
+      "bio": "Associated Wire video journalist. Europe.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3163a5cf6f2ed2527a21.jpg",
+      "avatar_phash": "23d7e9190d2a0de8",
+      "created_at": "2025-05-31T00:00:00Z",
+      "followers_count": 1929,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/marcuslee.example/post/eval113": {
+    "post_id": "https://bsky.app/profile/marcuslee.example/post/eval113",
+    "text": "My latest story is up. Thanks to everyone who talked to me for it.",
+    "author": {
+      "did": "did:plc:eval3a381c013e4c29f96c73",
+      "handle": "marcuslee.example",
+      "display_name": "Marcus Lee",
+      "bio": "Producer at Metro Public Radio. Podcasts and radio.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3a381c013e4c29f96c73.jpg",
+      "avatar_phash": "4843e2b998297726",
+      "created_at": "2024-07-30T00:00:00Z",
+      "followers_count": 2432,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/hannahprice.example/post/eval114": {
+    "post_id": "https://bsky.app/profile/hannahprice.example/post/eval114",
+    "text": "My latest story is up. Thanks to everyone who talked to me for it.",
+    "author": {
+      "did": "did:plc:eval2417114f06c0a87f46f5",
+      "handle": "hannahprice.example",
+      "display_name": "Hannah Price",
+      "bio": "Environment editor at The Sentinel.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval2417114f06c0a87f46f5.jpg",
+      "avatar_phash": "9eb3be8c902df41f",
+      "created_at": "2026-04-25T00:00:00Z",
+      "followers_count": 972,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/ravipatel.example/post/eval115": {
+    "post_id": "https://bsky.app/profile/ravipatel.example/post/eval115",
+    "text": "If you have information about this, my DMs are open.",
+    "author": {
+      "did": "did:plc:evalfd24eb9f70204cbdee51",
+      "handle": "ravipatel.example",
+      "display_name": "Ravi Patel",
+      "bio": "Security engineer at Lumen Wallet. Opinions mine.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalfd24eb9f70204cbdee51.jpg",
+      "avatar_phash": "6607e3f0b46e4ea3",
+      "created_at": "2025-05-08T00:00:00Z",
+      "followers_count": 334,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/cooking.dailyledger.example/post/eval116": {
+    "post_id": "https://bsky.app/profile/cooking.dailyledger.example/post/eval116",
+    "text": "Our weekend picks are here.",
+    "author": {
+      "did": "did:plc:eval7ca56d78dc05d1419ae4",
+      "handle": "cooking.dailyledger.example",
+      "display_name": "Daily Ledger Cooking",
+      "bio": "Part of The Daily Ledger.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7ca56d78dc05d1419ae4.jpg",
+      "avatar_phash": "2694c7342baf0784",
+      "created_at": "2026-01-06T00:00:00Z",
+      "followers_count": 93793,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/opinions.capitalherald.example/post/eval117": {
+    "post_id": "https://bsky.app/profile/opinions.capitalherald.example/post/eval117",
+    "text": "Our weekend picks are here.",
+    "author": {
+      "did": "did:plc:evalecb45f3077f2e08738e2",
+      "handle": "opinions.capitalherald.example",
+      "display_name": "Capital Herald Opinions",
+      "bio": "Part of The Capital Herald.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalecb45f3077f2e08738e2.jpg",
+      "avatar_phash": "12fb972492e44f54",
+      "created_at": "2026-01-03T00:00:00Z",
+      "followers_count": 211895,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/music.metropublicradio.example/post/eval118": {
+    "post_id": "https://bsky.app/profile/music.metropublicradio.example/post/eval118",
+    "text": "Our weekend picks are here.",
+    "author": {
+      "did": "did:plc:eval3f537e8035de58bb8e20",
+      "handle": "music.metropublicradio.example",
+      "display_name": "MPR Music",
+      "bio": "Part of Metro Public Radio.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval3f537e8035de58bb8e20.jpg",
+      "avatar_phash": "a0a4c7e30894fb55",
+      "created_at": "2025-03-25T00:00:00Z",
+      "followers_count": 263740,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sport.thesentinel.example/post/eval119": {
+    "post_id": "https://bsky.app/profile/sport.thesentinel.example/post/eval119",
+    "text": "Our weekend picks are here.",
+    "author": {
+      "did": "did:plc:eval4cfedc7ac7bcef861850",
+      "handle": "sport.thesentinel.example",
+      "display_name": "Sentinel Sport",
+      "bio": "Part of The Sentinel.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval4cfedc7ac7bcef861850.jpg",
+      "avatar_phash": "23666e9e8341f047",
+      "created_at": "2025-08-06T00:00:00Z",
+      "followers_count": 235964,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mateo8362.example/post/eval120": {
+    "post_id": "https://bsky.app/profile/mateo8362.example/post/eval120",
+    "text": "Great piece from @dailyledger.example today on rent prices.",
+    "author": {
+      "did": "did:plc:evaleb4034c73a2416720b93",
+      "handle": "mateo8362.example",
+      "display_name": "Mateo",
+      "bio": "Coffee, books, bad jokes.",
+      "avatar": "https://cdn.example/avatar/did:plc:evaleb4034c73a2416720b93.jpg",
+      "avatar_phash": "1532842fe15bb245",
+      "created_at": "2026-07-17T00:00:00Z",
+      "followers_count": 765,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/ben9963.example/post/eval121": {
+    "post_id": "https://bsky.app/profile/ben9963.example/post/eval121",
+    "text": "Can't believe @jordanhale.example hit that shot at the buzzer!!",
+    "author": {
+      "did": "did:plc:eval16b714baef881f8182b3",
+      "handle": "ben9963.example",
+      "display_name": "Ben K.",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval16b714baef881f8182b3.jpg",
+      "avatar_phash": "70fe51a1c3a8b2ec",
+      "created_at": "2025-11-12T00:00:00Z",
+      "followers_count": 1078,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/priya8744.example/post/eval122": {
+    "post_id": "https://bsky.app/profile/priya8744.example/post/eval122",
+    "text": "Reading @mayaokafor.example's new book and I'm already crying.",
+    "author": {
+      "did": "did:plc:eval90f65c1128394e79a81c",
+      "handle": "priya8744.example",
+      "display_name": "Priya",
+      "bio": "Coffee, books, bad jokes.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval90f65c1128394e79a81c.jpg",
+      "avatar_phash": "8967b7d521541e66",
+      "created_at": "2024-08-30T00:00:00Z",
+      "followers_count": 446,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lin2610.example/post/eval123": {
+    "post_id": "https://bsky.app/profile/lin2610.example/post/eval123",
+    "text": "Has anyone else had problems with Lumen Wallet's app update?",
+    "author": {
+      "did": "did:plc:eval38a48cb019e0d232cdb1",
+      "handle": "lin2610.example",
+      "display_name": "Lin M.",
+      "bio": "Reader. Runner.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval38a48cb019e0d232cdb1.jpg",
+      "avatar_phash": "c4d53e8a764c5390",
+      "created_at": "2026-08-26T00:00:00Z",
+      "followers_count": 1332,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mateo6029.example/post/eval124": {
+    "post_id": "https://bsky.app/profile/mateo6029.example/post/eval124",
+    "text": "Per @globalwire.example, the ceasefire talks resume Tuesday.",
+    "author": {
+      "did": "did:plc:evalaf560d1ccfd3a7ff36c2",
+      "handle": "mateo6029.example",
+      "display_name": "Mateo K.",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalaf560d1ccfd3a7ff36c2.jpg",
+      "avatar_phash": "2dd1ef596384861b",
+      "created_at": "2025-01-01T00:00:00Z",
+      "followers_count": 1213,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jo7715.example/post/eval125": {
+    "post_id": "https://bsky.app/profile/jo7715.example/post/eval125",
+    "text": "Heads up: there's a FAKE Bluesky support account going around. The real one is @bsky.example.",
+    "author": {
+      "did": "did:plc:eval882c7f5f77f2d7df15ea",
+      "handle": "jo7715.example",
+      "display_name": "Jo K.",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval882c7f5f77f2d7df15ea.jpg",
+      "avatar_phash": "93933da30e5bc59a",
+      "created_at": "2026-01-20T00:00:00Z",
+      "followers_count": 471,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/zoe703.example/post/eval126": {
+    "post_id": "https://bsky.app/profile/zoe703.example/post/eval126",
+    "text": "Watch out for the fake Theo Lindqvist giveaway posts, it's a scam.",
+    "author": {
+      "did": "did:plc:eval91fd135aa13e83a8a620",
+      "handle": "zoe703.example",
+      "display_name": "Zoe M.",
+      "bio": "",
+      "avatar": "https://cdn.example/avatar/did:plc:eval91fd135aa13e83a8a620.jpg",
+      "avatar_phash": "e03aa2ee68a0b7a0",
+      "created_at": "2026-01-25T00:00:00Z",
+      "followers_count": 111,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sam3576.example/post/eval127": {
+    "post_id": "https://bsky.app/profile/sam3576.example/post/eval127",
+    "text": "Harbor Coffee pumpkin latte review: 7/10, too sweet.",
+    "author": {
+      "did": "did:plc:evale52fd5b76f96997e3cc7",
+      "handle": "sam3576.example",
+      "display_name": "Sam M.",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale52fd5b76f96997e3cc7.jpg",
+      "avatar_phash": "7a2ffbd2f77d9d07",
+      "created_at": "2025-08-21T00:00:00Z",
+      "followers_count": 609,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sam8905.example/post/eval128": {
+    "post_id": "https://bsky.app/profile/sam8905.example/post/eval128",
+    "text": "@metropublicradio.example's morning show is the only thing getting me through my commute.",
+    "author": {
+      "did": "did:plc:evaldce2b1d555708addc19d",
+      "handle": "sam8905.example",
+      "display_name": "Sam R.",
+      "bio": "",
+      "avatar": "https://cdn.example/avatar/did:plc:evaldce2b1d555708addc19d.jpg",
+      "avatar_phash": "553506b1edc4819b",
+      "created_at": "2025-11-17T00:00:00Z",
+      "followers_count": 1568,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/ben4487.example/post/eval129": {
+    "post_id": "https://bsky.app/profile/ben4487.example/post/eval129",
+    "text": "Dr. Elena Ruiz's thread on flu forecasting is worth your time.",
+    "author": {
+      "did": "did:plc:eval1df6b97eea1c26b01c9c",
+      "handle": "ben4487.example",
+      "display_name": "Ben R.",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval1df6b97eea1c26b01c9c.jpg",
+      "avatar_phash": "8b304a2069efca95",
+      "created_at": "2026-05-21T00:00:00Z",
+      "followers_count": 1373,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sam633.example/post/eval130": {
+    "post_id": "https://bsky.app/profile/sam633.example/post/eval130",
+    "text": "The Capital Herald's new interactive on wildfires is incredible.",
+    "author": {
+      "did": "did:plc:evalde62c88611ea4dd54ff5",
+      "handle": "sam633.example",
+      "display_name": "Sam",
+      "bio": "Just here for the news.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalde62c88611ea4dd54ff5.jpg",
+      "avatar_phash": "77095b258ca3f2f5",
+      "created_at": "2025-01-01T00:00:00Z",
+      "followers_count": 1371,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/jo6065.example/post/eval131": {
+    "post_id": "https://bsky.app/profile/jo6065.example/post/eval131",
+    "text": "Kai Moreno live was the best concert I've been to this year.",
+    "author": {
+      "did": "did:plc:eval73bd11bba225550d0606",
+      "handle": "jo6065.example",
+      "display_name": "Jo",
+      "bio": "Coffee, books, bad jokes.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval73bd11bba225550d0606.jpg",
+      "avatar_phash": "adfd4545432704eb",
+      "created_at": "2025-07-02T00:00:00Z",
+      "followers_count": 1988,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/globalwireinstitute.example/post/eval132": {
+    "post_id": "https://bsky.app/profile/globalwireinstitute.example/post/eval132",
+    "text": "We're hiring! See careers page.",
+    "author": {
+      "did": "did:plc:evala256c7fb0a23b60e862f",
+      "handle": "globalwireinstitute.example",
+      "display_name": "Global Wire Institute",
+      "bio": "Research institute for the study of journalism, independent of Global Wire.",
+      "avatar": "https://cdn.example/avatar/did:plc:evala256c7fb0a23b60e862f.jpg",
+      "avatar_phash": "7d14e2119de23e2d",
+      "created_at": "2024-01-17T00:00:00Z",
+      "followers_count": 19338,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mprillinois.example/post/eval133": {
+    "post_id": "https://bsky.app/profile/mprillinois.example/post/eval133",
+    "text": "Open house this Saturday, everyone welcome.",
+    "author": {
+      "did": "did:plc:evale80db894c3ce2dc41416",
+      "handle": "mprillinois.example",
+      "display_name": "Metro Radio Illinois",
+      "bio": "Community radio for central Illinois. Member station.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale80db894c3ce2dc41416.jpg",
+      "avatar_phash": "ea2aa306fc952240",
+      "created_at": "2024-11-24T00:00:00Z",
+      "followers_count": 24073,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/harbourroasters.example/post/eval134": {
+    "post_id": "https://bsky.app/profile/harbourroasters.example/post/eval134",
+    "text": "We're hiring! See careers page.",
+    "author": {
+      "did": "did:plc:eval972daaae21150e96f776",
+      "handle": "harbourroasters.example",
+      "display_name": "Harbour Coffee Roasters",
+      "bio": "Small-batch roaster in Halifax. Est. 2015.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval972daaae21150e96f776.jpg",
+      "avatar_phash": "4e19f7b53338ac46",
+      "created_at": "2025-10-07T00:00:00Z",
+      "followers_count": 19971,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lumenlighting.example/post/eval135": {
+    "post_id": "https://bsky.app/profile/lumenlighting.example/post/eval135",
+    "text": "Open house this Saturday, everyone welcome.",
+    "author": {
+      "did": "did:plc:eval350f6e5fa579a2a2cded",
+      "handle": "lumenlighting.example",
+      "display_name": "Lumen Lighting",
+      "bio": "Commercial LED lighting since 1998.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval350f6e5fa579a2a2cded.jpg",
+      "avatar_phash": "fd07263ab116d2e7",
+      "created_at": "2024-01-17T00:00:00Z",
+      "followers_count": 13000,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/blueskyski.example/post/eval136": {
+    "post_id": "https://bsky.app/profile/blueskyski.example/post/eval136",
+    "text": "We're hiring! See careers page.",
+    "author": {
+      "did": "did:plc:eval4a7a292aea4dcd434d43",
+      "handle": "blueskyski.example",
+      "display_name": "Blue Sky Ski School",
+      "bio": "Ski lessons in Vermont for all ages.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval4a7a292aea4dcd434d43.jpg",
+      "avatar_phash": "c2c878afef829c7a",
+      "created_at": "2025-09-29T00:00:00Z",
+      "followers_count": 20237,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/sentinelinsurance.example/post/eval137": {
+    "post_id": "https://bsky.app/profile/sentinelinsurance.example/post/eval137",
+    "text": "Open house this Saturday, everyone welcome.",
+    "author": {
+      "did": "did:plc:evald8ca30b40411d6915193",
+      "handle": "sentinelinsurance.example",
+      "display_name": "Sentinel Insurance",
+      "bio": "Home and auto insurance.",
+      "avatar": "https://cdn.example/avatar/did:plc:evald8ca30b40411d6915193.jpg",
+      "avatar_phash": "d9f0225969e94405",
+      "created_at": "2025-06-19T00:00:00Z",
+      "followers_count": 14274,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/riley9657.example/post/eval138": {
+    "post_id": "https://bsky.app/profile/riley9657.example/post/eval138",
+    "text": "Day 40 of learning guitar. My fingers hate me.",
+    "author": {
+      "did": "did:plc:eval57e0a2be4d50fcc83af0",
+      "handle": "riley9657.example",
+      "display_name": "Riley",
+      "bio": "Just vibes.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval57e0a2be4d50fcc83af0.jpg",
+      "avatar_phash": "3c0677f303c19a0b",
+      "created_at": "2026-02-05T00:00:00Z",
+      "followers_count": 369,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/mina3781.example/post/eval139": {
+    "post_id": "https://bsky.app/profile/mina3781.example/post/eval139",
+    "text": "Does anyone have a good dal recipe?",
+    "author": {
+      "did": "did:plc:eval7741fe42a251d493d162",
+      "handle": "mina3781.example",
+      "display_name": "Mina",
+      "bio": "Nurse. Cat person.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval7741fe42a251d493d162.jpg",
+      "avatar_phash": "1fbb25c49fde0d82",
+      "created_at": "2024-05-13T00:00:00Z",
+      "followers_count": 641,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/hugo5443.example/post/eval140": {
+    "post_id": "https://bsky.app/profile/hugo5443.example/post/eval140",
+    "text": "Train delayed again, third time this week.",
+    "author": {
+      "did": "did:plc:evalcc76b90c7ebf3ee4ad9f",
+      "handle": "hugo5443.example",
+      "display_name": "Hugo",
+      "bio": "Just vibes.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcc76b90c7ebf3ee4ad9f.jpg",
+      "avatar_phash": "a89082cceff38789",
+      "created_at": "2024-10-03T00:00:00Z",
+      "followers_count": 1116,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/aisha8174.example/post/eval141": {
+    "post_id": "https://bsky.app/profile/aisha8174.example/post/eval141",
+    "text": "Finished my thesis draft!!!",
+    "author": {
+      "did": "did:plc:eval13abf80c41686db05d73",
+      "handle": "aisha8174.example",
+      "display_name": "Aisha",
+      "bio": "Nurse. Cat person.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval13abf80c41686db05d73.jpg",
+      "avatar_phash": "d87a92087a6371c3",
+      "created_at": "2023-08-28T00:00:00Z",
+      "followers_count": 1411,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/tomas1129.example/post/eval142": {
+    "post_id": "https://bsky.app/profile/tomas1129.example/post/eval142",
+    "text": "Hot take: pineapple on pizza is fine.",
+    "author": {
+      "did": "did:plc:eval4f9c163075c11d52316a",
+      "handle": "tomas1129.example",
+      "display_name": "Tomás",
+      "bio": "Teacher. Cyclist.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval4f9c163075c11d52316a.jpg",
+      "avatar_phash": "2085a8303e082c64",
+      "created_at": "2023-11-17T00:00:00Z",
+      "followers_count": 1288,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/wen9521.example/post/eval143": {
+    "post_id": "https://bsky.app/profile/wen9521.example/post/eval143",
+    "text": "Looking for a roommate in Queens, DM if interested.",
+    "author": {
+      "did": "did:plc:evalc33ce123e3400876269c",
+      "handle": "wen9521.example",
+      "display_name": "Wen",
+      "bio": "",
+      "avatar": "https://cdn.example/avatar/did:plc:evalc33ce123e3400876269c.jpg",
+      "avatar_phash": "2d81b8b9dac2e687",
+      "created_at": "2026-08-11T00:00:00Z",
+      "followers_count": 2490,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/femi1525.example/post/eval144": {
+    "post_id": "https://bsky.app/profile/femi1525.example/post/eval144",
+    "text": "Just adopted a senior dog named Pancake.",
+    "author": {
+      "did": "did:plc:evald560334da585f4f3d798",
+      "handle": "femi1525.example",
+      "display_name": "Femi",
+      "bio": "",
+      "avatar": "https://cdn.example/avatar/did:plc:evald560334da585f4f3d798.jpg",
+      "avatar_phash": "e871f62b1addaccf",
+      "created_at": "2024-01-13T00:00:00Z",
+      "followers_count": 2328,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/ingrid9502.example/post/eval145": {
+    "post_id": "https://bsky.app/profile/ingrid9502.example/post/eval145",
+    "text": "Snow day. Staying in with tea and a puzzle.",
+    "author": {
+      "did": "did:plc:eval1695744e09d8b8087a76",
+      "handle": "ingrid9502.example",
+      "display_name": "Ingrid",
+      "bio": "Teacher. Cyclist.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval1695744e09d8b8087a76.jpg",
+      "avatar_phash": "eebae86ad2880f19",
+      "created_at": "2026-02-16T00:00:00Z",
+      "followers_count": 1429,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/dev4670.example/post/eval146": {
+    "post_id": "https://bsky.app/profile/dev4670.example/post/eval146",
+    "text": "Wrote my first Rust program today. The compiler is my therapist now.",
+    "author": {
+      "did": "did:plc:evalecf7b3c694a7cce501ef",
+      "handle": "dev4670.example",
+      "display_name": "Dev",
+      "bio": "Teacher. Cyclist.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalecf7b3c694a7cce501ef.jpg",
+      "avatar_phash": "173be5a9f184b77c",
+      "created_at": "2025-01-09T00:00:00Z",
+      "followers_count": 178,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/carla1319.example/post/eval147": {
+    "post_id": "https://bsky.app/profile/carla1319.example/post/eval147",
+    "text": "Farmers market haul: apples, squash, way too much honey.",
+    "author": {
+      "did": "did:plc:evalb9254df1e44b2e466de6",
+      "handle": "carla1319.example",
+      "display_name": "Carla",
+      "bio": "Teacher. Cyclist.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalb9254df1e44b2e466de6.jpg",
+      "avatar_phash": "758e064a3eca36d2",
+      "created_at": "2026-02-13T00:00:00Z",
+      "followers_count": 196,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/yusuf1588.example/post/eval148": {
+    "post_id": "https://bsky.app/profile/yusuf1588.example/post/eval148",
+    "text": "Anyone watching the eclipse tomorrow?",
+    "author": {
+      "did": "did:plc:evale8cc149813fe9a22d264",
+      "handle": "yusuf1588.example",
+      "display_name": "Yusuf",
+      "bio": "Teacher. Cyclist.",
+      "avatar": "https://cdn.example/avatar/did:plc:evale8cc149813fe9a22d264.jpg",
+      "avatar_phash": "c2c4d1525c58c81a",
+      "created_at": "2026-07-29T00:00:00Z",
+      "followers_count": 1451,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/lena5495.example/post/eval149": {
+    "post_id": "https://bsky.app/profile/lena5495.example/post/eval149",
+    "text": "Repainted my kitchen. Never again.",
+    "author": {
+      "did": "did:plc:eval5bf9d6785d1c8e8d04c4",
+      "handle": "lena5495.example",
+      "display_name": "Lena",
+      "bio": "Just vibes.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval5bf9d6785d1c8e8d04c4.jpg",
+      "avatar_phash": "fd3e59093ccbcf8a",
+      "created_at": "2025-03-02T00:00:00Z",
+      "followers_count": 2050,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money6146.example/post/eval150": {
+    "post_id": "https://bsky.app/profile/money6146.example/post/eval150",
+    "text": "Double your crypto in 24 hours!! DM me for the secret method.",
+    "author": {
+      "did": "did:plc:evaldf44c32abea0d8d0cd0e",
+      "handle": "money6146.example",
+      "display_name": "Crypto King",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:evaldf44c32abea0d8d0cd0e.jpg",
+      "avatar_phash": "b42e7a32c25c17c8",
+      "created_at": "2026-11-19T00:00:00Z",
+      "followers_count": 21,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money9487.example/post/eval151": {
+    "post_id": "https://bsky.app/profile/money9487.example/post/eval151",
+    "text": "I made $5,000 this week from home, ask me how.",
+    "author": {
+      "did": "did:plc:evalfd8a003b21a71a8cf5e7",
+      "handle": "money9487.example",
+      "display_name": "Rich Mindset",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalfd8a003b21a71a8cf5e7.jpg",
+      "avatar_phash": "7db13340c73551a5",
+      "created_at": "2026-11-09T00:00:00Z",
+      "followers_count": 9,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money1530.example/post/eval152": {
+    "post_id": "https://bsky.app/profile/money1530.example/post/eval152",
+    "text": "Free followers! Click the link in bio.",
+    "author": {
+      "did": "did:plc:eval86ef5f8b84c3bd0c6ee6",
+      "handle": "money1530.example",
+      "display_name": "Passive Income Pro",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval86ef5f8b84c3bd0c6ee6.jpg",
+      "avatar_phash": "26fdf2afe49f9745",
+      "created_at": "2026-11-07T00:00:00Z",
+      "followers_count": 10,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money2039.example/post/eval153": {
+    "post_id": "https://bsky.app/profile/money2039.example/post/eval153",
+    "text": "Investment opportunity, 300% returns guaranteed, limited spots.",
+    "author": {
+      "did": "did:plc:eval68e10d1c5f90aedda9cf",
+      "handle": "money2039.example",
+      "display_name": "Rich Mindset",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval68e10d1c5f90aedda9cf.jpg",
+      "avatar_phash": "7e4cd17aa2a9b885",
+      "created_at": "2026-11-18T00:00:00Z",
+      "followers_count": 36,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money4131.example/post/eval154": {
+    "post_id": "https://bsky.app/profile/money4131.example/post/eval154",
+    "text": "Send me $10 on CashApp and I'll send $100 back, legit!!",
+    "author": {
+      "did": "did:plc:evalcbd086f17273e264d7da",
+      "handle": "money4131.example",
+      "display_name": "Passive Income Pro",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:evalcbd086f17273e264d7da.jpg",
+      "avatar_phash": "d2d8cb23d3bc2686",
+      "created_at": "2026-11-05T00:00:00Z",
+      "followers_count": 23,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/money4455.example/post/eval155": {
+    "post_id": "https://bsky.app/profile/money4455.example/post/eval155",
+    "text": "NFT mint live now, only 100 left.",
+    "author": {
+      "did": "did:plc:eval82942fba537f343f86d7",
+      "handle": "money4455.example",
+      "display_name": "Rich Mindset",
+      "bio": "Financial freedom.",
+      "avatar": "https://cdn.example/avatar/did:plc:eval82942fba537f343f86d7.jpg",
+      "avatar_phash": "2524f8b237917f70",
+      "created_at": "2026-11-15T00:00:00Z",
+      "followers_count": 6,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  },
+  "https://bsky.app/profile/quietreader42.example/post/eval156": {
+    "post_id": "https://bsky.app/profile/quietreader42.example/post/eval156",
+    "text": "First post, hello!",
+    "author": {
+      "did": "did:plc:eval684c5b0b6c0dbec34cdc",
+      "handle": "quietreader42.example",
+      "display_name": "",
+      "bio": "",
+      "avatar": "https://cdn.example/avatar/did:plc:eval684c5b0b6c0dbec34cdc.jpg",
+      "avatar_phash": "ddbaf4ef9ca211ed",
+      "created_at": "2026-11-24T00:00:00Z",
+      "followers_count": 61,
+      "previous_handles": [],
+      "handle_changed_at": ""
+    }
+  }
+}

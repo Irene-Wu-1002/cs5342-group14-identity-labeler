@@ -1,0 +1,42 @@
+{
+  "started_at_utc": "2026-11-30T01:37:08.093281+00:00",
+  "data_file": "/Users/wuyuying/Documents/Cornell Tech/Trust & Safety/bluesky-identity-labeler/data.csv",
+  "data_sha256": "b80790a769d580faa97d379af6a2f45f0f1ceb03e69474367d1c2bb431ac7ce4",
+  "split": "test",
+  "selected_urls_sha256": "2356475ebcf26c3f5674dbe880ac765df425e9c225caeba25b2709bbe6f3fe3e",
+  "inputs": {
+    "snapshots.json": "a72a92a95d27929a0c30d23c75ea8235058ef02ec7d9c0bbf583418851a8a3e9",
+    "protected_identities.json": "07bc1f47ddef2e64a8d6a6be5a8f2a7e9f926eb3ced7feeb3f2762ceac26cef5"
+  },
+  "current_source": {
+    "policy_proposal_labeler.py": "f5982a52073feef8325bfaa842fd2dd3bce20ee4f7873e06f524b2ad14c5db63",
+    "identity_labeler/__init__.py": "204a88e25650b7709522f9ecbb592c97fb3df395ced64fc5f0b0a88473bca2b8",
+    "identity_labeler/advanced.py": "08f7d772465187dffc4427201d30d8cc30f7c80642a5a02fdfd0c3ef54bfb614",
+    "identity_labeler/client.py": "070664a57528c04585861b3b5eb1a38b08deedf0730c0d250f5b128db72ebcc4",
+    "identity_labeler/engine.py": "4eb1e8ce7d82891278db4edec63a538afcc8cc534948f841c783c454a919b50b",
+    "identity_labeler/io.py": "e63b81cce06c69c98447a7a98b5a314def8f9813c08d1413ec0f706bf7cc97ca",
+    "identity_labeler/models.py": "ddabdc65d1341db7083ac8f5c15558abb058c7849499ed1192aa21022108e83a",
+    "identity_labeler/runner.py": "7e509bc0120027c47efcaf184ad73ad2bcccd1b5b395fde4b170a4e9fcf140f0",
+    "identity_labeler/signals.py": "512142a972770be24d9853112eccce073062eb47132c1f9e29fba32c5c2e57a6",
+    "run_experiment.py": "a0a49071a0234a267233b642c779fbd79b0cb2c7a9fd82a347b00650fb193f89",
+    "evaluate.py": "f44be5f687e4d4a320c0f600b047561d3084bdd15c29eea8d2634fca0ac584fb"
+  },
+  "python": "3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-15.6-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "mode": "offline",
+  "baseline_archive_sha256": "3983f0dbd1a92547f7389adc466dc7433d3e18e6c716a545ff4a254634744874",
+  "baseline_source": {
+    "policy_proposal_labeler.py": "f5982a52073feef8325bfaa842fd2dd3bce20ee4f7873e06f524b2ad14c5db63",
+    "identity_labeler/__init__.py": "204a88e25650b7709522f9ecbb592c97fb3df395ced64fc5f0b0a88473bca2b8",
+    "identity_labeler/advanced.py": "08f7d772465187dffc4427201d30d8cc30f7c80642a5a02fdfd0c3ef54bfb614",
+    "identity_labeler/client.py": "070664a57528c04585861b3b5eb1a38b08deedf0730c0d250f5b128db72ebcc4",
+    "identity_labeler/engine.py": "d444bc6f6dc181c19af8a1a2c447bb317ba91d24e5e1975cf3897b8b02a70c05",
+    "identity_labeler/io.py": "02933793565754a9b64586cfa400f59d48222e47989738eb189eaa3b4944232a",
+    "identity_labeler/models.py": "fb625e60f2cda6952b44257424a74119d54ce834074857cc277fb52d8657d8f3",
+    "identity_labeler/runner.py": "7e509bc0120027c47efcaf184ad73ad2bcccd1b5b395fde4b170a4e9fcf140f0",
+    "identity_labeler/signals.py": "d7aca6d271c0927e133b7cbc2978b86c1c577017d9007fbfd01e72bb1d318fb0"
+  },
+  "completed_at_utc": "2026-11-30T01:37:14.013427+00:00"
+}

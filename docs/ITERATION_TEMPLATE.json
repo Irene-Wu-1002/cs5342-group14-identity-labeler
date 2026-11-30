@@ -1,0 +1,15 @@
+{
+  "title": "TODO: Short title for this improvement",
+  "original_name": "TODO: Original code/policy version name",
+  "motivation": "TODO: What problem was observed in the previous version, and why change it?",
+  "policy_changes": [
+    "TODO: Describe changes to policy definitions, exceptions, or decision order. State explicitly if policy is unchanged."
+  ],
+  "implementation_changes": [
+    "TODO: Describe code and test changes. Include implemented capabilities only."
+  ],
+  "limitations": [
+    "TODO: Remaining errors, tradeoffs, and next steps."
+  ],
+  "presentation_note": "TODO: Suggested presentation wording. Use the generated results for numerical claims."
+}

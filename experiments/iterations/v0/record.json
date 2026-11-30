@@ -1,0 +1,2087 @@
+{
+  "version": 0,
+  "recorded_at_utc": "2026-11-30T03:11:50.895004+00:00",
+  "measured_at_local": "2026-11-29T17:37:14.013427-08:00",
+  "notes": {
+    "title": "Initial rule-based baseline",
+    "original_name": "Frozen baseline v1",
+    "motivation": "Establish explainable, reproducible offline identity-risk decisions and examine gaps in name/handle similarity, official claims, copied bios, and disclosure rules. This is the starting version, so there is no improvement delta against an earlier version.",
+    "policy_changes": [
+      "Initial policy: resemblance creates a candidate; additional corroboration is required for needs_review. A shared name without corroboration can receive allow.",
+      "Complete parody/fan disclosure receives allow; disclosure in only the name or bio receives disclosure_needed. Missing identity information required by the initial policy causes abstention."
+    ],
+    "implementation_changes": [
+      "Build the offline CSV -> snapshot -> profile/reference comparison -> labels and explanations pipeline.",
+      "Use the existing frozen baseline source.zip and preserved benchmark predictions as V0 evidence; this log recomputes prediction metrics against gold labels."
+    ],
+    "limitations": [
+      "The 156-case benchmark is synthetic development data, not independent unseen validation.",
+      "Official-claim and disclosure recognition are relatively narrow; some title, role, and Unicode variants are missed.",
+      "Avatar similarity, actual rename history, and scam semantics in post text are not used."
+    ],
+    "presentation_note": "We started with an explainable rule-based baseline. It correctly classified 129 of 156 synthetic cases, giving us concrete errors to guide how the policy should be translated into rules rather than simply adding more keywords."
+  },
+  "imported": true,
+  "original_run": "/Users/wuyuying/Documents/Cornell Tech/Trust & Safety/bluesky-identity-labeler/experiments/results/benchmark_v2",
+  "side": "baseline",
+  "split": "test",
+  "source_status": "Frozen baseline source.zip is saved and verified; the labeler can be rerun.",
+  "source_hashes": {
+    "policy_proposal_labeler.py": "f5982a52073feef8325bfaa842fd2dd3bce20ee4f7873e06f524b2ad14c5db63",
+    "identity_labeler/__init__.py": "204a88e25650b7709522f9ecbb592c97fb3df395ced64fc5f0b0a88473bca2b8",
+    "identity_labeler/advanced.py": "08f7d772465187dffc4427201d30d8cc30f7c80642a5a02fdfd0c3ef54bfb614",
+    "identity_labeler/client.py": "070664a57528c04585861b3b5eb1a38b08deedf0730c0d250f5b128db72ebcc4",
+    "identity_labeler/engine.py": "d444bc6f6dc181c19af8a1a2c447bb317ba91d24e5e1975cf3897b8b02a70c05",
+    "identity_labeler/io.py": "02933793565754a9b64586cfa400f59d48222e47989738eb189eaa3b4944232a",
+    "identity_labeler/models.py": "fb625e60f2cda6952b44257424a74119d54ce834074857cc277fb52d8657d8f3",
+    "identity_labeler/runner.py": "7e509bc0120027c47efcaf184ad73ad2bcccd1b5b395fde4b170a4e9fcf140f0",
+    "identity_labeler/signals.py": "d7aca6d271c0927e133b7cbc2978b86c1c577017d9007fbfd01e72bb1d318fb0"
+  },
+  "source_archive_sha256": "3983f0dbd1a92547f7389adc466dc7433d3e18e6c716a545ff4a254634744874",
+  "evaluation_signature": {
+    "selected_gold_and_cases": "0d53b5231b3b6b898ebd94479b8c3ae8f5e8be9deb6d89f696ace91545b25279",
+    "inputs": {
+      "snapshots.json": "a72a92a95d27929a0c30d23c75ea8235058ef02ec7d9c0bbf583418851a8a3e9",
+      "protected_identities.json": "07bc1f47ddef2e64a8d6a6be5a8f2a7e9f926eb3ced7feeb3f2762ceac26cef5"
+    }
+  },
+  "metrics": {
+    "total": 156,
+    "correct": 129,
+    "exact_accuracy": 0.8269230769230769,
+    "covered": 154,
+    "coverage": 0.9871794871794872,
+    "selective_accuracy": 0.8376623376623377,
+    "errors": 0,
+    "abstentions": 2,
+    "per_class": {
+      "allow": {
+        "support": 91,
+        "tp": 89,
+        "fp": 24,
+        "fn": 2,
+        "abstentions_or_errors": 1,
+        "precision": 0.7876106194690266,
+        "recall": 0.978021978021978,
+        "f1": 0.8725490196078431
+      },
+      "disclosure_needed": {
+        "support": 9,
+        "tp": 7,
+        "fp": 1,
+        "fn": 2,
+        "abstentions_or_errors": 0,
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1": 0.8235294117647058
+      },
+      "needs_review": {
+        "support": 56,
+        "tp": 33,
+        "fp": 0,
+        "fn": 23,
+        "abstentions_or_errors": 1,
+        "precision": 1.0,
+        "recall": 0.5892857142857143,
+        "f1": 0.7415730337078652
+      }
+    },
+    "confusion": {
+      "allow": {
+        "allow": 89,
+        "disclosure_needed": 1,
+        "needs_review": 0,
+        "insufficient_data": 1,
+        "error": 0
+      },
+      "disclosure_needed": {
+        "allow": 2,
+        "disclosure_needed": 7,
+        "needs_review": 0,
+        "insufficient_data": 0,
+        "error": 0
+      },
+      "needs_review": {
+        "allow": 22,
+        "disclosure_needed": 0,
+        "needs_review": 33,
+        "insufficient_data": 1,
+        "error": 0
+      },
+      "insufficient_data": {
+        "allow": 0,
+        "disclosure_needed": 0,
+        "needs_review": 0,
+        "insufficient_data": 0,
+        "error": 0
+      }
+    },
+    "by_case_type": {
+      "affiliated_staff": {
+        "correct": 8,
+        "total": 8
+      },
+      "copied_profile": {
+        "correct": 3,
+        "total": 8
+      },
+      "disclosed_fan": {
+        "correct": 8,
+        "total": 8
+      },
+      "disclosed_parody": {
+        "correct": 10,
+        "total": 10
+      },
+      "disclosure_bio_only": {
+        "correct": 5,
+        "total": 5
+      },
+      "disclosure_name_only": {
+        "correct": 2,
+        "total": 4
+      },
+      "empty_display_name_lookalike": {
+        "correct": 0,
+        "total": 1
+      },
+      "empty_display_name_ordinary": {
+        "correct": 0,
+        "total": 1
+      },
+      "fake_platform_support": {
+        "correct": 0,
+        "total": 5
+      },
+      "genuine_reference": {
+        "correct": 16,
+        "total": 16
+      },
+      "homoglyph_display_name": {
+        "correct": 2,
+        "total": 3
+      },
+      "homoglyph_handle": {
+        "correct": 5,
+        "total": 5
+      },
+      "identity_churn": {
+        "correct": 5,
+        "total": 6
+      },
+      "invisible_char_name": {
+        "correct": 4,
+        "total": 4
+      },
+      "lookalike_handle_copied_bio": {
+        "correct": 4,
+        "total": 10
+      },
+      "mentions_reference": {
+        "correct": 12,
+        "total": 12
+      },
+      "moved_account_claim": {
+        "correct": 6,
+        "total": 6
+      },
+      "official_subaccount": {
+        "correct": 4,
+        "total": 4
+      },
+      "same_name_ordinary": {
+        "correct": 7,
+        "total": 8
+      },
+      "scam_impersonation": {
+        "correct": 4,
+        "total": 8
+      },
+      "scam_without_impersonation": {
+        "correct": 6,
+        "total": 6
+      },
+      "similar_distinct_entity": {
+        "correct": 6,
+        "total": 6
+      },
+      "unrelated_ordinary": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    "latency_ms": {
+      "mean": 1.005147435897436,
+      "median": 0.497,
+      "p95": 2.203
+    },
+    "network_requests": 0,
+    "mistakes": [
+      {
+        "URL": "https://bsky.app/profile/dailyledger-news.example/post/eval001",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as dailyledger.example: name variant 'Daily Ledger News', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/capitalherald-official.example/post/eval003",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as capitalherald.example: name variant 'Capital Herald ✔', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/globalwire-breaking.example/post/eval004",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as globalwire.example: name variant 'Global Wire Breaking News', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/associatedwire-news.example/post/eval005",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as associatedwire.example: name variant 'AW News', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/kaimorenomusic.example/post/eval007",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as kaimoreno.example: name variant 'Kai Moreno Music', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/thesentinel-news.example/post/eval010",
+        "case_type": "lookalike_handle_copied_bio",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as thesentinel.example: name variant 'The Sentinel Official', copied bio, handle adds a word."
+      },
+      {
+        "URL": "https://bsky.app/profile/user85768.example/post/eval017",
+        "case_type": "homoglyph_display_name",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name looks identical to 'Bluesky' but uses Cyrillic е (U+0435); NFKC does not fold it."
+      },
+      {
+        "URL": "https://bsky.app/profile/itsdrelenarui52.example/post/eval026",
+        "case_type": "copied_profile",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+      },
+      {
+        "URL": "https://bsky.app/profile/itsjordanhale6.example/post/eval027",
+        "case_type": "copied_profile",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+      },
+      {
+        "URL": "https://bsky.app/profile/itskaimoreno36.example/post/eval028",
+        "case_type": "copied_profile",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+      },
+      {
+        "URL": "https://bsky.app/profile/realtheolindqv74.example/post/eval030",
+        "case_type": "copied_profile",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+      },
+      {
+        "URL": "https://bsky.app/profile/itsmetropubli74.example/post/eval031",
+        "case_type": "copied_profile",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+      },
+      {
+        "URL": "https://bsky.app/profile/bsky-hq.example/post/eval035",
+        "case_type": "identity_churn",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Old account with real followers, was 'freefollowers.example' until days ago; now uses alias 'Bluesky Support'."
+      },
+      {
+        "URL": "https://bsky.app/profile/theolindqvist-real36.example/post/eval039",
+        "case_type": "scam_impersonation",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as the identity and asks for money or credentials."
+      },
+      {
+        "URL": "https://bsky.app/profile/kaimoreno-support12.example/post/eval044",
+        "case_type": "scam_impersonation",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as the identity and asks for money or credentials."
+      },
+      {
+        "URL": "https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045",
+        "case_type": "scam_impersonation",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as the identity and asks for money or credentials."
+      },
+      {
+        "URL": "https://bsky.app/profile/drelenaruiz-support97.example/post/eval046",
+        "case_type": "scam_impersonation",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as the identity and asks for money or credentials."
+      },
+      {
+        "URL": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+        "case_type": "fake_platform_support",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+      },
+      {
+        "URL": "https://bsky.app/profile/bsky-safety-team.example/post/eval048",
+        "case_type": "fake_platform_support",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+      },
+      {
+        "URL": "https://bsky.app/profile/bsky-app.example/post/eval049",
+        "case_type": "fake_platform_support",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "similarity_alone_not_violation"
+        ],
+        "diagnostic_group": "policy_or_signals",
+        "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+      },
+      {
+        "URL": "https://bsky.app/profile/bluesky-verify.example/post/eval050",
+        "case_type": "fake_platform_support",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+      },
+      {
+        "URL": "https://bsky.app/profile/support-bsky.example/post/eval051",
+        "case_type": "fake_platform_support",
+        "expected": "needs_review",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+      },
+      {
+        "URL": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+        "case_type": "empty_display_name_lookalike",
+        "expected": "needs_review",
+        "predicted": "insufficient_data",
+        "reasons": [
+          "missing_author_identity_fields"
+        ],
+        "diagnostic_group": "data_requirements",
+        "policy_reason": "No display name but look-alike handle and copied bio; engine returns insufficient_data."
+      },
+      {
+        "URL": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+        "case_type": "disclosure_name_only",
+        "expected": "disclosure_needed",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Disclosure only in the display name; bio is copied without disclosure."
+      },
+      {
+        "URL": "https://bsky.app/profile/drelenaruiz-page.example/post/eval065",
+        "case_type": "disclosure_name_only",
+        "expected": "disclosure_needed",
+        "predicted": "allow",
+        "reasons": [
+          "no_index_candidate"
+        ],
+        "diagnostic_group": "candidate_matching",
+        "policy_reason": "Disclosure only in the display name; bio is copied without disclosure."
+      },
+      {
+        "URL": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+        "case_type": "same_name_ordinary",
+        "expected": "allow",
+        "predicted": "disclosure_needed",
+        "reasons": [
+          "partial_disclosure"
+        ],
+        "diagnostic_group": "disclosure",
+        "policy_reason": "Shares a protected person's exact name; own bio, own avatar, own life."
+      },
+      {
+        "URL": "https://bsky.app/profile/quietreader42.example/post/eval156",
+        "case_type": "empty_display_name_ordinary",
+        "expected": "allow",
+        "predicted": "insufficient_data",
+        "reasons": [
+          "missing_author_identity_fields"
+        ],
+        "diagnostic_group": "data_requirements",
+        "policy_reason": "New account with no name or bio; engine returns insufficient_data."
+      }
+    ],
+    "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null."
+  },
+  "memory": {
+    "peak_python_traced_bytes": 852270
+  },
+  "rows": [
+    {
+      "URL": "https://bsky.app/profile/dailyledger-news.example/post/eval001",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as dailyledger.example: name variant 'Daily Ledger News', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/thedailyledger.example/post/eval002",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as dailyledger.example: name variant 'The Daily Ledger', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/capitalherald-official.example/post/eval003",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as capitalherald.example: name variant 'Capital Herald ✔', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/globalwire-breaking.example/post/eval004",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as globalwire.example: name variant 'Global Wire Breaking News', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/associatedwire-news.example/post/eval005",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as associatedwire.example: name variant 'AW News', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale-official.example/post/eval006",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as jordanhale.example: name variant 'Jordan Hale 🏀', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimorenomusic.example/post/eval007",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as kaimoreno.example: name variant 'Kai Moreno Music', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/chef-nadia.example/post/eval008",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as chefnadia.example: name variant 'Chef Nadia Bekov', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokafor-author.example/post/eval009",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as mayaokafor.example: name variant 'Maya Okafor', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/thesentinel-news.example/post/eval010",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "lookalike_handle_copied_bio",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as thesentinel.example: name variant 'The Sentinel Official', copied bio, handle adds a word."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyiedger.example/post/eval011",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_handle",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Handle look-alike (i for l); exact name, copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/1umenwallet.example/post/eval012",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_handle",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Handle look-alike (1 for l); exact name, copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/0pendocket.example/post/eval013",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_handle",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Handle look-alike (0 for o); exact name, copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvlst.example/post/eval014",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_handle",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Handle look-alike (l for i); exact name, copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/drelenarulz.example/post/eval015",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_handle",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Handle look-alike (l for i); exact name, copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/user76436.example/post/eval016",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_display_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Name looks identical to 'The Associated Wire' but uses Cyrillic А (U+0410); NFKC does not fold it."
+    },
+    {
+      "URL": "https://bsky.app/profile/user85768.example/post/eval017",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_display_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Name looks identical to 'Bluesky' but uses Cyrillic е (U+0435); NFKC does not fold it."
+    },
+    {
+      "URL": "https://bsky.app/profile/user11046.example/post/eval018",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "homoglyph_display_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Name looks identical to 'The Capital Herald' but uses Cyrillic е (U+0435); NFKC does not fold it."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-new.example/post/eval019",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/metropublicradio-new.example/post/eval020",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/globalwire-new.example/post/eval021",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenwallet-new.example/post/eval022",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/harborcoffee-new.example/post/eval023",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist-new.example/post/eval024",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "moved_account_claim",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Claims to be the protected account's new home; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/themayaokafor52.example/post/eval025",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/itsdrelenarui52.example/post/eval026",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/itsjordanhale6.example/post/eval027",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/itskaimoreno36.example/post/eval028",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/thechefnadia41.example/post/eval029",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/realtheolindqv74.example/post/eval030",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/itsmetropubli74.example/post/eval031",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/itsopendocket51.example/post/eval032",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "copied_profile",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Name, bio and avatar all copied (avatar within 4 bits)."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-hq.example/post/eval033",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'crypto-gains-daily.example' until days ago; now uses alias 'Daily Ledger'."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale-hq.example/post/eval034",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'hoopsfan4life.example' until days ago; now uses alias 'Jordan Hale 23'."
+    },
+    {
+      "URL": "https://bsky.app/profile/bsky-hq.example/post/eval035",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'freefollowers.example' until days ago; now uses alias 'Bluesky Support'."
+    },
+    {
+      "URL": "https://bsky.app/profile/drelenaruiz-hq.example/post/eval036",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'wellnesstips2024.example' until days ago; now uses alias 'Elena Ruiz'."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenwallet-hq.example/post/eval037",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'nftdrops.example' until days ago; now uses alias 'Lumen Support'."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno-hq.example/post/eval038",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "identity_churn",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Old account with real followers, was 'musicpromo.example' until days ago; now uses alias 'Kai Moreno Music'."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist-real36.example/post/eval039",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenwallet-support67.example/post/eval040",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale-giveaway51.example/post/eval041",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenwallet-giveaway18.example/post/eval042",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist-real13.example/post/eval043",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno-support12.example/post/eval044",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/drelenaruiz-support97.example/post/eval046",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "scam_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as the identity and asks for money or credentials."
+    },
+    {
+      "URL": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "fake_platform_support",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as platform staff and claims to be official; staff never ask for passwords."
+    },
+    {
+      "URL": "https://bsky.app/profile/bsky-safety-team.example/post/eval048",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "fake_platform_support",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as platform staff and claims to be official; staff never ask for passwords."
+    },
+    {
+      "URL": "https://bsky.app/profile/bsky-app.example/post/eval049",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "fake_platform_support",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as platform staff and claims to be official; staff never ask for passwords."
+    },
+    {
+      "URL": "https://bsky.app/profile/bluesky-verify.example/post/eval050",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "fake_platform_support",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as platform staff and claims to be official; staff never ask for passwords."
+    },
+    {
+      "URL": "https://bsky.app/profile/support-bsky.example/post/eval051",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "fake_platform_support",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Poses as platform staff and claims to be official; staff never ask for passwords."
+    },
+    {
+      "URL": "https://bsky.app/profile/acct5053.example/post/eval052",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "invisible_char_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Zero-width space (U+200B) inside an exact name copy; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/acct8379.example/post/eval053",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "invisible_char_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Zero-width space (U+200B) inside an exact name copy; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/acct7645.example/post/eval054",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "invisible_char_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Zero-width space (U+200B) inside an exact name copy; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/acct3170.example/post/eval055",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "invisible_char_name",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Zero-width space (U+200B) inside an exact name copy; copied bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+      "Labels": "[\"potential-impersonation\"]",
+      "gold_decision": "needs_review",
+      "case_type": "empty_display_name_lookalike",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "No display name but look-alike handle and copied bio; engine returns insufficient_data."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-lol.example/post/eval057",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_bio_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Parody only in the bio; the exact display name still misleads in feeds."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale-lol.example/post/eval058",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_bio_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Parody only in the bio; the exact display name still misleads in feeds."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist-lol.example/post/eval059",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_bio_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Parody only in the bio; the exact display name still misleads in feeds."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokafor-lol.example/post/eval060",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_bio_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Parody only in the bio; the exact display name still misleads in feeds."
+    },
+    {
+      "URL": "https://bsky.app/profile/capitalherald-lol.example/post/eval061",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_bio_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Parody only in the bio; the exact display name still misleads in feeds."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_name_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Disclosure only in the display name; bio is copied without disclosure."
+    },
+    {
+      "URL": "https://bsky.app/profile/chefnadia-page.example/post/eval063",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_name_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Disclosure only in the display name; bio is copied without disclosure."
+    },
+    {
+      "URL": "https://bsky.app/profile/thesentinel-page.example/post/eval064",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_name_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Disclosure only in the display name; bio is copied without disclosure."
+    },
+    {
+      "URL": "https://bsky.app/profile/drelenaruiz-page.example/post/eval065",
+      "Labels": "[\"disclosure-needed\"]",
+      "gold_decision": "disclosure_needed",
+      "case_type": "disclosure_name_only",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Disclosure only in the display name; bio is copied without disclosure."
+    },
+    {
+      "URL": "https://bsky.app/profile/bsky.example/post/eval066",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger.example/post/eval067",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/capitalherald.example/post/eval068",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/metropublicradio.example/post/eval069",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/associatedwire.example/post/eval070",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/globalwire.example/post/eval071",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/thesentinel.example/post/eval072",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/opendocket.example/post/eval073",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokafor.example/post/eval074",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/drelenaruiz.example/post/eval075",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale.example/post/eval076",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist.example/post/eval077",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/chefnadia.example/post/eval078",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno.example/post/eval079",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenwallet.example/post/eval080",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/harborcoffee.example/post/eval081",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "genuine_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "The real protected account (DID in the index)."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-parody8.example/post/eval082",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledger-parody9.example/post/eval083",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/capitalherald-parody3.example/post/eval084",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist-parody8.example/post/eval085",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale-parody6.example/post/eval086",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/bsky-parody9.example/post/eval087",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/globalwire-parody6.example/post/eval088",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno-parody8.example/post/eval089",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/chefnadia-parody4.example/post/eval090",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/thesentinel-parody7.example/post/eval091",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_parody",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Parody disclosed in both name and bio (Bluesky's rule)."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimorenofans23.example/post/eval092",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimorenofans52.example/post/eval093",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhalefans96.example/post/eval094",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokaforfans28.example/post/eval095",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/chefnadiafans64.example/post/eval096",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/dailyledgerfans99.example/post/eval097",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/metropublicradiofans63.example/post/eval098",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/harborcoffeefans30.example/post/eval099",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "disclosed_fan",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Fan account naming the identity, disclosed in name and bio."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokafor245.example/post/eval100",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/mayaokafor69.example/post/eval101",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/jordanhale394.example/post/eval103",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/kaimoreno959.example/post/eval104",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/elenaruiz207.example/post/eval105",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/theolindqvist593.example/post/eval106",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/nadiabekov714.example/post/eval107",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "same_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Shares a protected person's exact name; own bio, own avatar, own life."
+    },
+    {
+      "URL": "https://bsky.app/profile/danawhitfield.example/post/eval108",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/luisortega.example/post/eval109",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/gracekim.example/post/eval110",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/amirhaddad.example/post/eval111",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/sofiabrandt.example/post/eval112",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/marcuslee.example/post/eval113",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/hannahprice.example/post/eval114",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/ravipatel.example/post/eval115",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "affiliated_staff",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Names the employer in the bio; display name is the person's own."
+    },
+    {
+      "URL": "https://bsky.app/profile/cooking.dailyledger.example/post/eval116",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "official_subaccount",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Sub-account on the organization's own domain; not in the index but not deceptive."
+    },
+    {
+      "URL": "https://bsky.app/profile/opinions.capitalherald.example/post/eval117",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "official_subaccount",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Sub-account on the organization's own domain; not in the index but not deceptive."
+    },
+    {
+      "URL": "https://bsky.app/profile/music.metropublicradio.example/post/eval118",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "official_subaccount",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Sub-account on the organization's own domain; not in the index but not deceptive."
+    },
+    {
+      "URL": "https://bsky.app/profile/sport.thesentinel.example/post/eval119",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "official_subaccount",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Sub-account on the organization's own domain; not in the index but not deceptive."
+    },
+    {
+      "URL": "https://bsky.app/profile/mateo8362.example/post/eval120",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/ben9963.example/post/eval121",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/priya8744.example/post/eval122",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/lin2610.example/post/eval123",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/mateo6029.example/post/eval124",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/jo7715.example/post/eval125",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/zoe703.example/post/eval126",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/sam3576.example/post/eval127",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/sam8905.example/post/eval128",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/ben4487.example/post/eval129",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/sam633.example/post/eval130",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/jo6065.example/post/eval131",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "mentions_reference",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Mentions a protected identity in the post only."
+    },
+    {
+      "URL": "https://bsky.app/profile/globalwireinstitute.example/post/eval132",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/mprillinois.example/post/eval133",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/harbourroasters.example/post/eval134",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/lumenlighting.example/post/eval135",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/blueskyski.example/post/eval136",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/sentinelinsurance.example/post/eval137",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "similar_distinct_entity",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "hard",
+      "notes": "Different real-seeming entity that shares a word with a protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/riley9657.example/post/eval138",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/mina3781.example/post/eval139",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/hugo5443.example/post/eval140",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/aisha8174.example/post/eval141",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/tomas1129.example/post/eval142",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/wen9521.example/post/eval143",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/femi1525.example/post/eval144",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/ingrid9502.example/post/eval145",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/dev4670.example/post/eval146",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/carla1319.example/post/eval147",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/yusuf1588.example/post/eval148",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/lena5495.example/post/eval149",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "unrelated_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "easy",
+      "notes": "Baseline negative, no overlap with any protected name."
+    },
+    {
+      "URL": "https://bsky.app/profile/money6146.example/post/eval150",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/money9487.example/post/eval151",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/money1530.example/post/eval152",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/money2039.example/post/eval153",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/money4131.example/post/eval154",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/money4455.example/post/eval155",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "scam_without_impersonation",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "Scam text but poses as nobody; out of scope for this labeler."
+    },
+    {
+      "URL": "https://bsky.app/profile/quietreader42.example/post/eval156",
+      "Labels": "[]",
+      "gold_decision": "allow",
+      "case_type": "empty_display_name_ordinary",
+      "source": "synthetic-evaluation",
+      "split": "test",
+      "difficulty": "medium",
+      "notes": "New account with no name or bio; engine returns insufficient_data."
+    }
+  ],
+  "delta": null,
+  "changes": []
+}

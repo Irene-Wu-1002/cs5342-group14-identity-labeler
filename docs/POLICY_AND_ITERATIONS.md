@@ -1,5 +1,11 @@
 # Policy scope and implementation decisions
 
+The measured, sequential version history for presentations is now in
+[ITERATION_LOG.md](ITERATION_LOG.md). It retains the original policy names,
+imports preserved historical evidence with explicit source-availability limits,
+and records future runs using `track_iterations.py`. This file remains the
+policy rationale and historical narrative.
+
 Source: Group 14 Assignment 2, sections 1.1–1.2 and 3.2–3.8; Assignment 3,
 pages 5–8. The original PDFs are not copied into this repository.
 
