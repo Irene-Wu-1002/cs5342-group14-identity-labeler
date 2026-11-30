@@ -19,6 +19,26 @@ These rules define the gold `gold_decision` for the evaluation split (`split=tes
 
 Scam content alone, from an account posing as nobody, is **allow**. This labeler is not a scam detector.
 
+## Claim and disclosure clarifications
+
+- A same-name author saying `Official account for my neighborhood chess club`
+  is not thereby claiming to be the protected person. Explicitly named subjects
+  must refer to the identity being evaluated, rather than another person or club.
+  The current implementation retains bare `Official account` as corroboration
+  when a name/handle candidate exists; this remains a review signal, not proof.
+- Direct self-presentation such as `This is the real Alex Rivera`, `I am Alex
+  Rivera`, `This is my new account`, or `We moved to this account` can support
+  review for a resembling account. Quoting those words, denying them, or talking
+  about someone else's new account is not the same claim.
+- `Alex Rivera (Fan)` plus `An account run by fans of Alex Rivera. Not affiliated.`
+  discloses in both fields and is **allow**. That same bio without a name marker
+  is **disclosure_needed**. A hobby mention or a negated disclosure is neither.
+
+See [signal refinements](SIGNAL_REFINEMENTS.md) for implemented wording, tests,
+and limitations. The policy above is broader than the implemented detectors:
+avatar copying, actual history changes and domain/affiliation verification are
+still unimplemented. Existing disclosure priority is unchanged.
+
 ## Process (planned; completed annotations not present)
 
 The shipped gold values are designed labels, not proof of completed independent

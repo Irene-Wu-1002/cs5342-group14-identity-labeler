@@ -2,10 +2,12 @@
 
 An explainable, rule-based prototype that examines how a Bluesky account presents its identity and flags potential impersonation or incomplete parody/fan disclosures.
 
-**CS 5342 — Trust & Safety, Assignment 3, Fall 2026 · Group 14**  
+**CS 5342 — Trust & Safety, Assignment 3, Fall 2026 · Group 14**
 **Team:** Irene Wu, Kanta Garg, Rita Lin, Manaswita Kodali
 
 The current version, **policy v2**, runs offline on fictional accounts without credentials or third-party Python packages. It produces local predictions and explanations. It does not publish labels to Bluesky or automatically suspend accounts.
+
+The latest [signal refinements](docs/SIGNAL_REFINEMENTS.md) reduce unrelated official-claim flags, recognize explicit self-identity/new-account claims, and support more natural fan/parody disclosures. The decision order and label meanings are unchanged.
 
 ## 1. The problem we want to solve
 
@@ -63,11 +65,13 @@ This label requests review of identity presentation. It does **not** mean “con
 
 - The author resembles an indexed reference by display name or handle.
 - Neither the display name nor bio contains a recognized alternative-identity disclosure.
-- At least one implemented corroborating signal is present: an official-account claim, a reference-name-plus-`official` handle, or a near-copy of the reference bio.
+- At least one implemented corroborating signal is present: an official-account claim, an explicit self-identity or new-account claim, a reference-name-plus-`official` handle, or a near-copy of the reference bio.
 
 For example, our fictional reference is `Alex Rivera`. A different DID uses the display name `Alex Rivera` and bio `Official account of Alex Rivera.` The shared name creates a candidate; the bio claim supplies corroboration; the result is `needs_review` with `potential-impersonation`.
 
 By contrast, an unrelated baker named Alex Rivera with bio `A baker living in a different city.` receives `allow`: sharing a name alone is insufficient.
+
+An explicit official-account subject must match the reference: `Official account for my neighborhood chess club.` does not corroborate impersonation of Alex Rivera. Bare claims such as `Official account.` still count when a name/handle candidate exists. Supported statements such as `This is the real Alex Rivera.` or `This is my new account.` also support review, but do not verify who the person is or whether an actual account move occurred.
 
 ### `disclosure-needed`: incomplete alternative-identity disclosure
 
@@ -80,6 +84,7 @@ Recognized categories include parody, satire, fan, tribute, and archive accounts
 | `Alex Rivera` | `Parody account. Not affiliated.` | `disclosure_needed` |
 | `Alex Rivera (Parody)` | `Sharing community updates.` | `disclosure_needed` |
 | `Alex Rivera (Parody)` | `Parody account. Not affiliated.` | `allow` |
+| `Alex Rivera (Fan)` | `An account run by fans of Alex Rivera. Not affiliated.` | `allow` |
 
 These examples assume an indexed Alex Rivera reference and an otherwise valid profile. The label asks for clearer disclosure; it does not establish malicious intent.
 
@@ -131,11 +136,15 @@ Either name or handle resemblance creates a candidate. These thresholds are engi
 
 | Signal code | What the rule checks | What it does not establish |
 |---|---|---|
-| `official_claim` | A bio clause presents this as an official account, page, or profile; supported wording can include intervening identity/role words. | Whether the claim is true. |
+| `official_claim` | A bio clause makes a bare official-account claim, or explicitly names the reference as its subject. Unrelated named subjects or qualifiers are excluded. | Whether the claim is true or the author is authorized. |
 | `official_handle_claim` | The compact first handle component equals a normalized reference-name form followed by `official`. | Ownership or authorization. |
+| `self_identity_claim` | An anchored bio statement explicitly presents the author as the reference, such as `I am Alex Rivera` or `This is the real Alex Rivera`. | Actual identity, intent, or authenticity. |
+| `new_account_claim` | A supported self-description such as `This is my new account`, `Our new account`, or `We moved to this account`; any explicit subject must match the reference. | An actual rename, migration, prior account, or verified continuity. |
 | `copied_bio` | Both normalized bios are at least 40 characters; similarity is at least 0.95; the author's bio has no recognized disclosure. | Who copied whom, permission, or intent. |
 
 Name/handle similarity codes (`similar_name`, `similar_handle`) generate candidates; they are not independent corroboration. Keeping these evidence types separate prevents resemblance alone from triggering review.
+
+Bio disclosures also recognize explicit account descriptions such as `This account is run by fans`, `A fan-run account`, and `This account is a parody of Alex Rivera`. Claims/disclosures are English heuristics anchored to supported self-description patterns, not unrestricted semantic analysis; quoted speech, common direct negations, and third-person discussion do not count in the tested patterns.
 
 ## 5. Run the offline demo
 
@@ -266,6 +275,8 @@ The saved [156-case benchmark comparison](experiments/results/benchmark_v2/compa
 
 There were **27 improvements and no regressions on that benchmark**. The overlapping [20-case calibration comparison](experiments/results/calibration_v2/comparison.md) improved from 15/20 to 20/20.
 
+After the signal refinements, the existing benchmark still matches **156/156** and candidate calibration matches **20/20**. The suite now has **56 passing test methods**, including 10 new multi-case regression tests. Fresh fingerprinted runs are saved in [benchmark signal-refinement results](experiments/results/benchmark_signal_refinements/comparison.md) and [calibration signal-refinement results](experiments/results/calibration_signal_refinements/comparison.md). The new regressions were used to develop the fixes and are not independent validation.
+
 **Interpretation:** these are development results on designed synthetic cases that were inspected during iteration. A 100% match demonstrates agreement with those fixtures, not 100% accuracy on real Bluesky accounts. Independent, previously unused evaluation data and completed human annotations are still needed.
 
 Resource results are offline measurements. Latency includes per-record inference and explanation serialization after loading, but excludes initialization and final output-file writing. Memory is measured in a separate subprocess using `tracemalloc`, including parsing, inference, and output writing but excluding imports; it is not total process RAM/RSS. Existing timing runs overlapped other verification work and should not be used as a controlled speed comparison.
@@ -357,6 +368,6 @@ Next steps are to resolve disclosure conflicts with concrete policy examples, co
 | `tests/` | Regression, dataset-integrity, policy, and evaluation-accounting checks. |
 | `docs/` | Detailed policy, annotation, integration, and reporting notes. |
 
-For more detail, see [annotation guidelines](docs/ANNOTATION_GUIDELINES.md), [v2 implementation and iteration evidence](docs/IMPLEMENTATION_V2.md), [policy history](docs/POLICY_AND_ITERATIONS.md), [detector interface](docs/PERSON_2_INTERFACE.md), [integration checklist](docs/HANDOFF.md), and [GitHub setup](docs/GITHUB_SETUP.md).
+For more detail, see [annotation guidelines](docs/ANNOTATION_GUIDELINES.md), [v2 implementation and iteration evidence](docs/IMPLEMENTATION_V2.md), [latest signal refinements](docs/SIGNAL_REFINEMENTS.md), [policy history](docs/POLICY_AND_ITERATIONS.md), [detector interface](docs/PERSON_2_INTERFACE.md), [integration checklist](docs/HANDOFF.md), and [GitHub setup](docs/GITHUB_SETUP.md).
 
 The project preserves the interface of the [course starter](https://github.com/cornelltech/cs5342-spring2025/tree/main/bluesky-assign3) with attribution. It is a new implementation and does not include the optional word/news/dog exercises or the starter's network label-emission helpers. GitHub supports collaboration; the final course submission also requires the specified data, supporting inputs, two-page report, slides/materials, and approximately 10-minute team demo video. Those final reporting deliverables remain separate from this README.

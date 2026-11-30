@@ -24,6 +24,12 @@ The post contains `post_id`, `text`, and `author`. The target contains a referen
 `followers_count`, immutable `previous_handles` tuple and `handle_changed_at`.
 The loader retains these values; retaining them does not implement detection. Gold annotations are unavailable to detectors.
 
+The baseline already supplies `official_claim`, `official_handle_claim`,
+`copied_bio`, `self_identity_claim` and `new_account_claim`. Explicit subjects
+are evaluated against each target separately. A new-account bio claim is not
+verified history evidence; do not count the same wording twice as independent
+signals. See [signal refinements](SIGNAL_REFINEMENTS.md) for supported patterns.
+
 Each `Signal` has a unique descriptive `code`, `kind`, and human-readable `detail`.
 Kinds:
 

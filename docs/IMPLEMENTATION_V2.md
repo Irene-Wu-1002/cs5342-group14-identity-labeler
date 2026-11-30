@@ -2,6 +2,11 @@
 
 This is an implementation/iteration record, not the final two-page report.
 
+This document records the original v2 iteration. Subsequent identity-claim and
+natural-disclosure fixes, their regression cases and new fingerprinted runs are
+documented in [SIGNAL_REFINEMENTS.md](SIGNAL_REFINEMENTS.md). Historical result
+folders below are retained as evidence of their original source versions.
+
 ## What was implemented
 
 1. Saved the pre-change engine and its imports in `experiments/baseline_v1/source.zip`.

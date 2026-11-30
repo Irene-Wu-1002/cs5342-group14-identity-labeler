@@ -79,3 +79,16 @@ deferred. Full/partial disclosure priority remains unchanged pending an explicit
 policy decision on contradictory claims. Original input and gold files remain
 unchanged. New, independently annotated validation and final presentation
 materials remain team work.
+
+## Follow-up: identity-claim and disclosure signal refinements
+
+The [signal-refinement record](SIGNAL_REFINEMENTS.md) documents three completed
+fixes: binding explicitly named official claims to each reference, detecting
+supported self-identity/new-account claims, and accepting natural fan-run/parody
+account descriptions. Ten new multi-case regression tests were added. The full
+suite passes 56 test methods; new paired experiments retain 156/156 benchmark
+and 20/20 candidate-calibration matches. These remain development results.
+
+New claim signals do not verify actual identity changes or ownership. Neither
+the disclosure/official-claim conflict policy, reference trust model, original
+gold data, nor annotation completion status was changed by these fixes.
