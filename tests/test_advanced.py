@@ -2,7 +2,7 @@
 from dataclasses import replace
 import unittest
 
-from identity_labeler.advanced import AdvancedDetector, hash_distance
+from identity_labeler.advanced import AdvancedDetector, hash_distance, _sensitive_request
 from identity_labeler.engine import PolicyEngine
 from identity_labeler.models import DetectionContext, Post, Profile, ReferenceIdentity
 from identity_labeler.signals import BaselineDetector
@@ -38,6 +38,18 @@ def scenarios():
         ('credential', AUTHOR, 'Please send your app password.', 'needs_review'),
         ('seed', AUTHOR, 'Reply with your seed phrase.', 'needs_review'),
         ('payment', AUTHOR, 'Send $20 to this wallet.', 'needs_review'),
+        ('ordinary-account-request', AUTHOR, 'Send your questions to my account', 'allow'),
+        ('ordinary-address-request', AUTHOR, 'Send your feedback to this address.', 'allow'),
+        ('ordinary-prize-request', AUTHOR, 'Send your answers to claim your prize.', 'allow'),
+        ('decimal-payment', AUTHOR, 'Send $0.01 to this wallet', 'needs_review'),
+        ('decimal-after-sentence', AUTHOR, 'Hello. Please transfer $12.50 to our account.', 'needs_review'),
+        ('grouped-payment', AUTHOR, 'Pay $1,234.56 to this wallet.', 'needs_review'),
+        ('currency-unit-payment', AUTHOR, 'Send 0.01 BTC to this wallet.', 'needs_review'),
+        ('payment-object', AUTHOR, 'Send the payment to my account.', 'needs_review'),
+        ('payment-prize', AUTHOR, 'Send $0.01 to claim your prize.', 'needs_review'),
+        ('decimal-warning', AUTHOR, 'Never send $0.01 to this wallet.', 'allow'),
+        ('decimal-quote', AUTHOR, '"Send $0.01 to this wallet."', 'allow'),
+        ('unrelated-decimal-payment', OTHER, 'Send $0.01 to this wallet.', 'allow'),
         ('fundraising', AUTHOR, 'Please donate to the local shelter.', 'allow'),
         ('warning', AUTHOR, 'Never send your password.', 'allow'),
         ('warning-colon', AUTHOR, 'Warning: send your password is a scam.', 'allow'),
@@ -58,6 +70,22 @@ class AdvancedTests(unittest.TestCase):
         for name, author, text, expected in scenarios():
             with self.subTest(name=name):
                 self.assertEqual(engine.evaluate(Post(name, text, author)).decision, expected)
+
+    def test_payment_parser_regression(self):
+        # Check the parser independently, so unrelated policy signals cannot hide a bug.
+        for text in ('Send your questions to my account', 'Send your feedback to this address.',
+                     'Send your answers to claim your prize.', 'Send 12 questions to my account.',
+                     'Never send $0.01 to this wallet.', '"Send $0.01 to this wallet."',
+                     'Send $0.01xyz to this wallet.'):
+            with self.subTest(text=text):
+                self.assertFalse(_sensitive_request(text))
+        for text in ('Send $0.01 to this wallet', 'Send $20 to this wallet.',
+                     'Hello. Please transfer $12.50 to our account.',
+                     'Pay $1,234.56 to this wallet.', 'Send 0.01 BTC to this wallet.',
+                     'Send the payment to my account.', 'Send $0.01 to claim your prize.',
+                     'Send your password.'):
+            with self.subTest(text=text):
+                self.assertTrue(_sensitive_request(text))
 
     def test_hash_validation(self):
         self.assertEqual(hash_distance('0'*16, '0'*16), 0)

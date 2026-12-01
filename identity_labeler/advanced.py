@@ -23,8 +23,16 @@ _REQUEST = re.compile(
     r"(?:your|the)\s+(?:(?:email\s+and|app|account|wallet|recovery)\s+)?"
     r"(?:password|seed phrase|private key|recovery phrase|verification code|one.time code)\b"
 )
+# A destination word (account/address/wallet) is not a payment by itself.
+# Require a monetary amount or explicit payment object before the destination.
+_AMOUNT = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
+_MONEY = (
+    rf"(?:[$€£]\s*{_AMOUNT}|{_AMOUNT}\s+(?:usd|eur|gbp|dollars?|euros?|pounds?|btc|eth|usdt)|"
+    r"(?:(?:a|the|your)\s+)?(?:payments?|fees?|funds|money|crypto(?:currency)?))"
+)
 _PAYMENT = re.compile(
-    r"^(?:please\s+)?(?:send|transfer|deposit|pay)\s+.{0,80}\b"
+    r"^(?:please\s+)?(?:send|transfer|deposit|pay)\s+"
+    rf"(?:us\s+|me\s+)?{_MONEY}\s+"
     r"(?:to (?:this|the|our|my) (?:wallet|address|account)|"
     r"(?:to|and) (?:receive|claim|get) (?:your |a |the )?(?:prize|reward|giveaway|refund))\b"
 )
@@ -78,7 +86,7 @@ def _sensitive_request(text: str) -> bool:
     if _NEGATIVE_CONTEXT.search(text.casefold()):
         return False
     return any(_REQUEST.search(clause) or _PAYMENT.search(clause)
-               for clause in _bio_clauses(text))
+               for clause in _bio_clauses(text, preserve_decimals=True))
 
 
 class AdvancedDetector:
