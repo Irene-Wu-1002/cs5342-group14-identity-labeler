@@ -42,7 +42,7 @@ Use a fresh experiment output directory. `results.json` and six prediction JSONL
 
 Original v1: 22 review cases predicted allow and 1 abstention; 2 disclosure cases predicted allow; 1 allow predicted disclosure and 1 allow abstained. The exact v1 recall is 33/56, not 34/56. Prior v2 fixes account for all 27 corrected decisions; **Person 2 adds zero accuracy points on this saturated benchmark**. Advanced mode has no regressions and adds 28 avatar-pair signals, 6 history-pair signals, and 2 sensitive-request-pair signals. These are pair evidence counts, not additional correct decisions or distinct verified impersonators. Full per-class precision/recall/F1, confusion matrices and per-case explanations are in [results.json](../experiments/results/person2_advanced/results.json).
 
-| Authored regressions (26) | Correct |
+| Authored regressions (26; before payment-request refinement) | Correct |
 |---|---:|
 | Current v2 | 17/26 |
 | V2 + advanced | 26/26 |
@@ -50,14 +50,39 @@ Original v1: 22 review cases predicted allow and 1 abstention; 2 disclosure case
 | Advanced without post context | 17/26 |
 | Advanced without history | 26/26 |
 
-These new authored cases were written with the detector and used to verify behaviors, not blindly annotated or independent test evidence. No-history has identical decisions by design, since history is context. Examples include image-only similarity allowed; avatar + explicit identity claim routed to review; an unrelated credential request not labeled; complete parody and partial disclosure preserved; invalid hashes and ordinary renames do not establish guilt. Five new test methods bring the repository to 64 passing `unittest` methods. No expected gold was changed.
+These new authored cases were written with the detector and used to verify behaviors, not blindly annotated or independent test evidence. No-history has identical decisions by design, since history is context. Examples include image-only similarity allowed; avatar + explicit identity claim routed to review; an unrelated credential request not labeled; complete parody and partial disclosure preserved; invalid hashes and ordinary renames do not establish guilt. At the time of the original advanced detector experiment, five additional test methods brought the repository to 64 passing `unittest` methods. No expected gold was changed. The subsequent payment-request refinement increased the current suite to 65 passing test methods.
 
 ### Performance and coverage
 
 On the offline container, three untraced mean milliseconds/post passes: v2 3.32, 3.12, 3.14; advanced 5.27, 4.97, 5.19. Single paired batch p95: v2 7.83 ms, advanced 10.20 ms. Separate Python-traced peak memory (loading, inference and output, excluding imports; not process RSS): 843,321 versus 844,393 bytes. Network requests: 0 for both. This is descriptive on this machine, not live performance or a statistically stable speed claim. Both modes compare against every reference; large-scale deployment needs candidate indexing, cache and capacity evaluation. No live hashes or real-world exposure/appeal metrics are measured.
 
-## TA critique and remaining work
+### Follow-up: payment-request parsing refinement
 
-The actual Fall 2026 assignment weights implementation 45%, evaluation 45%, presentation 5%, style 5%. The code and paired runs demonstrate creative, explainable policy implementation, iterative improvements, regressions and resource accounting. An honest full-mark submission still needs: team adjudication of conflicting disclosure rules and legacy empty-name dev gold; completed independent annotation records (the current gold is designed, not adjudicated); fresh blind validation on unseen identities/wordings and realistic reference coverage; final two-page report, final slides and all four recorded speakers plus an actual test demo. The syllabus also separates text and image precision/recall: the supplied pHashes are synthetic and not an image-pixel dataset, so do not claim real-image precision/recall. The detailed assignment rubric governs this project, but confirm any separate image-evaluation expectation with the instructor. Explain all metrics as offline development results rather than production outcomes.
+The subsequent refinement addresses two teammate-reported counterexamples: an ordinary request to send questions was incorrectly classified as payment-related corroboration, while a decimal monetary amount was missed.
 
-AI-use note: ChatGPT helped inspect the repository, implement the optional detector, create authored regression cases, run experiments and draft documentation/slides. Team review, approval, independently annotated cases and final authorship checks remain outstanding. Update the final disclosure truthfully after reviewing the work.
+The revised parser requires explicit monetary amounts or bounded financial objects in supported request patterns and preserves decimal amounts during clause splitting. Candidate requirements, disclosure priority, credential detection, and existing gold annotations remain unchanged.
+
+The updated authored regression suite contains 38 cases.
+
+| Configuration | Updated authored regressions | Accuracy |
+|---|---:|---:|
+| Current v2 | 23/38 | 60.53% |
+| V2 + advanced | 38/38 | 100.00% |
+| Advanced without image | 36/38 | 94.74% |
+| Advanced without post context | 23/38 | 60.53% |
+| Advanced without history | 38/38 | 100.00% |
+
+All current configurations continue to match 156/156 designed benchmark decisions, while frozen v1 matches 129/156.
+
+The unchanged history-ablation result is expected because history evidence is intentionally non-decisive. The image and post-context ablations demonstrate the contribution of those signal families on authored development cases.
+
+The current repository contains 65 passing unittest methods. Reproduce the latest experiment with:
+
+    python3 -m unittest discover -s tests -v
+    python3 run_advanced_experiment.py --output-dir outputs/advanced-latest
+
+Use a fresh output directory.
+
+The original 26-case experiment and its saved results remain historical evidence and have not been overwritten. The updated 38-case suite is a development regression suite rather than independent validation.
+
+See [payment-request parsing refinement](PERSON2_PAYMENT_FIX.md) for the full change description and remaining limitations.

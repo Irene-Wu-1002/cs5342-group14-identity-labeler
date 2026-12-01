@@ -1,6 +1,12 @@
 # Annotation guidelines (Person 3)
 
-These rules define the gold `gold_decision` for the evaluation split (`split=test` in `data.csv`). They put our Assignment 2 policy into words a human can apply. They describe what the decision *should* be, not what the current code detects, so the baseline is expected to miss some cases.
+These guidelines describe the policy criteria used to design the `gold_decision` values for the evaluation split (`split=test` in `data.csv`). They translate the Assignment 2 identity policy into criteria that human annotators can apply.
+
+The original annotation policy is intentionally broader than the automated detectors implemented for Assignment 3. A designed gold decision describes the intended moderation outcome for a synthetic scenario; it does not imply that the software independently detects or verifies every behavior mentioned in that scenario.
+
+The original criteria are preserved below to maintain the provenance of the evaluation dataset. The implemented scope of default v2 and the optional advanced detector is documented separately.
+
+The shipped gold decisions are designed synthetic labels. Completed independent human annotation and unanimous adjudication are not currently evidenced in the repository.
 
 ## Decisions
 
@@ -34,10 +40,40 @@ Scam content alone, from an account posing as nobody, is **allow**. This labeler
   discloses in both fields and is **allow**. That same bio without a name marker
   is **disclosure_needed**. A hobby mention or a negated disclosure is neither.
 
-See [signal refinements](SIGNAL_REFINEMENTS.md) for implemented wording, tests,
-and limitations. The policy above is broader than the implemented detectors:
-avatar copying, actual history changes and domain/affiliation verification are
-still unimplemented. Existing disclosure priority is unchanged.
+See [signal refinements](SIGNAL_REFINEMENTS.md) for implemented wording, tests, and limitations.
+
+## Implemented policy scope
+
+The following table distinguishes the broader annotation policy from the evidence actually evaluated by the automated labeler.
+
+| Evidence | Default v2 | Optional advanced mode |
+|---|---|---|
+| Protected reference DID | Implemented | Implemented |
+| Name and handle similarity | Implemented | Implemented |
+| Supported Unicode look-alike normalization | Implemented | Implemented |
+| Copied bio | Implemented | Implemented |
+| Official-account claims | Implemented | Implemented |
+| Supported self-identity and new-account claims | Implemented | Implemented |
+| Fan/parody disclosure in name and bio | Implemented | Implemented |
+| Avatar hash similarity | Not evaluated | Candidate similarity using supplied hashes |
+| Supported identity claims in post text | Not evaluated | Limited corroborating evidence |
+| Credential and payment requests | Not evaluated | Limited corroborating evidence for textually resembling accounts |
+| Recorded handle-history information | Not evaluated | Non-decisive explanatory evidence |
+| Verified account migration or rename history | Not implemented | Not implemented |
+| Domain ownership and authorization verification | Not implemented | Not implemented |
+| Handle-squatting intent | Not implemented | Not implemented |
+
+The implemented policy requires identity-candidate evidence and additional corroboration before returning a potential-impersonation review label. Avatar similarity alone cannot trigger review, and recorded handle-history evidence does not independently change decisions.
+
+The latest payment-request refinement requires supported monetary amounts or bounded financial objects in request patterns. Ordinary nonfinancial requests, such as asking someone to send questions, should not be treated as payment requests.
+
+Recognized disclosure retains its existing priority within candidate evaluation. This is a deliberate current policy behavior and remains a potential limitation when disclosure conflicts with other suspicious evidence.
+
+An official sub-account may receive an allow decision without the system independently verifying domain ownership or authorization. Similarly, a case describing account renaming or a scam may be correctly classified through other implemented evidence without verifying that underlying behavior.
+
+These distinctions are important when interpreting evaluation results. A correct decision demonstrates agreement with the designed scenario outcome, not comprehensive detection of all possible identity harms.
+
+See [advanced detector documentation](PERSON2_ADVANCED.md) and [payment-request refinement](PERSON2_PAYMENT_FIX.md) for additional implementation details.
 
 ## Process (planned; completed annotations not present)
 

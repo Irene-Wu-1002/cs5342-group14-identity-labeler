@@ -9,7 +9,11 @@ An explainable, rule-based prototype that examines how a Bluesky account present
 
 The current version, **policy v2**, runs offline on fictional accounts without credentials or third-party Python packages. It produces local predictions and explanations. It does not publish labels to Bluesky or automatically suspend accounts.
 
-The optional Person 2 extension (`--advanced`) adds avatar hash similarity, bounded post-context claims/requests and non-decisive handle-history evidence; see [advanced experiments and policy limits](docs/PERSON2_ADVANCED.md). The default v2 engine and course interface are unchanged.
+The optional advanced extension (`--advanced`) adds avatar hash similarity, bounded post-context identity claims, credential/payment request detection, and non-decisive handle-history evidence. See [advanced experiments and policy limits](docs/PERSON2_ADVANCED.md).
+
+The latest [payment-request parsing refinement](docs/PERSON2_PAYMENT_FIX.md) improves the distinction between financial requests and ordinary nonfinancial requests, including support for decimal monetary amounts. These signals provide corroborating evidence for identity-risk review rather than definitive judgments of fraud or impersonation.
+
+The default policy v2 engine remains the primary reproducible implementation. Advanced mode is an additional experimental configuration evaluated separately. Both preserve the course-compatible interface and produce local moderation decisions without publishing labels to Bluesky.
 
 The latest [signal refinements](docs/SIGNAL_REFINEMENTS.md) reduce unrelated official-claim flags, recognize explicit self-identity/new-account claims, and support more natural fan/parody disclosures. The decision order and label meanings are unchanged.
 
@@ -223,7 +227,13 @@ The 156-case benchmark contains:
 
 `build_eval_dataset.py` defines the cases and designed gold decisions. The `notes` column explains each scenario; [annotation guidelines](docs/ANNOTATION_GUIDELINES.md) give the full case list and human decision rules.
 
-**Scenario coverage is broader than implemented detection.** For example, a case named `identity_churn` can be correctly flagged through a copied bio without the engine analyzing rename history. A matching answer on a scam case does not demonstrate scam-text detection. The annotation policy describes additional evidence such as avatar copying and history, but those detectors are not implemented in v2.
+**Scenario coverage is broader than implemented detection.** A correct classification does not necessarily demonstrate detection of every behavior described by a case type. For example, an `identity_churn` case can be correctly flagged through a copied bio without verifying an actual account rename.
+
+The default v2 implementation uses name and handle resemblance, disclosure rules, copied bios, and supported identity-presentation claims. The optional advanced extension additionally evaluates supplied avatar hashes, bounded post-context claims and sensitive requests, and recorded handle-history information.
+
+Avatar similarity can establish an identity candidate but cannot independently trigger review. Handle-history evidence is explanatory and does not independently change a moderation decision. Sensitive requests provide limited corroboration for resembling accounts rather than general scam detection.
+
+Neither configuration verifies domain ownership, actual account migration, authorization, fraudulent intent, or the authenticity of an account. Consequently, benchmark agreement should be interpreted as consistency with the designed policy cases, not comprehensive detection of all underlying harmful behaviors.
 
 ### Scoring method
 
@@ -279,11 +289,58 @@ The saved [156-case benchmark comparison](experiments/results/benchmark_v2/compa
 
 There were **27 improvements and no regressions on that benchmark**. The overlapping [20-case calibration comparison](experiments/results/calibration_v2/comparison.md) improved from 15/20 to 20/20.
 
-After the signal refinements, the existing benchmark still matches **156/156** and candidate calibration matches **20/20**. The suite now has **56 passing test methods**, including 10 new multi-case regression tests. Fresh fingerprinted runs are saved in [benchmark signal-refinement results](experiments/results/benchmark_signal_refinements/comparison.md) and [calibration signal-refinement results](experiments/results/calibration_signal_refinements/comparison.md). The new regressions were used to develop the fixes and are not independent validation.
+After the signal refinements, the existing benchmark still matches **156/156** and the reconstructed calibration set matches **20/20**. Fingerprinted runs are saved in [benchmark signal-refinement results](experiments/results/benchmark_signal_refinements/comparison.md) and [calibration signal-refinement results](experiments/results/calibration_signal_refinements/comparison.md).
+
+Subsequent integration of the advanced detector and its payment-request parsing refinement increased the repository's test suite to **65 passing unittest methods**. These tests cover policy decisions, signal extraction, input validation, dataset integrity, retrieval behavior, evaluation accounting, iteration tracking, and advanced detector regressions.
+
+The latest advanced experiment preserves all 156 correct benchmark decisions while addressing additional authored edge cases. These regressions were used to develop and verify the implementation and are not independent validation.
+
+### Advanced detector and ablation results
+
+The advanced detector was evaluated against the frozen v1 implementation and the current default v2 implementation using identical benchmark inputs.
+
+| Configuration | Synthetic benchmark (156) | Advanced regression cases (38) |
+|---|---:|---:|
+| Frozen v1 | 129/156 | Not reported |
+| Current v2 | 156/156 | 23/38 |
+| V2 + advanced | 156/156 | 38/38 |
+| Advanced without image evidence | 156/156 | 36/38 |
+| Advanced without post-context evidence | 156/156 | 23/38 |
+| Advanced without history evidence | 156/156 | 38/38 |
+
+The advanced detector does not improve accuracy on the existing 156-case benchmark because default v2 already matches every designed gold decision. Its additional value is demonstrated through authored regression cases targeting image similarity, identity claims, sensitive requests, disclosure handling, and unrelated-account safeguards.
+
+Removing image evidence reduces regression accuracy from 38/38 to 36/38, while removing post-context evidence reduces it to 23/38. Removing history evidence does not change decisions because history is intentionally non-decisive.
+
+The latest payment-request refinement addresses two observed counterexamples: ordinary nonfinancial requests incorrectly treated as payment requests, and decimal monetary amounts that were previously missed. The refinement requires explicit monetary amounts or bounded financial objects in supported request patterns.
+
+To reproduce the latest advanced experiment:
+
+    python3 run_advanced_experiment.py --output-dir outputs/my-advanced-run
+
+Use a new output directory for each run. The experiment generates results.json and prediction JSONL files for the compared configurations.
+
+See [advanced detector documentation](docs/PERSON2_ADVANCED.md) and [payment-request refinement](docs/PERSON2_PAYMENT_FIX.md) for implementation details, historical results, and limitations.
+
+The 38 regression cases are authored development tests, not an independent estimate of real-world classification accuracy.
 
 **Interpretation:** these are development results on designed synthetic cases that were inspected during iteration. A 100% match demonstrates agreement with those fixtures, not 100% accuracy on real Bluesky accounts. Independent, previously unused evaluation data and completed human annotations are still needed.
 
 Resource results are offline measurements. Latency includes per-record inference and explanation serialization after loading, but excludes initialization and final output-file writing. Memory is measured in a separate subprocess using `tracemalloc`, including parsing, inference, and output writing but excluding imports; it is not total process RAM/RSS. Existing timing runs overlapped other verification work and should not be used as a controlled speed comparison.
+
+### Computational efficiency and scalability
+
+The labeler evaluates each input against a curated reference identity index. For N posts and R protected identities, the number of candidate comparisons scales approximately with N × R, excluding the variable cost of individual string comparisons and optional signal detectors.
+
+The current offline evaluation processes 172 input records against a reference index containing 17 fictional identities. Name and handle normalization, string similarity, disclosure parsing, and bounded rule-based checks avoid the computational cost of large language models or neural network inference.
+
+The advanced detector adds comparisons of supplied avatar hashes and additional text-pattern checks. These operations introduce additional processing but do not require image downloading, GPU inference, external model APIs, or network requests in offline mode.
+
+The experiment runner records mean, median, and p95 decision latency, peak Python-traced memory, and network-request counts. Offline snapshots, reference profiles, and accumulated predictions contribute to memory usage as the dataset grows.
+
+The measured results demonstrate reproducible local execution on the supplied dataset. They do not establish production-scale throughput, total process memory consumption, or performance under live network conditions.
+
+For a larger deployment, potential optimizations include indexed candidate retrieval, incremental processing, bounded caches, and streaming prediction output. These are future scalability improvements rather than features implemented or evaluated in the current prototype.
 
 ### Human annotation workflow
 
@@ -354,7 +411,185 @@ Collection also writes `.errors.json` and `.meta.json` files with failures, UTC 
 
 Next steps are to resolve disclosure conflicts with concrete policy examples, confirm the team's calibration list, retain human annotation/adjudication records, and evaluate previously unused cases across languages and legitimate affiliation scenarios. The advanced detector has authored regression and same-input benchmark evidence, but needs independently annotated evaluation before deployment.
 
-## 10. Repository guide
+### Ethical considerations and deployment safeguards
+
+Identity resemblance is not proof of impersonation. People may legitimately share names, work for an organization, operate fan or parody accounts, or use similar profile information. Incorrect moderation labels could damage reputations, suppress legitimate expression, or disproportionately affect users whose names or languages are poorly supported by the normalization rules.
+
+To reduce these risks, the default policy separates candidate resemblance from corroborating identity-presentation evidence. Resemblance alone does not trigger a review label. The advanced detector similarly treats avatar similarity as candidate evidence and recorded handle history as non-decisive context.
+
+The label `potential-impersonation` communicates uncertainty and identifies accounts that may warrant human review rather than asserting that impersonation has occurred. The `disclosure-needed` label identifies incomplete alternative-identity disclosures under the project's policy. An `allow` decision does not certify authenticity.
+
+The current policy prioritizes recognized fan/parody disclosures, even when some conflicting corroborating signals are present. This protects legitimate alternative-identity accounts but could also be exploited by deceptive accounts. Resolving conflicting evidence requires further policy review and independent testing.
+
+The prototype produces local predictions and explanations only. It does not publish public accusations, suspend accounts, or perform automatic enforcement. All shipped evaluation identities are fictional, reducing the risk of attributing fabricated harmful behavior to real individuals.
+
+Before deployment, the labeler would require independently validated evaluation data, broader language and identity coverage, verified reference provenance, human review procedures, correction and appeal mechanisms, and monitoring for false positives and misuse.
+
+## 10. Repository guide and submission file inventory
+
+The following inventory describes the source code, configuration, evaluation data, tests, documentation, and archived experimental evidence included in the repository.
+
+### Entry points and developer tools
+
+| File | Purpose |
+|---|---|
+| `README.md` | Project overview, policy, setup, testing, results, limitations, and submission inventory. |
+| `policy_proposal_labeler.py` | Required assignment entry point and public AutomatedLabeler interface. |
+| `evaluate.py` | Computes accuracy, precision, recall, F1, coverage, confusion matrices, latency, and evaluation accounting. |
+| `case_report.py` | Reports scenario-level results and individual classification mistakes. |
+| `run_experiment.py` | Reproducible paired comparison of frozen v1 and current v2, including resource measurements. |
+| `run_advanced_experiment.py` | Compares v1, v2, advanced mode, and advanced signal ablations. |
+| `build_eval_dataset.py` | Deterministically generates synthetic benchmark cases and designed gold decisions. |
+| `collect_snapshots.py` | Optional read-only collection of public Bluesky posts and profile snapshots. |
+| `annotation_tools.py` | Generates blind annotation batches and calculates annotator agreement. |
+| `track_iterations.py` | Archives implementation versions, evaluation results, and iteration comparisons. |
+| `requirements.txt` | Documents Python dependency requirements. |
+| `.gitignore` | Excludes generated outputs, private data, and local development artifacts. |
+| `.github/workflows/tests.yml` | Automated GitHub test workflow. |
+
+### Core implementation
+
+| File | Purpose |
+|---|---|
+| `identity_labeler/__init__.py` | Package initialization. |
+| `identity_labeler/engine.py` | Central policy decisions, candidate aggregation, and moderation label mapping. |
+| `identity_labeler/signals.py` | Identity normalization, similarity, disclosure parsing, and identity-claim rules. |
+| `identity_labeler/models.py` | Shared profile, post, signal, and decision data contracts. |
+| `identity_labeler/client.py` | Read-only Bluesky retrieval and profile/post access. |
+| `identity_labeler/io.py` | Input parsing, schema validation, and snapshot handling. |
+| `identity_labeler/runner.py` | Batch execution, prediction output, and execution accounting. |
+| `identity_labeler/advanced.py` | Optional avatar hash, post-context, credential/payment request, and history evidence detection. |
+| `pylabel/__init__.py` | Course-compatible package interface. |
+| `pylabel/automated_labeler.py` | Adapter for the course-compatible AutomatedLabeler interface. |
+
+### Data and configuration
+
+| File | Purpose |
+|---|---|
+| `data.csv` | Required assignment dataset containing 16 development and 156 synthetic benchmark cases. |
+| `config/protected_identities.json` | Curated fictional reference identities and provenance. |
+| `config/snapshots.json` | Offline normalized post and profile fixtures. |
+| `calibration/README.md` | Calibration dataset provenance and limitations. |
+| `calibration/cases.csv` | Reconstructed 20-case engineering calibration dataset. |
+| `calibration/cases_complete.json` | Structured calibration case details. |
+| `calibration/cases_complete.md` | Human-readable calibration case details. |
+
+### Automated tests
+
+| File | Purpose |
+|---|---|
+| `tests/test_advanced.py` | Advanced detector behavior, ablations, hash validation, sensitive-request parsing, and policy safeguards. |
+| `tests/test_dataset.py` | Dataset integrity, deterministic generation, split separation, and gold-label consistency. |
+| `tests/test_iterations.py` | Historical iteration tracking and comparison correctness. |
+| `tests/test_labeler.py` | Core moderation policy, course interface, input validation, and retrieval behavior. |
+| `tests/test_policy_v2.py` | V2 policy regressions and evaluation accounting. |
+| `tests/test_signal_refinements.py` | Identity-claim and disclosure refinement regressions. |
+
+Run the complete suite with:
+
+    python3 -m unittest discover -s tests -v
+
+The current repository contains 65 passing test methods.
+
+### Supporting documentation
+
+| File | Purpose |
+|---|---|
+| `docs/ANNOTATION_GUIDELINES.md` | Designed gold decisions, human annotation guidelines, scenario coverage, and planned validation. |
+| `docs/GITHUB_SETUP.md` | Repository collaboration and GitHub setup instructions. |
+| `docs/HANDOFF.md` | Integration and team handoff guidance. |
+| `docs/IMPLEMENTATION_V2.md` | V2 implementation decisions, changes, and evaluation evidence. |
+| `docs/ITERATION_LOG.md` | Historical policy/code iterations and measured results. |
+| `docs/ITERATION_TEMPLATE.json` | Structured template for recording additional iterations. |
+| `docs/PERSON2_ADVANCED.md` | Advanced detector design, historical experiments, ablations, and limitations. |
+| `docs/PERSON2_PAYMENT_FIX.md` | Latest payment-request parsing refinement and regression evidence. |
+| `docs/PERSON_2_INTERFACE.md` | Advanced detector integration contract. |
+| `docs/POLICY_AND_ITERATIONS.md` | Policy development history, decisions, and implementation trade-offs. |
+| `docs/REPORT_OUTLINE.md` | Planning outline for the separate assignment report. |
+| `docs/SIGNAL_REFINEMENTS.md` | Identity-claim and disclosure refinements, tests, and limitations. |
+
+### Frozen baseline
+
+| File | Purpose |
+|---|---|
+| `experiments/baseline_v1/source.zip` | Frozen original v1 implementation used for reproducible comparisons. |
+| `experiments/baseline_v1/manifest.json` | Baseline provenance and integrity fingerprints. |
+
+### Archived iteration evidence
+
+The directories `experiments/iterations/v0/`, `experiments/iterations/v1/`, and `experiments/iterations/v2/` preserve historical implementation versions. Their version numbers are separate from the original policy-v1/v2 naming.
+
+Each iteration directory contains the following files:
+
+| File within each iteration directory | Purpose |
+|---|---|
+| `source.zip` | Archived implementation source. |
+| `manifest.json` | Version and input integrity information. |
+| `record.json` | Structured iteration notes and recorded results. |
+| `comparison.json` | Evaluation and comparison metrics. |
+| `changes.csv` | Case-level changes between comparable iterations. |
+| `data.csv` | Evaluation dataset used for the iteration. |
+| `original_data.csv` | Preserved original dataset. |
+| `predictions.jsonl` | Archived moderation predictions. |
+| `config/protected_identities.json` | Reference identities used by the iteration. |
+| `config/snapshots.json` | Input snapshots used by the iteration. |
+
+Historical artifacts are retained as evidence of development and should not be overwritten to make earlier results match the current implementation.
+
+### Archived baseline comparison experiments
+
+The following directories contain saved paired experiments:
+
+| Directory | Purpose |
+|---|---|
+| `experiments/results/benchmark_v2/` | Frozen v1 versus v2 benchmark comparison. |
+| `experiments/results/calibration_v2/` | Frozen v1 versus v2 calibration comparison. |
+| `experiments/results/benchmark_signal_refinements/` | Benchmark comparison after identity-signal refinements. |
+| `experiments/results/calibration_signal_refinements/` | Calibration comparison after identity-signal refinements. |
+
+Each directory contains:
+
+| File | Purpose |
+|---|---|
+| `baseline.jsonl` | Frozen baseline predictions. |
+| `current.jsonl` | Predictions from the evaluated current implementation. |
+| `comparison.json` | Structured evaluation and comparison metrics. |
+| `comparison.md` | Human-readable comparison results. |
+| `case_results.csv` | Individual case outcomes and changes. |
+| `manifest.json` | Experiment configuration and source/input fingerprints. |
+
+### Archived advanced experiment
+
+The directory `experiments/results/person2_advanced/` preserves the original advanced detector experiment.
+
+| File | Purpose |
+|---|---|
+| `results.json` | Benchmark metrics, authored regression results, ablation results, and experiment evidence. |
+| `v1.jsonl` | Frozen v1 predictions. |
+| `v2.jsonl` | Default v2 predictions. |
+| `advanced.jsonl` | Advanced detector predictions. |
+| `without_image.jsonl` | Predictions with image evidence disabled. |
+| `without_post_context.jsonl` | Predictions with post-context evidence disabled. |
+| `without_history.jsonl` | Predictions with history evidence disabled. |
+
+This archived experiment predates the latest payment-request refinement. Its original 26-case regression results are historical evidence. The updated 38-case experiment can be reproduced using run_advanced_experiment.py, and its results are documented in docs/PERSON2_PAYMENT_FIX.md.
+
+### Generated outputs
+
+The following files and directories are generated during execution and are not required as pre-existing inputs:
+
+| Location | Purpose |
+|---|---|
+| `outputs/predictions.jsonl` | Default batch predictions and explanations. |
+| `outputs/<advanced-run>/` | Newly generated advanced experiment results and predictions. |
+| `experiments/results/<new-run>/` | Newly generated paired comparison results. |
+| `annotation/` | Generated annotation batches and agreement-analysis artifacts when the annotation workflow is used. |
+
+### Attribution and submission scope
+
+The project preserves the interface of the [course starter](https://github.com/cornelltech/cs5342-spring2025/tree/main/bluesky-assign3) with attribution. It is a new implementation and does not include the optional word/news/dog exercises or the starter's network label-emission helpers.
+
+The implementation includes the required policy_proposal_labeler.py and data.csv files, supporting Python modules, offline configuration, tests, documentation, and archived experimental evidence.
 
 | Location | Purpose |
 |---|---|
@@ -375,4 +610,4 @@ Next steps are to resolve disclosure conflicts with concrete policy examples, co
 
 For more detail, see [annotation guidelines](docs/ANNOTATION_GUIDELINES.md), [v2 implementation and iteration evidence](docs/IMPLEMENTATION_V2.md), [latest signal refinements](docs/SIGNAL_REFINEMENTS.md), [policy history](docs/POLICY_AND_ITERATIONS.md), [detector interface](docs/PERSON_2_INTERFACE.md), [integration checklist](docs/HANDOFF.md), and [GitHub setup](docs/GITHUB_SETUP.md).
 
-The project preserves the interface of the [course starter](https://github.com/cornelltech/cs5342-spring2025/tree/main/bluesky-assign3) with attribution. It is a new implementation and does not include the optional word/news/dog exercises or the starter's network label-emission helpers. GitHub supports collaboration; the final course submission also requires the specified data, supporting inputs, two-page report, slides/materials, and approximately 10-minute team demo video. Those final reporting deliverables remain separate from this README.
+The project preserves the interface of the [course starter](https://github.com/cornelltech/cs5342-spring2025/tree/main/bluesky-assign3) with attribution. It is a new implementation and does not include the optional word/news/dog exercises or the starter's network label-emission helpers.
