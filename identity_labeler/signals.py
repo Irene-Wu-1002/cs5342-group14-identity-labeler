@@ -39,11 +39,12 @@ def _unquoted(value: str) -> str:
     return re.sub(r"(?<!\w)'[^'\n]+'(?!\w)", " ", text)
 
 
-def _bio_clauses(value: str) -> list[str]:
-    """Ignore quoted speech, retain contractions, and keep Dr. with its name."""
+def _bio_clauses(value: str, *, preserve_decimals: bool = False) -> list[str]:
+    """Ignore quotes and preserve titles; optionally keep decimal points."""
     text = _unquoted(value).replace("’", "'")
     text = re.sub(r"\b(dr|mr|mrs|ms|prof)\.(?=\s)", r"\1", text)
-    return [part.strip() for part in re.split(r"[.!?;\n]+", text) if part.strip()]
+    separators = r"(?<!\d)\.|\.(?!\d)|[!?;\n]+" if preserve_decimals else r"[.!?;\n]+"
+    return [part.strip() for part in re.split(separators, text) if part.strip()]
 
 
 def has_disclosure(value: str, *, field: str = "bio") -> bool:
