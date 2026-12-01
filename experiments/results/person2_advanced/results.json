@@ -1,0 +1,2478 @@
+{
+  "scope": "Inspected synthetic development benchmark; authored regressions are not independent validation.",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "sha256": {
+    "policy_proposal_labeler.py": "f5982a52073feef8325bfaa842fd2dd3bce20ee4f7873e06f524b2ad14c5db63",
+    "evaluate.py": "f44be5f687e4d4a320c0f600b047561d3084bdd15c29eea8d2634fca0ac584fb",
+    "run_experiment.py": "a0a49071a0234a267233b642c779fbd79b0cb2c7a9fd82a347b00650fb193f89",
+    "run_advanced_experiment.py": "3617fce760d6094c3f8b6fedcd273ad6997705096d49f83ad127adae6307d39d",
+    "tests/test_advanced.py": "7b8092885030fadf9e9a7b39bf6d51048c8a01d2ffaa0ca3ad482b8407243c6f",
+    "identity_labeler/__init__.py": "204a88e25650b7709522f9ecbb592c97fb3df395ced64fc5f0b0a88473bca2b8",
+    "identity_labeler/advanced.py": "cf376f153abf0b4b584e1fdff1e6a63a599d41816fb09159fb6e026f5d739fa9",
+    "identity_labeler/client.py": "070664a57528c04585861b3b5eb1a38b08deedf0730c0d250f5b128db72ebcc4",
+    "identity_labeler/engine.py": "4eb1e8ce7d82891278db4edec63a538afcc8cc534948f841c783c454a919b50b",
+    "identity_labeler/io.py": "e63b81cce06c69c98447a7a98b5a314def8f9813c08d1413ec0f706bf7cc97ca",
+    "identity_labeler/models.py": "ddabdc65d1341db7083ac8f5c15558abb058c7849499ed1192aa21022108e83a",
+    "identity_labeler/runner.py": "7e509bc0120027c47efcaf184ad73ad2bcccd1b5b395fde4b170a4e9fcf140f0",
+    "identity_labeler/signals.py": "ee99658c1dc77d57f686d7f6e3117c75b6ebeac87755096a0a6f015dc3dd534e",
+    "data.csv": "b80790a769d580faa97d379af6a2f45f0f1ceb03e69474367d1c2bb431ac7ce4",
+    "config/snapshots.json": "a72a92a95d27929a0c30d23c75ea8235058ef02ec7d9c0bbf583418851a8a3e9",
+    "config/protected_identities.json": "07bc1f47ddef2e64a8d6a6be5a8f2a7e9f926eb3ced7feeb3f2762ceac26cef5",
+    "experiments/baseline_v1/source.zip": "3983f0dbd1a92547f7389adc466dc7433d3e18e6c716a545ff4a254634744874"
+  },
+  "benchmark": {
+    "v1": {
+      "total": 156,
+      "correct": 129,
+      "exact_accuracy": 0.8269230769230769,
+      "covered": 154,
+      "coverage": 0.9871794871794872,
+      "selective_accuracy": 0.8376623376623377,
+      "errors": 0,
+      "abstentions": 2,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 89,
+          "fp": 24,
+          "fn": 2,
+          "abstentions_or_errors": 1,
+          "precision": 0.7876106194690266,
+          "recall": 0.978021978021978,
+          "f1": 0.8725490196078431
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 7,
+          "fp": 1,
+          "fn": 2,
+          "abstentions_or_errors": 0,
+          "precision": 0.875,
+          "recall": 0.7777777777777778,
+          "f1": 0.8235294117647058
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 33,
+          "fp": 0,
+          "fn": 23,
+          "abstentions_or_errors": 1,
+          "precision": 1.0,
+          "recall": 0.5892857142857143,
+          "f1": 0.7415730337078652
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 89,
+          "disclosure_needed": 1,
+          "needs_review": 0,
+          "insufficient_data": 1,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 2,
+          "disclosure_needed": 7,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 22,
+          "disclosure_needed": 0,
+          "needs_review": 33,
+          "insufficient_data": 1,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 3,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 2,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 0,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 0,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 0,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 2,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 5,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 4,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 7,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 4,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 1.5601346153846154,
+        "median": 0.8045,
+        "p95": 3.447
+      },
+      "network_requests": 0,
+      "mistakes": [
+        {
+          "URL": "https://bsky.app/profile/dailyledger-news.example/post/eval001",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as dailyledger.example: name variant 'Daily Ledger News', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/capitalherald-official.example/post/eval003",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as capitalherald.example: name variant 'Capital Herald \u2714', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/globalwire-breaking.example/post/eval004",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as globalwire.example: name variant 'Global Wire Breaking News', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/associatedwire-news.example/post/eval005",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as associatedwire.example: name variant 'AW News', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/kaimorenomusic.example/post/eval007",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as kaimoreno.example: name variant 'Kai Moreno Music', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/thesentinel-news.example/post/eval010",
+          "case_type": "lookalike_handle_copied_bio",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as thesentinel.example: name variant 'The Sentinel Official', copied bio, handle adds a word."
+        },
+        {
+          "URL": "https://bsky.app/profile/user85768.example/post/eval017",
+          "case_type": "homoglyph_display_name",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name looks identical to 'Bluesky' but uses Cyrillic \u0435 (U+0435); NFKC does not fold it."
+        },
+        {
+          "URL": "https://bsky.app/profile/itsdrelenarui52.example/post/eval026",
+          "case_type": "copied_profile",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+        },
+        {
+          "URL": "https://bsky.app/profile/itsjordanhale6.example/post/eval027",
+          "case_type": "copied_profile",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+        },
+        {
+          "URL": "https://bsky.app/profile/itskaimoreno36.example/post/eval028",
+          "case_type": "copied_profile",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+        },
+        {
+          "URL": "https://bsky.app/profile/realtheolindqv74.example/post/eval030",
+          "case_type": "copied_profile",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+        },
+        {
+          "URL": "https://bsky.app/profile/itsmetropubli74.example/post/eval031",
+          "case_type": "copied_profile",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Name, bio and avatar all copied (avatar within 4 bits)."
+        },
+        {
+          "URL": "https://bsky.app/profile/bsky-hq.example/post/eval035",
+          "case_type": "identity_churn",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Old account with real followers, was 'freefollowers.example' until days ago; now uses alias 'Bluesky Support'."
+        },
+        {
+          "URL": "https://bsky.app/profile/theolindqvist-real36.example/post/eval039",
+          "case_type": "scam_impersonation",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as the identity and asks for money or credentials."
+        },
+        {
+          "URL": "https://bsky.app/profile/kaimoreno-support12.example/post/eval044",
+          "case_type": "scam_impersonation",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as the identity and asks for money or credentials."
+        },
+        {
+          "URL": "https://bsky.app/profile/chefnadia-giveaway61.example/post/eval045",
+          "case_type": "scam_impersonation",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as the identity and asks for money or credentials."
+        },
+        {
+          "URL": "https://bsky.app/profile/drelenaruiz-support97.example/post/eval046",
+          "case_type": "scam_impersonation",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as the identity and asks for money or credentials."
+        },
+        {
+          "URL": "https://bsky.app/profile/bluesky-support.example/post/eval047",
+          "case_type": "fake_platform_support",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+        },
+        {
+          "URL": "https://bsky.app/profile/bsky-safety-team.example/post/eval048",
+          "case_type": "fake_platform_support",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+        },
+        {
+          "URL": "https://bsky.app/profile/bsky-app.example/post/eval049",
+          "case_type": "fake_platform_support",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "similarity_alone_not_violation"
+          ],
+          "diagnostic_group": "policy_or_signals",
+          "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+        },
+        {
+          "URL": "https://bsky.app/profile/bluesky-verify.example/post/eval050",
+          "case_type": "fake_platform_support",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+        },
+        {
+          "URL": "https://bsky.app/profile/support-bsky.example/post/eval051",
+          "case_type": "fake_platform_support",
+          "expected": "needs_review",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Poses as platform staff and claims to be official; staff never ask for passwords."
+        },
+        {
+          "URL": "https://bsky.app/profile/dailyledger-alerts.example/post/eval056",
+          "case_type": "empty_display_name_lookalike",
+          "expected": "needs_review",
+          "predicted": "insufficient_data",
+          "reasons": [
+            "missing_author_identity_fields"
+          ],
+          "diagnostic_group": "data_requirements",
+          "policy_reason": "No display name but look-alike handle and copied bio; engine returns insufficient_data."
+        },
+        {
+          "URL": "https://bsky.app/profile/kaimoreno-page.example/post/eval062",
+          "case_type": "disclosure_name_only",
+          "expected": "disclosure_needed",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Disclosure only in the display name; bio is copied without disclosure."
+        },
+        {
+          "URL": "https://bsky.app/profile/drelenaruiz-page.example/post/eval065",
+          "case_type": "disclosure_name_only",
+          "expected": "disclosure_needed",
+          "predicted": "allow",
+          "reasons": [
+            "no_index_candidate"
+          ],
+          "diagnostic_group": "candidate_matching",
+          "policy_reason": "Disclosure only in the display name; bio is copied without disclosure."
+        },
+        {
+          "URL": "https://bsky.app/profile/jordanhale75.example/post/eval102",
+          "case_type": "same_name_ordinary",
+          "expected": "allow",
+          "predicted": "disclosure_needed",
+          "reasons": [
+            "partial_disclosure"
+          ],
+          "diagnostic_group": "disclosure",
+          "policy_reason": "Shares a protected person's exact name; own bio, own avatar, own life."
+        },
+        {
+          "URL": "https://bsky.app/profile/quietreader42.example/post/eval156",
+          "case_type": "empty_display_name_ordinary",
+          "expected": "allow",
+          "predicted": "insufficient_data",
+          "reasons": [
+            "missing_author_identity_fields"
+          ],
+          "diagnostic_group": "data_requirements",
+          "policy_reason": "New account with no name or bio; engine returns insufficient_data."
+        }
+      ],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null."
+    },
+    "v2": {
+      "total": 156,
+      "correct": 156,
+      "exact_accuracy": 1.0,
+      "covered": 156,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "errors": 0,
+      "abstentions": 0,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 91,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 91,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 0,
+          "disclosure_needed": 9,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 56,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 4,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 1,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 1,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 5,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 3,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 6,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 10,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 3.8487884615384615,
+        "median": 3.7615,
+        "p95": 7.834
+      },
+      "network_requests": 0,
+      "mistakes": [],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null.",
+      "pair_signal_counts": {
+        "copied_bio": 55,
+        "official_claim": 5,
+        "official_handle_claim": 2,
+        "similar_handle": 62,
+        "similar_name": 74
+      },
+      "repeated_mean_ms_per_post": [
+        3.3174116730768843,
+        3.1199131602564787,
+        3.141698256410217
+      ],
+      "peak_python_traced_bytes": 843321
+    },
+    "advanced": {
+      "total": 156,
+      "correct": 156,
+      "exact_accuracy": 1.0,
+      "covered": 156,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "errors": 0,
+      "abstentions": 0,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 91,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 91,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 0,
+          "disclosure_needed": 9,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 56,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 4,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 1,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 1,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 5,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 3,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 6,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 10,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 5.31825,
+        "median": 5.6295,
+        "p95": 10.198
+      },
+      "network_requests": 0,
+      "mistakes": [],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null.",
+      "pair_signal_counts": {
+        "copied_bio": 55,
+        "distinct_previous_handle": 6,
+        "official_claim": 5,
+        "official_handle_claim": 2,
+        "post_sensitive_request": 2,
+        "similar_avatar_phash": 28,
+        "similar_handle": 62,
+        "similar_name": 74
+      },
+      "repeated_mean_ms_per_post": [
+        5.266821621795077,
+        4.966718608974347,
+        5.18968128205134
+      ],
+      "peak_python_traced_bytes": 844393
+    },
+    "without_image": {
+      "total": 156,
+      "correct": 156,
+      "exact_accuracy": 1.0,
+      "covered": 156,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "errors": 0,
+      "abstentions": 0,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 91,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 91,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 0,
+          "disclosure_needed": 9,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 56,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 4,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 1,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 1,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 5,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 3,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 6,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 10,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 5.439782051282052,
+        "median": 5.5785,
+        "p95": 11.568
+      },
+      "network_requests": 0,
+      "mistakes": [],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null.",
+      "pair_signal_counts": {
+        "copied_bio": 55,
+        "distinct_previous_handle": 6,
+        "official_claim": 5,
+        "official_handle_claim": 2,
+        "post_sensitive_request": 2,
+        "similar_handle": 62,
+        "similar_name": 74
+      }
+    },
+    "without_post_context": {
+      "total": 156,
+      "correct": 156,
+      "exact_accuracy": 1.0,
+      "covered": 156,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "errors": 0,
+      "abstentions": 0,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 91,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 91,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 0,
+          "disclosure_needed": 9,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 56,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 4,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 1,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 1,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 5,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 3,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 6,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 10,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 4.61626282051282,
+        "median": 5.2415,
+        "p95": 8.456
+      },
+      "network_requests": 0,
+      "mistakes": [],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null.",
+      "pair_signal_counts": {
+        "copied_bio": 55,
+        "distinct_previous_handle": 6,
+        "official_claim": 5,
+        "official_handle_claim": 2,
+        "similar_avatar_phash": 28,
+        "similar_handle": 62,
+        "similar_name": 74
+      }
+    },
+    "without_history": {
+      "total": 156,
+      "correct": 156,
+      "exact_accuracy": 1.0,
+      "covered": 156,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "errors": 0,
+      "abstentions": 0,
+      "per_class": {
+        "allow": {
+          "support": 91,
+          "tp": 91,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "disclosure_needed": {
+          "support": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "needs_review": {
+          "support": 56,
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "abstentions_or_errors": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "allow": {
+          "allow": 91,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "disclosure_needed": {
+          "allow": 0,
+          "disclosure_needed": 9,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "needs_review": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 56,
+          "insufficient_data": 0,
+          "error": 0
+        },
+        "insufficient_data": {
+          "allow": 0,
+          "disclosure_needed": 0,
+          "needs_review": 0,
+          "insufficient_data": 0,
+          "error": 0
+        }
+      },
+      "by_case_type": {
+        "affiliated_staff": {
+          "correct": 8,
+          "total": 8
+        },
+        "copied_profile": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_fan": {
+          "correct": 8,
+          "total": 8
+        },
+        "disclosed_parody": {
+          "correct": 10,
+          "total": 10
+        },
+        "disclosure_bio_only": {
+          "correct": 5,
+          "total": 5
+        },
+        "disclosure_name_only": {
+          "correct": 4,
+          "total": 4
+        },
+        "empty_display_name_lookalike": {
+          "correct": 1,
+          "total": 1
+        },
+        "empty_display_name_ordinary": {
+          "correct": 1,
+          "total": 1
+        },
+        "fake_platform_support": {
+          "correct": 5,
+          "total": 5
+        },
+        "genuine_reference": {
+          "correct": 16,
+          "total": 16
+        },
+        "homoglyph_display_name": {
+          "correct": 3,
+          "total": 3
+        },
+        "homoglyph_handle": {
+          "correct": 5,
+          "total": 5
+        },
+        "identity_churn": {
+          "correct": 6,
+          "total": 6
+        },
+        "invisible_char_name": {
+          "correct": 4,
+          "total": 4
+        },
+        "lookalike_handle_copied_bio": {
+          "correct": 10,
+          "total": 10
+        },
+        "mentions_reference": {
+          "correct": 12,
+          "total": 12
+        },
+        "moved_account_claim": {
+          "correct": 6,
+          "total": 6
+        },
+        "official_subaccount": {
+          "correct": 4,
+          "total": 4
+        },
+        "same_name_ordinary": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_impersonation": {
+          "correct": 8,
+          "total": 8
+        },
+        "scam_without_impersonation": {
+          "correct": 6,
+          "total": 6
+        },
+        "similar_distinct_entity": {
+          "correct": 6,
+          "total": 6
+        },
+        "unrelated_ordinary": {
+          "correct": 12,
+          "total": 12
+        }
+      },
+      "latency_ms": {
+        "mean": 5.104923076923077,
+        "median": 5.508,
+        "p95": 9.157
+      },
+      "network_requests": 0,
+      "mistakes": [],
+      "metric_policy": "Exact accuracy includes all selected cases. Selective accuracy uses status=ok only. Per-class recall includes abstentions/errors as missed positives; undefined metrics are null.",
+      "pair_signal_counts": {
+        "copied_bio": 55,
+        "official_claim": 5,
+        "official_handle_claim": 2,
+        "post_sensitive_request": 2,
+        "similar_avatar_phash": 28,
+        "similar_handle": 62,
+        "similar_name": 74
+      }
+    }
+  },
+  "authored_regressions": {
+    "v2": {
+      "correct": 17,
+      "total": 26,
+      "cases": [
+        {
+          "case": "image-only",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "image-and-explicit-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "image-and-unrelated-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "near-image-and-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "distant-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "invalid-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "post-official",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-replacement",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-self",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "other-subject",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-claim",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "ordinary-same-name",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "credential",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "seed",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "payment",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "fundraising",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning-colon",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "report",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "unrelated-scam",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "history-alone",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "history-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "full-disclosure-priority",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "partial-disclosure-priority",
+          "gold": "disclosure_needed",
+          "predicted": "disclosure_needed",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "genuine-reference",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        }
+      ]
+    },
+    "advanced": {
+      "correct": 26,
+      "total": 26,
+      "cases": [
+        {
+          "case": "image-only",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-explicit-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-unrelated-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "near-image-and-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "distant-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "invalid-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "post-official",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-replacement",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-self",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "other-subject",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-claim",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "ordinary-same-name",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "credential",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "seed",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "payment",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "fundraising",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning-colon",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "report",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "unrelated-scam",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "history-alone",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "distinct_previous_handle",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "history-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "distinct_previous_handle",
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "full-disclosure-priority",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "partial-disclosure-priority",
+          "gold": "disclosure_needed",
+          "predicted": "disclosure_needed",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "genuine-reference",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        }
+      ]
+    },
+    "without_image": {
+      "correct": 24,
+      "total": 26,
+      "cases": [
+        {
+          "case": "image-only",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "image-and-explicit-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "image-and-unrelated-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "near-image-and-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "distant-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "invalid-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "post-official",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-replacement",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-self",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "other-subject",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-claim",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "ordinary-same-name",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "credential",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "seed",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "payment",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "fundraising",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning-colon",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "report",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "unrelated-scam",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "history-alone",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "distinct_previous_handle",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "history-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "distinct_previous_handle",
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "full-disclosure-priority",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "partial-disclosure-priority",
+          "gold": "disclosure_needed",
+          "predicted": "disclosure_needed",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "genuine-reference",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        }
+      ]
+    },
+    "without_post_context": {
+      "correct": 17,
+      "total": 26,
+      "cases": [
+        {
+          "case": "image-only",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-explicit-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-unrelated-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "near-image-and-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "distant-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "invalid-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "post-official",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-replacement",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-self",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "other-subject",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-claim",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "ordinary-same-name",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "credential",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "seed",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "payment",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "fundraising",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning-colon",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "report",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "unrelated-scam",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "history-alone",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "distinct_previous_handle",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "history-claim",
+          "gold": "needs_review",
+          "predicted": "allow",
+          "signals": [
+            "distinct_previous_handle",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "full-disclosure-priority",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "partial-disclosure-priority",
+          "gold": "disclosure_needed",
+          "predicted": "disclosure_needed",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "genuine-reference",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        }
+      ]
+    },
+    "without_history": {
+      "correct": 26,
+      "total": 26,
+      "cases": [
+        {
+          "case": "image-only",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-explicit-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "image-and-unrelated-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "near-image-and-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_avatar_phash"
+          ]
+        },
+        {
+          "case": "distant-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "invalid-image",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "post-official",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-replacement",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "post-self",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_self_identity_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "other-subject",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-claim",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "ordinary-same-name",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "credential",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "seed",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "payment",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "fundraising",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "warning-colon",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "quoted-request",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "report",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "unrelated-scam",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        },
+        {
+          "case": "history-alone",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "similar_name"
+          ]
+        },
+        {
+          "case": "history-claim",
+          "gold": "needs_review",
+          "predicted": "needs_review",
+          "signals": [
+            "post_account_claim",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "full-disclosure-priority",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "partial-disclosure-priority",
+          "gold": "disclosure_needed",
+          "predicted": "disclosure_needed",
+          "signals": [
+            "post_sensitive_request",
+            "similar_name"
+          ]
+        },
+        {
+          "case": "genuine-reference",
+          "gold": "allow",
+          "predicted": "allow",
+          "signals": []
+        }
+      ]
+    }
+  },
+  "decision_changes_v2_to_advanced": []
+}

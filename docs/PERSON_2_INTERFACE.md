@@ -1,8 +1,9 @@
 # Person 2: detector interface
 
-Edit `identity_labeler/advanced.py`. Enable it with `--advanced`. Until implemented,
-it returns `[]` and has no effect on predictions. Do not modify the constructor
-or `moderate_post(url) -> list[str]` signatures.
+The detector in `identity_labeler/advanced.py` is implemented and opt-in via
+`--advanced`. See [Person 2 evidence](PERSON2_ADVANCED.md). Preserve the public
+constructor and `moderate_post(url) -> list[str]` signatures. The illustrative
+stub below describes the extension contract, not the current code.
 
 ```python
 from .models import DetectionContext, Signal

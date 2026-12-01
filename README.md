@@ -9,6 +9,8 @@ An explainable, rule-based prototype that examines how a Bluesky account present
 
 The current version, **policy v2**, runs offline on fictional accounts without credentials or third-party Python packages. It produces local predictions and explanations. It does not publish labels to Bluesky or automatically suspend accounts.
 
+The optional Person 2 extension (`--advanced`) adds avatar hash similarity, bounded post-context claims/requests and non-decisive handle-history evidence; see [advanced experiments and policy limits](docs/PERSON2_ADVANCED.md). The default v2 engine and course interface are unchanged.
+
 The latest [signal refinements](docs/SIGNAL_REFINEMENTS.md) reduce unrelated official-claim flags, recognize explicit self-identity/new-account claims, and support more natural fan/parody disclosures. The decision order and label meanings are unchanged.
 
 ## 1. The problem we want to solve
@@ -48,7 +50,7 @@ For each input, the system:
 4. Checks alternative-identity disclosures and supporting presentation signals.
 5. Returns a decision, any corresponding label, and the evidence behind it.
 
-Although the input is a **post URL**, the classification concerns **the author's profile presentation**. The current rules do not analyze the post's text, images, links, or conversation context. Multiple posts by the same unchanged author can therefore receive the same decision.
+Although the input is a **post URL**, the classification concerns **the author's profile presentation**. Default v2 rules analyze profiles only. With `--advanced`, the detector also examines bounded post-text patterns and precomputed avatar hashes; it does not download images, resolve links, or inspect conversation context.
 
 ## 3. Labels and decisions
 
@@ -65,9 +67,9 @@ The system emits **two label strings**. It also records four possible policy dec
 
 This label requests review of identity presentation. It does **not** mean “confirmed impersonator.” Under the current rules, it requires all three conditions:
 
-- The author resembles an indexed reference by display name or handle.
+- The author resembles an indexed reference by display name or handle (or precomputed avatar hash in advanced mode).
 - Neither the display name nor bio contains a recognized alternative-identity disclosure.
-- At least one implemented corroborating signal is present: an official-account claim, an explicit self-identity or new-account claim, a reference-name-plus-`official` handle, or a near-copy of the reference bio.
+- At least one implemented corroborating signal is present: an official-account claim, an explicit self-identity or new-account claim, a reference-name-plus-`official` handle, or a near-copy of the reference bio. Advanced mode adds selected explicit post claims and direct sensitive requests; see its documented guardrails.
 
 For example, our fictional reference is `Alex Rivera`. A different DID uses the display name `Alex Rivera` and bio `Official account of Alex Rivera.` The shared name creates a candidate; the bio claim supplies corroboration; the result is `needs_review` with `potential-impersonation`.
 
@@ -344,13 +346,13 @@ Collection also writes `.errors.json` and `.meta.json` files with failures, UTC 
 
 - **Limited identity coverage:** only identities in the curated index can become targets. `allow` is a scoped outcome, not an authenticity certificate.
 - **English heuristics:** disclosure, role/title, and official-claim patterns can miss unfamiliar wording or languages. Character-confusable handling is finite.
-- **No image or history detection:** avatar hashes, timestamps, follower counts, and previous handles are preserved as metadata but do not affect current decisions. `--advanced` enables an extension point that currently returns no additional signals.
-- **No general scam or intent detection:** phishing, financial requests, coordinated behavior, domain ownership, and handle-squatting intent are not established by this system.
+- **Limited image and history evidence:** `--advanced` compares supplied 64-bit avatar hashes and describes recorded handle changes. It cannot compute live image hashes, verify the origin or recency of history, or infer identity from faces. History alone does not change decisions.
+- **No general scam or intent detection:** advanced mode recognizes narrow direct credential/payment request patterns in resembling accounts; it does not verify phishing, transactions, coordinated behavior, domain ownership, or handle-squatting intent.
 - **Disclosure conflicts:** disclosure currently takes precedence over conflicting corroboration within a candidate pair.
 - **Local outputs only:** public label publication, operational review queues, enforcement, and appeals are not implemented.
 - **Validation remains incomplete:** the current benchmark was used for development; calibration cases overlap it; team-list confirmation and completed independent annotations remain pending.
 
-Next steps are to resolve disclosure conflicts with concrete policy examples, confirm the team's calibration list, retain human annotation/adjudication records, and evaluate previously unused cases across languages and legitimate affiliation scenarios. Any new image, history, or contextual detector needs its own evidence and false-positive evaluation.
+Next steps are to resolve disclosure conflicts with concrete policy examples, confirm the team's calibration list, retain human annotation/adjudication records, and evaluate previously unused cases across languages and legitimate affiliation scenarios. The advanced detector has authored regression and same-input benchmark evidence, but needs independently annotated evaluation before deployment.
 
 ## 10. Repository guide
 
@@ -361,9 +363,10 @@ Next steps are to resolve disclosure conflicts with concrete policy examples, co
 | `identity_labeler/signals.py` | Name/handle normalization, disclosure parsing, and corroborating rules. |
 | `identity_labeler/models.py` | Shared immutable profile, post, signal, and decision contracts. |
 | `identity_labeler/client.py`, `io.py`, `runner.py` | Public retrieval, input validation, and batch execution. |
-| `identity_labeler/advanced.py` | Extension point for additional detectors; currently a no-op. |
+| `identity_labeler/advanced.py` | Optional avatar, post-context and history evidence detector. |
 | `pylabel/` | Course-compatible import adapters. |
 | `build_eval_dataset.py`, `collect_snapshots.py` | Synthetic dataset generation and optional real-data snapshot collection. |
+| `run_advanced_experiment.py` | Paired v1/v2/advanced benchmark, ablations, and resource evidence. |
 | `evaluate.py`, `case_report.py`, `run_experiment.py` | Strict scoring, scenario-level analysis, and reproducible v1/v2 comparison. |
 | `annotation_tools.py` | Blind annotation batches and agreement analysis. |
 | `calibration/`, `experiments/` | Candidate development fixtures, frozen baseline, and saved results. |

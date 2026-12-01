@@ -13,9 +13,9 @@
 ## Person 2 — advanced logic
 
 - [ ] Agree on new signals, policy exceptions and available data fields.
-- [ ] Implement real signals in `advanced.py`; the current module is a no-op.
-- [ ] Add tricky legitimate examples and adversarial false-negative cases.
-- [ ] Document actual experiments and policy changes; preserve shared API.
+- [x] Implement opt-in signals in `advanced.py`; preserve the shared engine.
+- [x] Add 26 authored policy regression scenarios and focused signal checks.
+- [x] Document paired experiments, ablations, limitations, and unchanged policy/API in `PERSON2_ADVANCED.md`.
 
 ## Person 3 — dataset and annotation
 
@@ -34,7 +34,7 @@
 - [x] Report development accuracy, precision, recall and F1 with counts and fingerprints.
 - [x] Report failures/insufficient-data coverage separately; do not count them as TN.
 - [x] Compare archived v1 and current v2 on the same development inputs.
-- [ ] Implement/test an advanced detector if claimed; `--advanced` remains a no-op.
+- [x] Implement/test the opt-in advanced detector; paired results in `experiments/results/person2_advanced/`.
 - [ ] Analyze false positives/negatives, including disclosures and shared names.
 - [x] Provide offline latency and separate-process Python-traced memory measurements
   with methods, input/source fingerprints and system details.
